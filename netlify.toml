@@ -1,12 +1,37 @@
 [build]
   publish = "."
 
+# Links shared during review now point to the published pages
+[[redirects]]
+  from = "/concepto/a.html"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/concepto/productos.html"
+  to = "/productos.html"
+  status = 301
+[[redirects]]
+  from = "/concepto/nosotros.html"
+  to = "/nosotros.html"
+  status = 301
+[[redirects]]
+  from = "/concepto/avoloco.html"
+  to = "/avoloco.html"
+  status = 301
+[[redirects]]
+  from = "/concepto/contacto.html"
+  to = "/contacto.html"
+  status = 301
+[[redirects]]
+  from = "/concepto/*"
+  to = "/"
+  status = 301
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
 [[headers]]
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
-
-[[headers]]
-  for = "/vendor/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"

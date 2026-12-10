@@ -7,8 +7,8 @@
 
   /* nav + footer */
   var nav=document.createElement('nav');nav.id='nav';
-  nav.innerHTML='<a class="logo" href="a.html">AVOPAK<small data-t="colombia"></small></a>'+
-    '<div class="nav-links"><a href="a.html" data-t="navHome" data-p="home"></a><a href="productos.html" data-t="navProducts" data-p="productos"></a><a href="nosotros.html" data-t="navAbout" data-p="nosotros"></a><a href="avoloco.html" data-t="navBrands" data-p="avoloco"></a></div>'+
+  nav.innerHTML='<a class="logo" href="/">AVOPAK<small data-t="colombia"></small></a>'+
+    '<div class="nav-links"><a href="/" data-t="navHome" data-p="home"></a><a href="productos.html" data-t="navProducts" data-p="productos"></a><a href="nosotros.html" data-t="navAbout" data-p="nosotros"></a><a href="avoloco.html" data-t="navBrands" data-p="avoloco"></a></div>'+
     '<div class="nav-r"><label class="lang"><select id="lang" aria-label="Language"><option value="es">ES · Español</option><option value="en">EN · English</option><option value="zh">中文</option></select></label><a class="btn btn-lime" href="contacto.html" style="padding:11px 20px;font-size:14px" data-t="quote"></a></div>';
   document.body.insertBefore(nav,document.body.firstChild);
   nav.querySelectorAll('[data-p]').forEach(function(a){if(a.dataset.p===page)a.classList.add('cur')});
