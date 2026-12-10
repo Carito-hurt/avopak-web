@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>AVOPAK · Concepto de inicio</title>
+<title>AVOPAK · Premium Colombian Avocado</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Inter:wght@400;500;600;700;800&family=Space+Mono&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
@@ -103,7 +103,7 @@ nav.solid{background:rgba(28,36,16,.82);backdrop-filter:blur(14px);padding-top:1
 
 /* ---------- pabellón ---------- */
 .pav{background:radial-gradient(ellipse at 50% -10%,#3c4a22 0%,var(--ink) 60%);padding:clamp(90px,10vw,150px) clamp(20px,4vw,56px);position:relative;overflow:hidden}
-.pav h2{font-size:clamp(42px,6vw,96px);line-height:.95;margin:14px 0 16px;letter-spacing:-.02em;text-align:center}
+.pav h2{font-size:clamp(42px,6vw,96px);line-height:.95;margin:0 0 16px;letter-spacing:-.02em;text-align:center}
 .pav .sub{text-align:center;opacity:.7;max-width:46ch;margin:0 auto 70px;line-height:1.6}
 .booths{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;perspective:1200px}
 .booth{position:relative;border-radius:22px;padding:22px 22px 26px;background:linear-gradient(180deg,rgba(245,240,228,.07),rgba(245,240,228,.02));border:1px solid rgba(245,240,228,.12);transform-style:preserve-3d;transition:transform .2s ease-out,border-color .3s;text-decoration:none;display:block;overflow:hidden}
@@ -136,7 +136,7 @@ nav.solid{background:rgba(28,36,16,.82);backdrop-filter:blur(14px);padding-top:1
 
 /* ---------- cta ---------- */
 .cta{padding:clamp(100px,12vw,180px) clamp(20px,4vw,56px);text-align:center;position:relative;overflow:hidden}
-.cta h2{font-size:clamp(46px,8vw,130px);line-height:.92;margin:16px auto 26px;letter-spacing:-.025em;max-width:14ch}
+.cta h2{font-size:clamp(42px,6.5vw,110px);line-height:.95;margin:16px auto 26px;letter-spacing:-.025em;max-width:16ch}
 .cta h2 em{color:var(--lime)}
 .cta p{opacity:.75;max-width:44ch;margin:0 auto 40px;line-height:1.6;font-size:17px}
 footer{border-top:1px solid rgba(245,240,228,.14);padding:30px clamp(20px,4vw,56px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:13px;opacity:.7}
@@ -147,6 +147,61 @@ footer{border-top:1px solid rgba(245,240,228,.14);padding:30px clamp(20px,4vw,56
 
 .reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
+
+
+/* why */
+.why{padding:clamp(90px,10vw,150px) clamp(20px,4vw,56px) clamp(40px,5vw,70px);background:var(--cream);color:var(--ink)}
+.why .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+.why h2{font-size:clamp(38px,5vw,76px);line-height:.98;margin:14px 0 0;letter-spacing:-.02em}
+.why .head p{color:rgba(16,21,10,.65);line-height:1.65;margin:0;max-width:44ch;font-size:17px}
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border-radius:20px;padding:28px 24px 30px;background:var(--paper);transition:transform .35s,background .35s,color .35s}
+.card:hover{transform:translateY(-6px);background:var(--olive);color:var(--cream)}
+.card .n{font-family:'Space Mono',monospace;font-size:12px;color:var(--olive)}
+.card:hover .n{color:var(--lime)}
+.card h3{font-family:Newsreader,serif;font-weight:400;font-size:27px;line-height:1.1;margin:44px 0 12px}
+.card p{font-size:14.5px;line-height:1.55;margin:0;opacity:.75}
+/* zigzag tour */
+.zz{display:flex;flex-direction:column;gap:clamp(70px,9vw,130px)}
+.zz .step{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,80px);align-items:center;opacity:1}
+.zz .step:nth-child(even){grid-template-columns:.85fr 1.15fr}
+.zz .step:nth-child(even) .ph{order:2}
+.zz .ph{border-radius:24px;overflow:hidden;aspect-ratio:16/11}
+.zz .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
+.zz .step.in .ph img{transform:scale(1)}
+.zz .big{font-family:Newsreader,serif;font-size:clamp(90px,11vw,170px);line-height:.8;color:var(--lime)}
+.zz .lab{margin:18px 0 6px;color:var(--lime)}
+.zz h3{font-family:Newsreader,serif;font-weight:400;font-size:clamp(30px,3.2vw,46px);line-height:1.05;margin:0 0 14px}
+.zz p{opacity:.75;line-height:1.65;margin:0;max-width:42ch;font-size:16.5px}
+/* quality + markets */
+.qual{padding:clamp(90px,10vw,140px) clamp(20px,4vw,56px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center;border-top:1px solid rgba(245,240,228,.12)}
+.qual h2,.mk h2{font-size:clamp(38px,4.6vw,66px);line-height:1;margin:14px 0 18px;letter-spacing:-.02em}
+.qual p,.mk p{opacity:.75;line-height:1.65;margin:0;max-width:44ch}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.qgrid div{border:1px solid rgba(245,240,228,.16);border-radius:18px;padding:24px 22px;transition:border-color .3s,background .3s}
+.qgrid div:hover{border-color:var(--lime);background:rgba(201,219,108,.06)}
+.qgrid b{display:block;font-family:Newsreader,serif;font-weight:400;font-size:24px;color:var(--lime2);margin-bottom:6px}
+.qgrid span{font-size:13.5px;opacity:.7;line-height:1.5}
+.mk{background:var(--cream);color:var(--ink);padding:clamp(90px,10vw,140px) clamp(20px,4vw,56px)}
+.mk p{color:rgba(16,21,10,.65)}
+.mrows{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:50px;border-top:2px solid var(--ink)}
+.mrows div{padding:26px 22px 10px 0}
+.mrows b{display:block;font-family:Newsreader,serif;font-weight:400;font-size:clamp(22px,2vw,30px);line-height:1.1;margin-bottom:8px}
+.mrows span{font-size:13.5px;color:rgba(16,21,10,.6)}
+.mrows i{font-style:normal;font-family:'Space Mono',monospace;font-size:12px;color:var(--olive);display:block;margin-bottom:28px}
+.lang{position:relative}
+.lang select{appearance:none;background:transparent;border:1px solid rgba(245,240,228,.35);color:var(--cream);border-radius:999px;padding:10px 30px 10px 14px;font:600 13px Inter,sans-serif;cursor:pointer}
+.lang select option{color:#111}
+.lang::after{content:"";position:absolute;right:13px;top:50%;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.nav-r{display:flex;align-items:center;gap:12px}
+@media (max-width: 900px){
+ .why .head,.qual{grid-template-columns:1fr}
+ .cards4,.mrows{grid-template-columns:1fr 1fr}
+ .zz .step,.zz .step:nth-child(even){grid-template-columns:1fr}
+ .zz .step:nth-child(even) .ph{order:0}
+ .nav-r .btn{display:none}
+}
+@media (max-width: 480px){ .cards4,.mrows,.qgrid{grid-template-columns:1fr} }
 
 @media (max-width: 900px){
   .nav-links{display:none}
@@ -182,9 +237,9 @@ footer{border-top:1px solid rgba(245,240,228,.14);padding:30px clamp(20px,4vw,56
 <div class="spot" id="spot"></div>
 
 <nav id="nav">
-  <a class="logo" href="#">AVOPAK<small>COLOMBIA</small></a>
-  <div class="nav-links"><a href="#recorrido">El recorrido</a><a href="#pabellon">Productos</a><a href="#avoloco">Avoloco</a><a href="#reunion">Contacto</a></div>
-  <a class="btn btn-lime" href="#reunion" style="padding:11px 20px;font-size:14px">Agendar reunión</a>
+  <a class="logo" href="../">AVOPAK<small data-t="colombia"></small></a>
+  <div class="nav-links"><a href="../" data-t="navHome"></a><a href="#productos" data-t="navProducts"></a><a href="#recorrido" data-t="navAbout"></a><a href="#avoloco" data-t="navBrands"></a></div>
+  <div class="nav-r"><label class="lang"><select id="lang" aria-label="Idioma"><option value="es">ES · Español</option><option value="en">EN · English</option><option value="zh">中文</option></select></label><a class="btn btn-lime" href="#contacto" style="padding:11px 20px;font-size:14px" data-t="quote"></a></div>
 </nav>
 
 <header class="hero">
@@ -198,82 +253,101 @@ footer{border-top:1px solid rgba(245,240,228,.14);padding:30px clamp(20px,4vw,56
   </div>
   <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="hero-in">
-    <div class="tag mono"><b></b>Abierto · Pabellón Colombia</div>
-    <h1 class="mega"><span class="l"><span>Aguacate</span></span><span class="l"><span class="out">Hass.</span></span></h1>
+    <div class="tag mono"><b></b><span data-t="heroEyebrow"></span></div>
+    <h1 class="mega"><span class="l"><span data-t="megaA"></span></span><span class="l"><span class="out" data-t="megaB"></span></span></h1>
     <div class="hero-row">
-      <p class="serif">Procesado en Colombia con <em>estándar superior</em>, desde nuestras fincas hasta su puerto.</p>
-      <div class="hero-cta"><a class="btn btn-lime" href="#pabellon">Recorrer el pabellón →</a><a class="btn btn-ghost" href="#reunion">Solicitar cotización</a></div>
+      <div><p class="serif" id="heroLine"></p><p style="font-family:Inter,sans-serif;font-size:15px;line-height:1.6;opacity:.75;margin-top:12px;max-width:46ch" data-t="heroP"></p></div>
+      <div class="hero-cta"><a class="btn btn-lime" href="#productos" data-t="exploreBtn"></a><a class="btn btn-ghost" href="#contacto" data-t="quote"></a></div>
     </div>
   </div>
   <div class="stats">
-    <div><strong><span data-count="300">0</span> ha</strong><span>Sembradas</span></div>
-    <div><strong data-count="3">0</strong><span>Fincas propias</span></div>
-    <div><strong><span data-count="100">0</span>%</strong><span>Aguacate Hass</span></div>
-    <div><strong data-count="4">0</strong><span>Formatos de producto</span></div>
+    <div><strong data-count="2018" data-from="1990">1990</strong><span data-t="statSince"></span></div>
+    <div><strong><span data-count="300">0</span> ha</strong><span data-t="statFarms"></span></div>
+    <div><strong><span data-count="100">0</span>%</strong><span data-t="statHass"></span></div>
+    <div><strong data-count="4">0</strong><span data-t="statFormats"></span></div>
   </div>
 </header>
 
-<div class="marquee" aria-hidden="true"><div>
-  <span>Cubos IQF</span><span>Guacamole</span><span>Pulpa congelada</span><span>Mitades IQF</span><span>BRC en proceso</span><span>La Ceja, Antioquia</span><span>Listos para exportar</span>
-  <span>Cubos IQF</span><span>Guacamole</span><span>Pulpa congelada</span><span>Mitades IQF</span><span>BRC en proceso</span><span>La Ceja, Antioquia</span><span>Listos para exportar</span>
-</div></div>
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="why">
+  <div class="head reveal">
+    <div><div class="mono" style="color:var(--olive)" data-t="whyEyebrow"></div><h2 class="serif" data-t="whyTitle"></h2></div>
+    <p data-t="whyP"></p>
+  </div>
+  <div class="cards4" id="why"></div>
+</section>
 
 <section class="tour" id="recorrido">
   <div class="tour-head reveal">
-    <div><div class="mono" style="color:var(--lime)">El recorrido</div><h2 class="serif">De la finca<br>a su <em>puerto.</em></h2></div>
-    <p>Bienvenido a nuestro stand. En cuatro paradas le mostramos cómo llega un aguacate Hass colombiano desde el árbol hasta su mercado.</p>
+    <div><div class="mono" style="color:var(--lime)" data-t="tourEyebrow"></div><h2 class="serif" id="tourTitle"></h2></div>
+    <p data-t="tourP"></p>
   </div>
-  <div class="tour-grid">
-    <div class="tour-sticky">
-      <div class="tour-num serif" id="tnum">01</div>
-      <div class="tour-bar"><i id="tbar"></i></div>
-      <div class="tour-label serif" id="tlabel">La finca</div>
-    </div>
-    <div class="steps">
-      <article class="step on" data-n="01" data-l="La finca"><div class="ph"><img src="img/s2-900.webp" alt="Fincas de aguacate en Antioquia" loading="lazy"></div><h3 class="serif">La calidad empieza en la finca</h3><p>Tres fincas propias y 300 hectáreas sembradas de Hass en las montañas de Antioquia. Antes de que la fruta llegue a la planta, ya la estamos cuidando.</p></article>
-      <article class="step" data-n="02" data-l="La cosecha"><div class="ph"><img src="img/s5-900.webp" alt="Cosecha de aguacate a mano" loading="lazy"></div><h3 class="serif">Cosechado a mano, en su punto</h3><p>Cada aguacate se corta a mano y viaja en canastilla limpia hasta la planta, para llegar entero y en su punto óptimo de madurez.</p></article>
-      <article class="step" data-n="03" data-l="La planta"><div class="ph"><img src="../assets/hero/1-800.webp" alt="Planta de AVOPAK en La Ceja" loading="lazy" style="object-position:center 70%"></div><h3 class="serif">Nuestra planta en La Ceja</h3><p>La fruta se lava y se desinfecta. Cada día el equipo de calidad libera zona por zona, y el producto terminado se libera en laboratorio propio y externo.</p></article>
-      <article class="step" data-n="04" data-l="El despacho"><div class="ph"><img src="img/s1-900.webp" alt="Despacho en contenedor refrigerado" loading="lazy"></div><h3 class="serif">Hasta donde lo necesite</h3><p>Recogida en planta, en cualquier puerto colombiano, en su puerto destino o puerta a puerta hasta su centro logístico. Usted elige.</p></article>
-    </div>
-  </div>
+  <div class="zz" id="tour"></div>
 </section>
 
-<section class="pav" id="pabellon">
-  <div class="mono reveal" style="color:var(--lime);text-align:center">El pabellón</div>
-  <h2 class="serif reveal">Cuatro stands.<br>Un solo Hass.</h2>
-  <p class="sub reveal">Pase por cada stand y conozca nuestros formatos para foodservice, marca propia y retail.</p>
-  <div class="booths">
-    <a class="booth reveal" href="../#"><div class="no mono"><span>Stand 01</span><span>IQF</span></div><div class="stage"><img src="img/cubos.webp" alt="Cubos de aguacate IQF" loading="lazy"></div><h3 class="serif">Cubos IQF</h3><p>15×15 y 19×19 mm, congelados uno a uno.</p><span class="go">Ver ficha →</span></a>
-    <a class="booth reveal" href="../#"><div class="no mono"><span>Stand 02</span><span>Fresco</span></div><div class="stage"><img src="img/guacamole.webp" alt="Guacamole Avoloco" loading="lazy"></div><h3 class="serif">Guacamole</h3><p>Caja de 4 × 150 g o Party Pack de 1 kg.</p><span class="go">Ver ficha →</span></a>
-    <a class="booth reveal" href="../#"><div class="no mono"><span>Stand 03</span><span>Sin aditivos</span></div><div class="stage"><img src="img/pulpa.webp" alt="Pulpa de aguacate" loading="lazy"></div><h3 class="serif">Pulpa</h3><p>100 % Hass, la base de sus recetas.</p><span class="go">Ver ficha →</span></a>
-    <a class="booth reveal" href="../#"><div class="no mono"><span>Stand 04</span><span>IQF</span></div><div class="stage"><img src="img/mitades.webp" alt="Mitades de aguacate" loading="lazy"></div><h3 class="serif">Mitades</h3><p>Listas para servir, sin pelar ni partir.</p><span class="go">Ver ficha →</span></a>
-  </div>
+<section class="pav" id="productos">
+  <h2 class="serif reveal" data-t="productsTitle"></h2>
+  <p class="sub reveal"><a href="../" style="color:var(--lime);font-weight:700;text-decoration:none" data-t="viewSpecs"></a></p>
+  <div class="booths" id="prods"></div>
+</section>
+
+<section class="qual">
+  <div class="reveal"><div class="mono" style="color:var(--lime)" data-t="certEyebrow"></div><h2 class="serif" data-t="certTitle"></h2><p data-t="certP"></p></div>
+  <div class="qgrid reveal" id="certs"></div>
+</section>
+
+<section class="mk">
+  <div class="reveal"><div class="mono" style="color:var(--olive)" data-t="marketsEyebrow"></div><h2 class="serif" data-t="marketsTitle"></h2><p data-t="marketsP"></p></div>
+  <div class="mrows reveal" id="mk"></div>
 </section>
 
 <section class="avo" id="avoloco">
   <div class="reveal">
-    <div class="mono" style="font-weight:700;font-size:14px;opacity:.85">Stand invitado · Una marca de AVOPAK</div>
+    <div class="mono" style="font-weight:700;font-size:14px;opacity:.85" data-t="avEyebrow"></div>
     <h2>AvoLoco<span>Guacamole</span></h2>
-    <p>Para la lonchera, saca una bandeja y congela las demás. Para el parche, el Party Pack de 1 kg.</p>
-    <a class="btn" href="../#" style="background:var(--avg);color:var(--cream)">Conocer Avoloco →</a>
+    <p data-t="avTagline"></p>
+    <a class="btn" href="../" style="background:var(--avg);color:var(--cream)" data-t="avBtn"></a>
   </div>
   <div class="pair reveal">
-    <figure><img src="../assets/avoloco-caja.jpg" alt="Caja Avoloco de 4 bandejas" loading="lazy" style="aspect-ratio:4/5"><figcaption>Para el día a día<small>Caja de 4 × 150 g</small></figcaption></figure>
-    <figure><img src="../assets/avoloco-partypack.jpg" alt="Avoloco Party Pack 1 kg" loading="lazy"><figcaption>Para el parche<small>Party Pack · 1 kg</small></figcaption></figure>
+    <figure><img src="../assets/avoloco-caja.jpg" alt="Avoloco" loading="lazy" style="aspect-ratio:4/5"><figcaption><span data-t="avFmtATitle"></span><small data-t="avFmtATag"></small></figcaption></figure>
+    <figure><img src="../assets/avoloco-partypack.jpg" alt="Avoloco Party Pack" loading="lazy"><figcaption><span data-t="avFmtBTitle"></span><small data-t="avFmtBTag"></small></figcaption></figure>
   </div>
 </section>
 
-<section class="cta" id="reunion">
-  <div class="mono reveal" style="color:var(--lime)">La mesa de negocios</div>
-  <h2 class="serif reveal">Agende su reunión en <em>nuestro stand.</em></h2>
-  <p class="reveal">Cuéntenos sus volúmenes, formatos y destino, y le enviaremos una propuesta a la medida.</p>
-  <a class="btn btn-lime reveal" href="mailto:mgallego@avo-pak.com" style="font-size:17px;padding:19px 36px">Solicitar cotización →</a>
+<section class="cta" id="contacto">
+  <h2 class="serif reveal" data-t="ctaTitle"></h2>
+  <p class="reveal" data-t="ctaP"></p>
+  <a class="btn btn-lime reveal" href="mailto:mgallego@avo-pak.com" style="font-size:17px;padding:19px 36px" data-t="quoteArrow"></a>
 </section>
 
-<footer><span>© 2026 AVOPAK · La Ceja, Antioquia, Colombia</span><span class="mono" style="font-size:10px">100 % aguacate Hass colombiano</span></footer>
+<footer><span data-t="rights"></span><span class="mono" style="font-size:10px" data-t="certified"></span></footer>
 
-<a class="btn btn-lime float-cta" id="fcta" href="#reunion">Agendar reunión</a>
+<a class="btn btn-lime float-cta" id="fcta" href="#contacto" data-t="quote"></a>
 
+<script>
+var T={"en": {"navHome": "Home", "navProducts": "Products", "navAbout": "About", "navBrands": "Our brands", "quote": "Request a quote", "quoteArrow": "Request a quote →", "heroEyebrow": "Premium Colombian Avocado Solutions", "h1a": "Hass avocado,", "h1b": "processed to a", "h1pre": "", "h1em": "higher", "h1post": " standard.", "heroP": "Frozen cubes, guacamole, pulp and halves made from 100% Hass — supplying foodservice, private label and retail markets worldwide.", "exploreBtn": "Explore products →", "statSince": "Growing since", "statHass": "Hass avocado", "statArea": "740 acres", "statFarms": "Across 3 own farms", "whyEyebrow": "Why AVOPAK", "whyTitle": "Quality and food safety, at export scale.", "whyP": "A Colombian avocado specialist delivering consistent quality and food safety to global foodservice and private-label partners.", "productsTitle": "Our products", "viewSpecs": "View all specifications →", "certEyebrow": "Food safety & compliance", "certTitle": "Built to international standards.", "certP": "Operations in the BRC certification process, full traceability and cold-chain integrity — so every shipment meets the regulatory requirements of your market.", "marketsEyebrow": "Export ready", "marketsTitle": "From Colombia to any market in the world.", "marketsP": "We have the capacity and the processes to supply any market. You choose how to receive your order:", "ctaTitle": "Let's build your avocado supply.", "ctaP": "Tell us your volumes, formats and destination — we'll come back with a tailored proposal.", "avEyebrow": "A brand by AVOPAK", "avTagline": "Colombian guacamole. Pick one, freeze the rest.", "avFmtATag": "Box of 4 trays · 4 × 150 g", "avFmtATitle": "For every day", "avFmtBTag": "Party Pack · 1 kg", "avFmtBTitle": "For the party", "langLabel": "Language", "rights": "© 2026 AVOPAK. All rights reserved.", "certified": "100% COLOMBIAN HASS AVOCADO", "footerP": "Premium Colombian avocado solutions for global foodservice, retail and private-label markets.", "colombia": "Colombia", "positioning": [{"title": "Quality excellence", "body": "Rigorous sourcing and selection ensure only premium-grade Hass meets our standards."}, {"title": "Food-safety compliance", "body": "Food-safety protocols at every stage and lab release on every lot."}, {"title": "Consistency guarantee", "body": "Three owned farms and 300 planted hectares enable reliable, year-round supply."}, {"title": "Competitive advantage", "body": "Colombian origin and a proven track record build trust and premium positioning."}], "certs": [{"name": "BRC in progress", "desc": "Working toward one of the most demanding food-safety certifications in the world."}, {"name": "Lab release", "desc": "Finished product released by our own lab and an external lab."}, {"name": "Full traceability", "desc": "Origin-to-shipment tracking on every batch."}, {"name": "Cold-chain integrity", "desc": "IQF and controlled logistics preserve quality."}], "markets": [{"region": "Pickup at our plant", "places": "La Ceja, Colombia"}, {"region": "Any Colombian port", "places": "The one you choose"}, {"region": "Destination port", "places": "Wherever you need it"}, {"region": "Door to door", "places": "To your distribution center"}], "prods": [{"name": "IQF Avocado Cubes", "tag": "Cut & Frozen"}, {"name": "Guacamole", "tag": "Fresh & Natural"}, {"name": "Frozen Avocado Pulp", "tag": "IQF · No additives"}, {"name": "Avocado Halves", "tag": "IQF Frozen"}], "megaA": "Hass", "megaB": "Avocado.", "statFormats": "Product formats", "langName": "English", "mq": ["IQF cubes", "Guacamole", "Frozen pulp", "IQF halves", "BRC in progress", "La Ceja, Antioquia", "Export ready"], "tourEyebrow": "The journey", "tourTitleA": "From our farms", "tourTitleB": "to your ", "tourTitleEm": "port.", "tourP": "This is how a Colombian Hass avocado travels from the tree to your market.", "tour": [["The farm", "Quality starts on the farm", "Three owned farms and 300 hectares of Hass in Antioquia. Quality starts before the fruit reaches the plant."], ["The harvest", "Harvested at its best", "Every avocado is harvested at optimal ripeness to preserve its color, flavor and texture."], ["The plant", "Our plant in La Ceja", "The fruit is washed and sanitized. Every day our quality team releases each area zone by zone, and finished product is released by our own lab and an external lab."], ["Shipping", "Wherever you need it", "Pickup at our plant, at any Colombian port, at your destination port, or door to door to your distribution center."]], "avBtn": "Discover Avoloco →", "specs": "View specs →"}, "es": {"navHome": "Inicio", "navProducts": "Productos", "navAbout": "Nosotros", "navBrands": "Nuestras marcas", "quote": "Solicitar cotización", "quoteArrow": "Solicitar cotización →", "heroEyebrow": "Soluciones premium de aguacate colombiano", "h1a": "Aguacate Hass,", "h1b": "procesado con", "h1pre": "estándar ", "h1em": "superior", "h1post": ".", "heroP": "Cubos congelados, guacamole, pulpa y mitades hechos con 100 % aguacate Hass, para foodservice, marcas propias y retail en todo el mundo.", "exploreBtn": "Ver productos →", "statSince": "Cultivando desde", "statHass": "Aguacate Hass", "statArea": "300 hectáreas", "statFarms": "En 3 fincas propias", "whyEyebrow": "Por qué AVOPAK", "whyTitle": "Calidad e inocuidad alimentaria a escala de exportación.", "whyP": "Especialistas colombianos en aguacate que entregan calidad constante e inocuidad a socios de foodservice y marca propia en todo el mundo.", "productsTitle": "Nuestros productos", "viewSpecs": "Ver todas las especificaciones →", "certEyebrow": "Inocuidad y cumplimiento", "certTitle": "Construido sobre estándares internacionales.", "certP": "Operaciones en proceso de certificación BRC, trazabilidad total y cadena de frío íntegra, para que cada despacho cumpla los requisitos regulatorios de su mercado.", "marketsEyebrow": "Listos para exportar", "marketsTitle": "De Colombia a cualquier mercado del mundo.", "marketsP": "Tenemos la capacidad y los procesos para abastecer cualquier mercado. Usted elige cómo recibir su pedido:", "ctaTitle": "Construyamos juntos su abastecimiento de aguacate.", "ctaP": "Cuéntenos sus volúmenes, formatos y destino, y le enviaremos una propuesta a la medida.", "avEyebrow": "Una marca de AVOPAK", "avTagline": "Guacamole colombiano. Saca una, congela las demás.", "avFmtATag": "Caja de 4 bandejas · 4 × 150 g", "avFmtATitle": "Para el día a día", "avFmtBTag": "Party Pack · 1 kg", "avFmtBTitle": "Para el parche", "langLabel": "Idioma", "rights": "© 2026 AVOPAK. Todos los derechos reservados.", "certified": "100 % AGUACATE HASS COLOMBIANO", "footerP": "Soluciones premium de aguacate colombiano para foodservice, retail y marcas propias en todo el mundo.", "colombia": "Colombia", "positioning": [{"title": "Excelencia en calidad", "body": "Un abastecimiento y una selección rigurosos garantizan que solo el Hass de calidad premium cumpla nuestros estándares."}, {"title": "Cumplimiento en inocuidad", "body": "Protocolos de inocuidad en cada etapa y liberación de cada lote en laboratorio."}, {"title": "Garantía de consistencia", "body": "Tres fincas propias y 300 hectáreas sembradas permiten un abastecimiento confiable todo el año."}, {"title": "Ventaja competitiva", "body": "El origen colombiano y una trayectoria comprobada generan confianza y un posicionamiento premium."}], "certs": [{"name": "BRC en proceso", "desc": "Avanzamos hacia una de las certificaciones de inocuidad más exigentes del mundo."}, {"name": "Liberación en laboratorio", "desc": "Producto terminado liberado en laboratorio propio y externo."}, {"name": "Trazabilidad total", "desc": "Seguimiento de cada lote, desde el origen hasta el despacho."}, {"name": "Cadena de frío", "desc": "El IQF y una logística controlada conservan la calidad."}], "markets": [{"region": "Recogida en planta", "places": "La Ceja, Colombia"}, {"region": "Cualquier puerto colombiano", "places": "El que usted elija"}, {"region": "Puerto destino", "places": "Donde lo necesite"}, {"region": "Puerta a puerta", "places": "Hasta su centro logístico"}], "prods": [{"name": "Cubos de aguacate IQF", "tag": "Cortado y congelado"}, {"name": "Guacamole", "tag": "Fresco y natural"}, {"name": "Pulpa de aguacate congelada", "tag": "IQF · Sin aditivos"}, {"name": "Mitades de aguacate", "tag": "Congelado IQF"}], "megaA": "Aguacate", "megaB": "Hass.", "statFormats": "Formatos de producto", "langName": "Español", "mq": ["Cubos IQF", "Guacamole", "Pulpa congelada", "Mitades IQF", "BRC en proceso", "La Ceja, Antioquia", "Listos para exportar"], "tourEyebrow": "El recorrido", "tourTitleA": "De la finca", "tourTitleB": "a su ", "tourTitleEm": "puerto.", "tourP": "Así llega un aguacate Hass colombiano desde el árbol hasta su mercado.", "tour": [["La finca", "La calidad empieza en la finca", "Tres fincas propias y 300 hectáreas sembradas de Hass en Antioquia. La calidad empieza antes de que la fruta llegue a la planta."], ["La cosecha", "Cosechado en su punto", "Cada aguacate se cosecha en su punto óptimo de madurez para conservar su color, su sabor y su textura."], ["La planta", "Nuestra planta en La Ceja", "La fruta se lava y se desinfecta. Cada día el equipo de calidad libera zona por zona, y el producto terminado se libera en laboratorio propio y externo."], ["El despacho", "Hasta donde lo necesite", "Recogida en planta, en cualquier puerto colombiano, en su puerto destino o puerta a puerta hasta su centro logístico."]], "avBtn": "Conocer Avoloco →", "specs": "Ver ficha →"}, "zh": {"navHome": "首页", "navProducts": "产品", "navAbout": "关于我们", "navBrands": "旗下品牌", "quote": "索取报价", "quoteArrow": "索取报价 →", "heroEyebrow": "哥伦比亚优质牛油果解决方案", "h1a": "哈斯牛油果，", "h1b": "精心加工，", "h1pre": "", "h1em": "更高", "h1post": "标准。", "heroP": "冷冻牛油果丁、牛油果酱、果肉和半切牛油果，均采用100%哈斯牛油果制成，供应全球餐饮服务、自有品牌和零售市场。", "exploreBtn": "浏览产品 →", "statSince": "种植始于", "statHass": "哈斯牛油果", "statArea": "300公顷", "statFarms": "分布于3座自有农场", "whyEyebrow": "为什么选择 AVOPAK", "whyTitle": "出口规模的品质与食品安全。", "whyP": "哥伦比亚牛油果专业企业，为全球餐饮服务和自有品牌合作伙伴提供稳定的品质与食品安全保障。", "productsTitle": "我们的产品", "viewSpecs": "查看全部规格 →", "certEyebrow": "食品安全与合规", "certTitle": "遵循国际标准。", "certP": "BRC认证进行中，全程可追溯，冷链完整，确保每批货物符合您所在市场的法规要求。", "marketsEyebrow": "出口就绪", "marketsTitle": "从哥伦比亚到全球任何市场。", "marketsP": "我们具备供应任何市场的产能与流程。收货方式由您选择：", "ctaTitle": "携手打造您的牛油果供应链。", "ctaP": "告诉我们您的需求量、规格和目的地，我们将为您提供定制方案。", "avEyebrow": "AVOPAK 旗下品牌", "avTagline": "哥伦比亚牛油果酱。取一盒，其余冷冻保存。", "avFmtATag": "每箱4盒 · 4 × 150 g", "avFmtATitle": "日常之选", "avFmtBTag": "派对装 · 1 kg", "avFmtBTitle": "聚会之选", "langLabel": "语言", "rights": "© 2026 AVOPAK 版权所有。", "certified": "100%哥伦比亚哈斯牛油果", "footerP": "为全球餐饮服务、零售和自有品牌市场提供哥伦比亚优质牛油果解决方案。", "colombia": "哥伦比亚", "positioning": [{"title": "卓越品质", "body": "严格的采购与筛选，确保只有优质哈斯牛油果达到我们的标准。"}, {"title": "食品安全合规", "body": "每个环节执行食品安全规程，每批产品经实验室放行。"}, {"title": "稳定供应保障", "body": "三座自有农场、300公顷种植面积，实现全年稳定供应。"}, {"title": "竞争优势", "body": "哥伦比亚原产地与可靠的业绩记录，建立信任与高端定位。"}], "certs": [{"name": "BRC认证进行中", "desc": "正在申请全球最严格的食品安全认证之一。"}, {"name": "实验室放行", "desc": "成品经自有实验室和外部实验室检验后放行。"}, {"name": "全程可追溯", "desc": "每批产品从原产地到发货全程追踪。"}, {"name": "冷链完整", "desc": "IQF速冻与受控物流，保持产品品质。"}], "markets": [{"region": "工厂自提", "places": "哥伦比亚拉塞哈"}, {"region": "哥伦比亚任一港口", "places": "由您选择"}, {"region": "目的港交货", "places": "您指定的任何港口"}, {"region": "门到门", "places": "直达您的物流中心"}], "prods": [{"name": "IQF速冻牛油果丁", "tag": "切丁速冻"}, {"name": "牛油果酱", "tag": "新鲜天然"}, {"name": "冷冻牛油果果肉", "tag": "IQF · 无添加"}, {"name": "牛油果半切", "tag": "IQF速冻"}], "megaA": "哈斯", "megaB": "牛油果。", "statFormats": "产品规格", "langName": "中文", "mq": ["IQF牛油果丁", "牛油果酱", "冷冻果肉", "IQF半切", "BRC认证进行中", "哥伦比亚拉塞哈", "出口就绪"], "tourEyebrow": "从农场到港口", "tourTitleA": "从我们的农场", "tourTitleB": "到您的", "tourTitleEm": "港口。", "tourP": "一颗哥伦比亚哈斯牛油果，从果树到您的市场的旅程。", "tour": [["农场", "品质从农场开始", "三座自有农场，300公顷哈斯牛油果种植园，位于安蒂奥基亚。果实进厂之前，品质管控就已开始。"], ["采收", "最佳成熟度采收", "每颗牛油果均在最佳成熟度采收，保留色泽、风味与口感。"], ["加工厂", "拉塞哈自有加工厂", "果实经过清洗和消毒。质量团队每天逐区检查放行，成品经自有实验室和外部实验室检验后放行。"], ["发货", "送达您需要的地方", "工厂自提、哥伦比亚任一港口、目的港交货，或门到门直达您的物流中心。"]], "avBtn": "了解 Avoloco →", "specs": "查看规格 →"}};
+var IMG=['img/cubos.webp','img/guacamole.webp','img/pulpa.webp','img/mitades.webp'];
+var TIMG=['img/s2-900.webp','img/s5-900.webp','../assets/hero/1-800.webp','img/s1-900.webp'];
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function render(L){
+  var u=T[L]||T.en; document.documentElement.lang=L;
+  document.querySelectorAll('[data-t]').forEach(function(el){var v=u[el.dataset.t]; if(v!=null) el.textContent=v;});
+  var hb=u.h1b.trim();hb=hb.charAt(0).toUpperCase()+hb.slice(1);document.getElementById('heroLine').innerHTML=esc(hb)+' '+esc(u.h1pre)+'<em>'+esc(u.h1em)+'</em>'+esc(u.h1post);
+  document.getElementById('tourTitle').innerHTML=esc(u.tourTitleA)+'<br>'+esc(u.tourTitleB)+'<em>'+esc(u.tourTitleEm)+'</em>';
+  var mq=u.mq.concat(u.mq).map(function(s){return '<span>'+esc(s)+'</span>'}).join(''); document.getElementById('mq').innerHTML=mq;
+  document.getElementById('why').innerHTML=u.positioning.map(function(p,i){return '<div class="card reveal in"><div class="n">0'+(i+1)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.body)+'</p></div>'}).join('');
+  document.getElementById('tour').innerHTML=u.tour.map(function(s,i){return '<article class="step reveal"><div class="ph"><img src="'+TIMG[i]+'" alt="" loading="lazy"'+(i==2?' style="object-position:center 70%"':'')+'></div><div><div class="big">0'+(i+1)+'</div><div class="lab mono">'+esc(s[0])+'</div><h3>'+esc(s[1])+'</h3><p>'+esc(s[2])+'</p></div></article>'}).join('');
+  document.getElementById('prods').innerHTML=u.prods.map(function(p,i){return '<a class="booth reveal in" href="../"><div class="no mono"><span>0'+(i+1)+'</span><span>'+esc(p.tag)+'</span></div><div class="stage"><img src="'+IMG[i]+'" alt="'+esc(p.name)+'" loading="lazy"></div><h3 class="serif">'+esc(p.name)+'</h3><span class="go">'+esc(u.specs)+'</span></a>'}).join('');
+  document.getElementById('certs').innerHTML=u.certs.map(function(c){return '<div><b>'+esc(c.name)+'</b><span>'+esc(c.desc)+'</span></div>'}).join('');
+  document.getElementById('mk').innerHTML=u.markets.map(function(m,i){return '<div><i>0'+(i+1)+'</i><b>'+esc(m.region)+'</b><span>'+esc(m.places)+'</span></div>'}).join('');
+  document.getElementById('lang').value=L;
+  if(window.__obs) document.querySelectorAll('.reveal:not(.in)').forEach(function(el){window.__obs.observe(el)});
+}
+var LANG=(function(){try{return localStorage.getItem('avopak-lang')||'en'}catch(e){return 'en'}})();
+render(LANG);
+document.getElementById('lang').addEventListener('change',function(e){try{localStorage.setItem('avopak-lang',e.target.value)}catch(_){} render(e.target.value);});
+</script>
 <script>
 (function(){
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -287,18 +361,14 @@ footer{border-top:1px solid rgba(245,240,228,.14);padding:30px clamp(20px,4vw,56
   var nav=document.getElementById('nav'),f=document.getElementById('fcta');
   addEventListener('scroll',function(){var y=scrollY;nav.classList.toggle('solid',y>40);f.classList.toggle('show',y>innerHeight*.9&&y<document.body.scrollHeight-innerHeight*1.6);},{passive:true});
   /* counters */
-  var counted=false;function count(){if(counted)return;counted=true;document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,t0=null;function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1600);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);}requestAnimationFrame(st);});}
-  setTimeout(count,reduce?0:2600);
+  var counted=false;function count(){if(counted)return;counted=true;document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,fr=+(el.dataset.from||0),t0=null;function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1600);el.textContent=Math.round(fr+(to-fr)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);}requestAnimationFrame(st);});}
+  setTimeout(count,reduce?0:1700);
   /* reveal */
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});
+  var io=window.__obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-  /* tour */
-  var steps=[].slice.call(document.querySelectorAll('.step')),tn=document.getElementById('tnum'),tl=document.getElementById('tlabel'),tb=document.getElementById('tbar');
-  var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){steps.forEach(function(s){s.classList.toggle('on',s===e.target)});tn.textContent=e.target.dataset.n;tl.textContent=e.target.dataset.l;tb.style.width=(steps.indexOf(e.target)+1)*25+'%';}})},{rootMargin:'-45% 0px -45% 0px'});
-  steps.forEach(function(s){io2.observe(s)});
   /* booth tilt + spotlight (desktop) */
   if(!reduce&&matchMedia('(hover:hover)').matches){
-    document.querySelectorAll('.booth').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;b.style.transform='rotateY('+(x*14)+'deg) rotateX('+(-y*14)+'deg)';});b.addEventListener('mouseleave',function(){b.style.transform='';});});
+    document.addEventListener('mousemove',function(){},{passive:true});document.querySelectorAll('.booth').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;b.style.transform='rotateY('+(x*14)+'deg) rotateX('+(-y*14)+'deg)';});b.addEventListener('mouseleave',function(){b.style.transform='';});});
     var sp=document.getElementById('spot');addEventListener('mousemove',function(e){sp.style.left=e.clientX+'px';sp.style.top=e.clientY+'px';},{passive:true});
   }
 })();
