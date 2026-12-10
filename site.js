@@ -27,6 +27,7 @@
     if(window.__obs) document.querySelectorAll('.reveal:not(.in)').forEach(function(el){window.__obs.observe(el)});
     tilt();
   }
+  window.__render=function(){render(document.documentElement.lang)};
   var LANG=(function(){try{return localStorage.getItem('avopak-lang')||'en'}catch(e){return 'en'}})();
   window.__obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');window.__obs.unobserve(e.target);}})},{threshold:.12});
   document.getElementById('lang').addEventListener('change',function(e){try{localStorage.setItem('avopak-lang',e.target.value)}catch(_){} render(e.target.value);});
