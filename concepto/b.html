@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AVOPAK · Concepto de inicio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Inter:wght@400;500;600;700;800&family=Space+Mono&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/s1-1600.webp" media="(min-width: 901px)">
+<link rel="preload" as="image" href="img/s1-900.webp" media="(max-width: 900px)">
+<style>
+:root{--ink:#10150a;--olive:#2c3818;--olive2:#1c2410;--lime:#c9db6c;--lime2:#dcea8f;--cream:#f5f0e4;--paper:#ebe4d3;--gold:#f4c432;--avg:#163d1f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{margin:0;background:var(--olive2);color:var(--cream);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.mono{font-family:'Space Mono',monospace;letter-spacing:.22em;text-transform:uppercase;font-size:11px}
+.serif{font-family:Newsreader,Georgia,serif;font-weight:400}
+
+/* ---------- curtain intro ---------- */
+.curtain{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--olive2);pointer-events:none;animation:lift 1s cubic-bezier(.77,0,.18,1) 1.5s forwards}
+.curtain span{font-family:Newsreader,serif;font-size:clamp(48px,10vw,140px);letter-spacing:.12em;color:var(--cream);overflow:hidden;display:inline-flex}
+.curtain span i{font-style:normal;display:inline-block;transform:translateY(110%);animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
+.curtain small{position:absolute;bottom:12vh;color:var(--lime);opacity:0;animation:fade .6s ease .8s forwards}
+@keyframes up{to{transform:none}}
+@keyframes fade{to{opacity:1}}
+@keyframes lift{to{transform:translateY(-100%)}}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:22px clamp(20px,4vw,56px);transition:background .4s,padding .4s}
+nav.solid{background:rgba(28,36,16,.82);backdrop-filter:blur(14px);padding-top:14px;padding-bottom:14px}
+.logo{font-family:Newsreader,serif;font-size:26px;letter-spacing:.06em;text-decoration:none}
+.logo small{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.24em;opacity:.6;margin-left:10px}
+.nav-links{display:flex;gap:30px;font-size:14px;font-weight:600}
+.nav-links a{text-decoration:none;opacity:.8}
+.nav-links a:hover{opacity:1;color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:15px 26px;font-weight:700;font-size:15px;text-decoration:none;border:none;cursor:pointer;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-lime{background:var(--lime);color:var(--olive2)}
+.btn-lime:hover{background:var(--lime2)}
+.btn-ghost{border:1px solid rgba(245,240,228,.4);color:var(--cream)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity 1.4s ease}
+.slides img.on{opacity:1;animation:kb 7s linear forwards}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,21,10,.55) 0%,rgba(16,21,10,.1) 35%,rgba(16,21,10,.55) 65%,rgba(16,21,10,.95) 100%)}
+.hero-in{position:relative;z-index:2;padding:0 clamp(20px,4vw,56px) 0}
+.hero .tag{display:inline-flex;align-items:center;gap:10px;color:var(--lime);margin-bottom:22px}
+.hero .tag b{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(201,219,108,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(201,219,108,0)}100%{box-shadow:0 0 0 0 rgba(201,219,108,0)}}
+.mega{font-family:Inter,sans-serif;font-weight:800;font-size:clamp(56px,13.5vw,230px);line-height:.82;letter-spacing:-.045em;margin:0;text-transform:uppercase}
+.mega .l{display:block;overflow:hidden}
+.mega .l span{display:inline-block;transform:translateY(105%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+.mega .l:nth-child(1) span{animation-delay:1.9s}
+.mega .l:nth-child(2) span{animation-delay:2.05s}
+.mega .out{font-family:Newsreader,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.02em;color:var(--lime2);font-size:1.08em}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fade .8s ease 2.5s forwards}
+.hero-row p{font-family:Newsreader,serif;font-size:clamp(20px,2.2vw,30px);line-height:1.3;max-width:24ch;margin:0}
+.hero-row p em{color:var(--lime2)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(245,240,228,.2);margin-top:40px}
+.stats div{padding:22px clamp(20px,4vw,56px) 28px;border-right:1px solid rgba(245,240,228,.14)}
+.stats div:last-child{border-right:none}
+.stats strong{display:block;font-family:Newsreader,serif;font-weight:400;font-size:clamp(30px,3.6vw,52px);line-height:1}
+.stats span{font-size:12.5px;opacity:.7}
+.stats strong span{font-size:inherit;opacity:1}
+.dots{position:absolute;right:clamp(20px,4vw,56px);top:50%;z-index:3;display:flex;flex-direction:column;gap:8px;transform:translateY(-50%)}
+.dots i{width:3px;height:26px;border-radius:3px;background:rgba(245,240,228,.3);transition:background .4s,height .4s}
+.dots i.on{background:var(--lime);height:46px}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--lime);color:var(--olive2);overflow:hidden;white-space:nowrap;padding:18px 0;transform:rotate(-1.5deg);margin:-14px -10px 0;position:relative;z-index:5;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.marquee div{display:inline-flex;gap:40px;animation:mq 28s linear infinite;font-weight:800;font-size:clamp(18px,2.2vw,28px);letter-spacing:-.01em;text-transform:uppercase}
+.marquee div span::after{content:"✦";margin-left:40px;font-size:.7em;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- recorrido ---------- */
+.tour{position:relative;padding:clamp(90px,10vw,150px) clamp(20px,4vw,56px)}
+.tour-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:60px}
+.tour-head h2{font-size:clamp(42px,6vw,96px);line-height:.95;margin:14px 0 0;letter-spacing:-.02em}
+.tour-head h2 em{color:var(--lime)}
+.tour-head p{max-width:36ch;opacity:.75;line-height:1.6;margin:0}
+.tour-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px)}
+.tour-sticky{position:sticky;top:120px;align-self:start}
+.tour-num{font-family:Newsreader,serif;font-size:clamp(120px,16vw,240px);line-height:.8;color:var(--lime);transition:opacity .3s}
+.tour-bar{height:2px;background:rgba(245,240,228,.15);margin:30px 0;position:relative;overflow:hidden}
+.tour-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--lime);width:25%;transition:width .5s ease}
+.tour-label{font-size:clamp(26px,2.6vw,38px)}
+.steps{display:flex;flex-direction:column;gap:clamp(60px,10vh,120px)}
+.step{opacity:.35;transition:opacity .5s}
+.step.on{opacity:1}
+.step .ph{border-radius:22px;overflow:hidden;aspect-ratio:16/10;position:relative}
+.step .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.2s ease}
+.step.on .ph img{transform:scale(1)}
+.step h3{font-size:clamp(28px,3vw,42px);margin:26px 0 10px}
+.step p{opacity:.75;line-height:1.65;margin:0;max-width:52ch}
+
+/* ---------- pabellón ---------- */
+.pav{background:radial-gradient(ellipse at 50% -10%,#3c4a22 0%,var(--ink) 60%);padding:clamp(90px,10vw,150px) clamp(20px,4vw,56px);position:relative;overflow:hidden}
+.pav h2{font-size:clamp(42px,6vw,96px);line-height:.95;margin:14px 0 16px;letter-spacing:-.02em;text-align:center}
+.pav .sub{text-align:center;opacity:.7;max-width:46ch;margin:0 auto 70px;line-height:1.6}
+.booths{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;perspective:1200px}
+.booth{position:relative;border-radius:22px;padding:22px 22px 26px;background:linear-gradient(180deg,rgba(245,240,228,.07),rgba(245,240,228,.02));border:1px solid rgba(245,240,228,.12);transform-style:preserve-3d;transition:transform .2s ease-out,border-color .3s;text-decoration:none;display:block;overflow:hidden}
+.booth:hover{border-color:rgba(201,219,108,.6)}
+.booth::before{content:"";position:absolute;left:50%;top:-40%;width:140%;height:90%;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(245,240,228,.22),transparent 60%);opacity:.5;transition:opacity .4s;pointer-events:none}
+.booth:hover::before{opacity:1}
+.booth .no{display:flex;justify-content:space-between;color:var(--lime)}
+.booth .stage{aspect-ratio:1/1;display:grid;place-items:center;margin:16px 0 8px;position:relative}
+.booth .stage::after{content:"";position:absolute;bottom:6%;left:18%;right:18%;height:16px;border-radius:50%;background:rgba(0,0,0,.55);filter:blur(10px)}
+.booth .stage img{width:78%;border-radius:14px;position:relative;z-index:1;animation:float 5s ease-in-out infinite;transform:translateZ(40px)}
+.booth:nth-child(2) .stage img{animation-delay:-1.2s}.booth:nth-child(3) .stage img{animation-delay:-2.4s}.booth:nth-child(4) .stage img{animation-delay:-3.6s}
+@keyframes float{50%{translate:0 -12px}}
+.booth h3{font-size:27px;margin:0 0 6px}
+.booth p{font-size:13.5px;opacity:.7;margin:0 0 14px;line-height:1.5}
+.booth .go{font-size:13px;font-weight:700;color:var(--lime)}
+
+/* ---------- avoloco ---------- */
+.avo{background:var(--lime);color:var(--avg);padding:clamp(90px,10vw,140px) clamp(20px,4vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center;overflow:hidden}
+.avo h2{font-family:Fredoka,Inter,sans-serif;font-weight:800;font-size:clamp(64px,10vw,150px);line-height:.85;margin:16px 0 18px;letter-spacing:-.03em}
+.avo h2 span{display:block;color:var(--gold);-webkit-text-stroke:3px var(--avg);paint-order:stroke fill;font-size:.42em;letter-spacing:0;margin-left:.4em}
+.avo p{font-size:19px;line-height:1.55;max-width:30ch;margin:0 0 30px}
+.avo .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.avo .pair figure{margin:0;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(22,61,31,.25);transition:transform .4s}
+.avo .pair figure:nth-child(1){transform:rotate(-3deg) translateY(20px)}
+.avo .pair figure:nth-child(2){transform:rotate(3deg)}
+.avo .pair figure:hover{transform:rotate(0) scale(1.04)}
+.avo figcaption{padding:14px 18px 18px;font-weight:700;font-size:15px}
+.avo figcaption small{display:block;font-weight:500;opacity:.7;margin-top:3px}
+.avo .pair img{aspect-ratio:4/5;object-fit:cover;width:100%}
+
+/* ---------- cta ---------- */
+.cta{padding:clamp(100px,12vw,180px) clamp(20px,4vw,56px);text-align:center;position:relative;overflow:hidden}
+.cta h2{font-size:clamp(46px,8vw,130px);line-height:.92;margin:16px auto 26px;letter-spacing:-.025em;max-width:14ch}
+.cta h2 em{color:var(--lime)}
+.cta p{opacity:.75;max-width:44ch;margin:0 auto 40px;line-height:1.6;font-size:17px}
+footer{border-top:1px solid rgba(245,240,228,.14);padding:30px clamp(20px,4vw,56px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:13px;opacity:.7}
+
+.float-cta{position:fixed;right:22px;bottom:22px;z-index:60;box-shadow:0 14px 34px rgba(0,0,0,.35);opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s}
+.float-cta.show{opacity:1;transform:none}
+.spot{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(201,219,108,.10),transparent 65%);transform:translate(-50%,-50%);left:-999px;top:-999px;mix-blend-mode:screen}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width: 900px){
+  .nav-links{display:none}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats div:nth-child(2){border-right:none}
+  .stats div{padding:16px 20px 18px;border-bottom:1px solid rgba(245,240,228,.12)}
+  .dots{display:none}
+  .tour-grid{grid-template-columns:1fr}
+  .tour-sticky{position:relative;top:0;display:none}
+  .step{opacity:1}
+  .booths{grid-template-columns:repeat(2,1fr);gap:14px}
+  .booth{padding:16px}
+  .booth h3{font-size:21px}
+  .avo{grid-template-columns:1fr}
+  .spot{display:none}
+  .mega .out{-webkit-text-stroke:1.5px var(--cream)}
+}
+@media (max-width: 480px){ .booths{grid-template-columns:1fr} }
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;transition:none !important}
+  .curtain{display:none}.mega .l span{transform:none}.hero-row{opacity:1}.reveal{opacity:1;transform:none}
+  .slides img.on{transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="curtain" aria-hidden="true">
+  <span><i style="animation-delay:.05s">A</i><i style="animation-delay:.1s">V</i><i style="animation-delay:.15s">O</i><i style="animation-delay:.2s">P</i><i style="animation-delay:.25s">A</i><i style="animation-delay:.3s">K</i></span>
+  <small class="mono">Tesoro de mi tierra</small>
+</div>
+
+<div class="spot" id="spot"></div>
+
+<nav id="nav">
+  <a class="logo" href="#">AVOPAK<small>COLOMBIA</small></a>
+  <div class="nav-links"><a href="#recorrido">El recorrido</a><a href="#pabellon">Productos</a><a href="#avoloco">Avoloco</a><a href="#reunion">Contacto</a></div>
+  <a class="btn btn-lime" href="#reunion" style="padding:11px 20px;font-size:14px">Agendar reunión</a>
+</nav>
+
+<header class="hero">
+  <div class="slides" id="slides">
+    <img class="on" src="img/s1-1600.webp" srcset="img/s1-900.webp 900w, img/s1-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="high">
+    <img data-srcset="img/s2-900.webp 900w, img/s2-1600.webp 1600w" sizes="100vw" alt="">
+    <img data-srcset="img/s3-900.webp 900w, img/s3-1600.webp 1600w" sizes="100vw" alt="">
+    <img data-srcset="img/s4-900.webp 900w, img/s4-1600.webp 1600w" sizes="100vw" alt="">
+    <img data-srcset="img/s5-900.webp 900w, img/s5-1600.webp 1600w" sizes="100vw" alt="">
+    <img data-srcset="img/s6-900.webp 900w, img/s6-1600.webp 1600w" sizes="100vw" alt="">
+  </div>
+  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="hero-in">
+    <div class="tag mono"><b></b>Abierto · Pabellón Colombia</div>
+    <h1 class="mega"><span class="l"><span>Aguacate</span></span><span class="l"><span class="out">Hass.</span></span></h1>
+    <div class="hero-row">
+      <p class="serif">Procesado en Colombia con <em>estándar superior</em>, desde nuestras fincas hasta su puerto.</p>
+      <div class="hero-cta"><a class="btn btn-lime" href="#pabellon">Recorrer el pabellón →</a><a class="btn btn-ghost" href="#reunion">Solicitar cotización</a></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div><strong><span data-count="300">0</span> ha</strong><span>Sembradas</span></div>
+    <div><strong data-count="3">0</strong><span>Fincas propias</span></div>
+    <div><strong><span data-count="100">0</span>%</strong><span>Aguacate Hass</span></div>
+    <div><strong data-count="4">0</strong><span>Formatos de producto</span></div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div>
+  <span>Cubos IQF</span><span>Guacamole</span><span>Pulpa congelada</span><span>Mitades IQF</span><span>BRC en proceso</span><span>La Ceja, Antioquia</span><span>Listos para exportar</span>
+  <span>Cubos IQF</span><span>Guacamole</span><span>Pulpa congelada</span><span>Mitades IQF</span><span>BRC en proceso</span><span>La Ceja, Antioquia</span><span>Listos para exportar</span>
+</div></div>
+
+<section class="tour" id="recorrido">
+  <div class="tour-head reveal">
+    <div><div class="mono" style="color:var(--lime)">El recorrido</div><h2 class="serif">De la finca<br>a su <em>puerto.</em></h2></div>
+    <p>Bienvenido a nuestro stand. En cuatro paradas le mostramos cómo llega un aguacate Hass colombiano desde el árbol hasta su mercado.</p>
+  </div>
+  <div class="tour-grid">
+    <div class="tour-sticky">
+      <div class="tour-num serif" id="tnum">01</div>
+      <div class="tour-bar"><i id="tbar"></i></div>
+      <div class="tour-label serif" id="tlabel">La finca</div>
+    </div>
+    <div class="steps">
+      <article class="step on" data-n="01" data-l="La finca"><div class="ph"><img src="img/s2-900.webp" alt="Fincas de aguacate en Antioquia" loading="lazy"></div><h3 class="serif">La calidad empieza en la finca</h3><p>Tres fincas propias y 300 hectáreas sembradas de Hass en las montañas de Antioquia. Antes de que la fruta llegue a la planta, ya la estamos cuidando.</p></article>
+      <article class="step" data-n="02" data-l="La cosecha"><div class="ph"><img src="img/s5-900.webp" alt="Cosecha de aguacate a mano" loading="lazy"></div><h3 class="serif">Cosechado a mano, en su punto</h3><p>Cada aguacate se corta a mano y viaja en canastilla limpia hasta la planta, para llegar entero y en su punto óptimo de madurez.</p></article>
+      <article class="step" data-n="03" data-l="La planta"><div class="ph"><img src="../assets/hero/1-800.webp" alt="Planta de AVOPAK en La Ceja" loading="lazy" style="object-position:center 70%"></div><h3 class="serif">Nuestra planta en La Ceja</h3><p>La fruta se lava y se desinfecta. Cada día el equipo de calidad libera zona por zona, y el producto terminado se libera en laboratorio propio y externo.</p></article>
+      <article class="step" data-n="04" data-l="El despacho"><div class="ph"><img src="img/s1-900.webp" alt="Despacho en contenedor refrigerado" loading="lazy"></div><h3 class="serif">Hasta donde lo necesite</h3><p>Recogida en planta, en cualquier puerto colombiano, en su puerto destino o puerta a puerta hasta su centro logístico. Usted elige.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="pav" id="pabellon">
+  <div class="mono reveal" style="color:var(--lime);text-align:center">El pabellón</div>
+  <h2 class="serif reveal">Cuatro stands.<br>Un solo Hass.</h2>
+  <p class="sub reveal">Pase por cada stand y conozca nuestros formatos para foodservice, marca propia y retail.</p>
+  <div class="booths">
+    <a class="booth reveal" href="../#"><div class="no mono"><span>Stand 01</span><span>IQF</span></div><div class="stage"><img src="img/cubos.webp" alt="Cubos de aguacate IQF" loading="lazy"></div><h3 class="serif">Cubos IQF</h3><p>15×15 y 19×19 mm, congelados uno a uno.</p><span class="go">Ver ficha →</span></a>
+    <a class="booth reveal" href="../#"><div class="no mono"><span>Stand 02</span><span>Fresco</span></div><div class="stage"><img src="img/guacamole.webp" alt="Guacamole Avoloco" loading="lazy"></div><h3 class="serif">Guacamole</h3><p>Caja de 4 × 150 g o Party Pack de 1 kg.</p><span class="go">Ver ficha →</span></a>
+    <a class="booth reveal" href="../#"><div class="no mono"><span>Stand 03</span><span>Sin aditivos</span></div><div class="stage"><img src="img/pulpa.webp" alt="Pulpa de aguacate" loading="lazy"></div><h3 class="serif">Pulpa</h3><p>100 % Hass, la base de sus recetas.</p><span class="go">Ver ficha →</span></a>
+    <a class="booth reveal" href="../#"><div class="no mono"><span>Stand 04</span><span>IQF</span></div><div class="stage"><img src="img/mitades.webp" alt="Mitades de aguacate" loading="lazy"></div><h3 class="serif">Mitades</h3><p>Listas para servir, sin pelar ni partir.</p><span class="go">Ver ficha →</span></a>
+  </div>
+</section>
+
+<section class="avo" id="avoloco">
+  <div class="reveal">
+    <div class="mono" style="font-weight:700;font-size:14px;opacity:.85">Stand invitado · Una marca de AVOPAK</div>
+    <h2>AvoLoco<span>Guacamole</span></h2>
+    <p>Para la lonchera, saca una bandeja y congela las demás. Para el parche, el Party Pack de 1 kg.</p>
+    <a class="btn" href="../#" style="background:var(--avg);color:var(--cream)">Conocer Avoloco →</a>
+  </div>
+  <div class="pair reveal">
+    <figure><img src="../assets/avoloco-caja.jpg" alt="Caja Avoloco de 4 bandejas" loading="lazy" style="aspect-ratio:4/5"><figcaption>Para el día a día<small>Caja de 4 × 150 g</small></figcaption></figure>
+    <figure><img src="../assets/avoloco-partypack.jpg" alt="Avoloco Party Pack 1 kg" loading="lazy"><figcaption>Para el parche<small>Party Pack · 1 kg</small></figcaption></figure>
+  </div>
+</section>
+
+<section class="cta" id="reunion">
+  <div class="mono reveal" style="color:var(--lime)">La mesa de negocios</div>
+  <h2 class="serif reveal">Agende su reunión en <em>nuestro stand.</em></h2>
+  <p class="reveal">Cuéntenos sus volúmenes, formatos y destino, y le enviaremos una propuesta a la medida.</p>
+  <a class="btn btn-lime reveal" href="mailto:mgallego@avo-pak.com" style="font-size:17px;padding:19px 36px">Solicitar cotización →</a>
+</section>
+
+<footer><span>© 2026 AVOPAK · La Ceja, Antioquia, Colombia</span><span class="mono" style="font-size:10px">100 % aguacate Hass colombiano</span></footer>
+
+<a class="btn btn-lime float-cta" id="fcta" href="#reunion">Agendar reunión</a>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* hero slides */
+  var imgs=[].slice.call(document.querySelectorAll('#slides img')),dots=[].slice.call(document.querySelectorAll('#dots i')),i=0;
+  function prep(k){var im=imgs[k%imgs.length];if(im&&!im.getAttribute('srcset')&&im.dataset.srcset){im.setAttribute('srcset',im.dataset.srcset);im.src=im.dataset.srcset.split(' ')[0];}}
+  prep(1);
+  if(!reduce) setInterval(function(){ if(document.hidden) return; var n=(i+1)%imgs.length; var go=function(){imgs[i].classList.remove('on');imgs[n].classList.add('on');dots.forEach(function(d,k){d.classList.toggle('on',k===n)});i=n;prep(n+1);};
+    if(imgs[n].complete&&imgs[n].naturalWidth) go(); else imgs[n].addEventListener('load',go,{once:true}); },4000);
+  /* nav */
+  var nav=document.getElementById('nav'),f=document.getElementById('fcta');
+  addEventListener('scroll',function(){var y=scrollY;nav.classList.toggle('solid',y>40);f.classList.toggle('show',y>innerHeight*.9&&y<document.body.scrollHeight-innerHeight*1.6);},{passive:true});
+  /* counters */
+  var counted=false;function count(){if(counted)return;counted=true;document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,t0=null;function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1600);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);}requestAnimationFrame(st);});}
+  setTimeout(count,reduce?0:2600);
+  /* reveal */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  /* tour */
+  var steps=[].slice.call(document.querySelectorAll('.step')),tn=document.getElementById('tnum'),tl=document.getElementById('tlabel'),tb=document.getElementById('tbar');
+  var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){steps.forEach(function(s){s.classList.toggle('on',s===e.target)});tn.textContent=e.target.dataset.n;tl.textContent=e.target.dataset.l;tb.style.width=(steps.indexOf(e.target)+1)*25+'%';}})},{rootMargin:'-45% 0px -45% 0px'});
+  steps.forEach(function(s){io2.observe(s)});
+  /* booth tilt + spotlight (desktop) */
+  if(!reduce&&matchMedia('(hover:hover)').matches){
+    document.querySelectorAll('.booth').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;b.style.transform='rotateY('+(x*14)+'deg) rotateX('+(-y*14)+'deg)';});b.addEventListener('mouseleave',function(){b.style.transform='';});});
+    var sp=document.getElementById('spot');addEventListener('mousemove',function(e){sp.style.left=e.clientX+'px';sp.style.top=e.clientY+'px';},{passive:true});
+  }
+})();
+</script>
+</body>
+</html>
