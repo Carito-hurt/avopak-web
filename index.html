@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AVOPAK · Premium Colombian Avocado</title>
+<meta name="description" content="Hass avocado from Colombia: IQF cubes, guacamole, pulp and halves for foodservice, private label and retail.">
+<script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"vendor/react.production.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"vendor/react-dom.production.min.js"};</script>
+<script src="./support.js"></script>
+</head>
+<body>
+<template id="__bundler_thumbnail" data-bg-color="#37461f">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#37461f"/>
+    <text x="600" y="400" font-family="Georgia, serif" font-size="150" fill="#dcea8f" text-anchor="middle" dominant-baseline="middle" letter-spacing="4">AVOPAK</text>
+    <circle cx="435" cy="470" r="9" fill="#c9db6c"/>
+    <text x="600" y="480" font-family="monospace" font-size="22" fill="#f5f0e4" text-anchor="middle" letter-spacing="10">COLOMBIA</text>
+  </svg>
+</template>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=Space+Mono:wght@400;700&amp;family=Fredoka:wght@500;600;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;family=Noto+Serif+SC:wght@400;500&amp;display=swap" rel="stylesheet">
+<script src="image-slot.js"></script>
+<style>
+  html,body{margin:0;padding:0}
+  *{box-sizing:border-box}
+  body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  @keyframes avfade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes pmfloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-26px) rotate(3deg)}}
+  @keyframes pmpop{0%{opacity:0;transform:translateY(60px) scale(.7) rotate(-12deg)}60%{opacity:1;transform:translateY(-14px) scale(1.05) rotate(4deg)}100%{opacity:1;transform:translateY(0) scale(1) rotate(-3deg)}}
+  @keyframes pmspin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+  .pm-mascot{animation:pmpop .9s cubic-bezier(.34,1.56,.64,1) both}
+  .pm-mascot img{display:block;animation:pmfloat 4s ease-in-out infinite;filter:drop-shadow(0 26px 30px rgba(24,31,13,.28))}
+  .pm-mascot:hover img{animation:pmfloat 1.6s ease-in-out infinite}
+  image-slot{display:block}
+</style>
+</helmet>
+<div style="--ink:#181f0d;--olive:#37461f;--olive2:#28331a;--lime:#c9db6c;--lime2:#dcea8f;--cream:#f5f0e4;--paper:#ebe4d3;--line:rgba(24,31,13,.13);--muted:rgba(24,31,13,.62);background:var(--cream);color:var(--ink);font-family:'Hanken Grotesk','Noto Sans SC',system-ui,sans-serif;min-height:100vh;overflow-x:hidden">
+
+  <!-- NAV -->
+  <nav style="position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px clamp(20px,5vw,64px);background:rgba(245,240,228,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)">
+    <button onClick="{{ goHome }}" style="display:flex;align-items:baseline;gap:10px;background:none;border:none;cursor:pointer;padding:0">
+      <span style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:500;font-size:26px;letter-spacing:.02em;color:var(--olive)">AVOPAK</span>
+      <span style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:10px;letter-spacing:.24em;color:var(--muted);text-transform:uppercase">{{ t.colombia }}</span>
+    </button>
+    <div style="display:flex;align-items:center;gap:clamp(14px,2.4vw,34px)">
+      <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;font-family:inherit;font-size:14.5px;font-weight:600;color:{{ navHome }};padding:6px 0">{{ t.navHome }}</button>
+      <button onClick="{{ goProducts }}" style="background:none;border:none;cursor:pointer;font-family:inherit;font-size:14.5px;font-weight:600;color:{{ navProducts }};padding:6px 0">{{ t.navProducts }}</button>
+      <button onClick="{{ goAbout }}" style="background:none;border:none;cursor:pointer;font-family:inherit;font-size:14.5px;font-weight:600;color:{{ navAbout }};padding:6px 0">{{ t.navAbout }}</button>
+      <button onClick="{{ goBrand }}" style="background:none;border:none;cursor:pointer;font-family:inherit;font-size:14.5px;font-weight:600;color:{{ navBrand }};padding:6px 0">{{ t.navBrands }}</button>
+      <div id="lang-menu" style="position:relative">
+        <button onClick="{{ toggleLang }}" aria-label="{{ t.langLabel }}" aria-expanded="{{ langOpen }}" style="display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--line);border-radius:999px;padding:9px 13px 9px 12px;cursor:pointer;font-family:'Space Mono','Noto Sans SC',monospace;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--olive)" style-hover="border-color:var(--olive)">
+          <img src="assets/icon-globe.svg" alt="" style="width:16px;height:16px;display:block">
+          <span>{{ langShort }}</span>
+          <img src="assets/icon-chevron.svg" alt="" style="width:12px;height:12px;display:block;transition:transform .2s ease;transform:{{ chevronRot }}">
+        </button>
+        <sc-if value="{{ langOpen }}" hint-placeholder-val="{{ false }}">
+          <div role="menu" style="position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:var(--cream);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(24,31,13,.16);padding:6px;z-index:60;animation:avfade .18s ease both">
+            <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding:10px 12px 8px">{{ t.langLabel }}</div>
+            <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
+              <button role="menuitemradio" aria-checked="{{ l.active }}" onClick="{{ l.pick }}" style="display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;background:{{ l.bg }};border:none;border-radius:10px;padding:11px 12px;cursor:pointer;font-family:inherit;font-size:14.5px;font-weight:600;color:var(--ink);text-align:left" style-hover="background:var(--paper)">
+                <span style="display:flex;align-items:center;gap:12px"><span style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.08em;color:var(--olive);min-width:30px">{{ l.short }}</span><span>{{ l.name }}</span></span>
+                <img src="assets/icon-check.svg" alt="" style="width:14px;height:14px;display:block;opacity:{{ l.checkOp }}">
+              </button>
+            </sc-for>
+          </div>
+        </sc-if>
+      </div>
+      <button onClick="{{ goContact }}" style="display:inline-flex;align-items:center;gap:8px;background:var(--olive);color:var(--cream);border:none;cursor:pointer;font-family:inherit;font-size:14px;font-weight:600;padding:11px 20px;border-radius:999px" style-hover="background:var(--olive2)">{{ t.quote }}</button>
+    </div>
+  </nav>
+
+  <div key="{{ page }}">
+
+  <!-- ============ HOME ============ -->
+  <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+  <div>
+    <!-- HERO -->
+    
+
+    <!-- POSITIONING -->
+    <section style="background:var(--olive);color:var(--cream);padding:clamp(56px,7vw,104px) clamp(20px,5vw,64px) clamp(64px,8vw,120px)">
+      
+    <div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(32px,5vw,72px); align-items: center; position: relative">
+        <div>
+          <div style="display:inline-flex;align-items:center;gap:9px;font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);margin-bottom:26px">
+            <span style="width:7px;height:7px;border-radius:50%;background:var(--lime);display:inline-block"></span>{{ t.heroEyebrow }}
+          </div>
+          <h1 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(42px,6vw,82px);line-height:1.02;letter-spacing:-.015em;margin:0 0 24px">{{ t.h1a }}<br>{{ t.h1b }}<br>{{ t.h1pre }}<span style="font-style:italic;color:var(--lime2)">{{ t.h1em }}</span>{{ t.h1post }}</h1>
+          <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.6;color:rgba(245,240,228,.8);max-width:34ch;margin:0 0 36px">{{ t.heroP }}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px">
+            <button onClick="{{ goProducts }}" style="display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:var(--olive2);border:none;cursor:pointer;font-family:inherit;font-size:15px;font-weight:700;padding:15px 28px;border-radius:999px" style-hover="background:var(--lime2)">{{ t.exploreBtn }}</button>
+            <button onClick="{{ goContact }}" style="background:transparent;color:var(--cream);border:1px solid rgba(245,240,228,.35);cursor:pointer;font-family:inherit;font-size:15px;font-weight:600;padding:15px 28px;border-radius:999px" style-hover="border-color:var(--cream)">{{ t.quote }}</button>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,54px);margin-top:52px;padding-top:32px;border-top:1px solid rgba(245,240,228,.18)">
+            <div><div style="font-family:'Newsreader','Noto Serif SC',serif;font-size:34px;line-height:1">2018</div><div style="font-size:12.5px;color:rgba(245,240,228,.65);margin-top:4px">{{ t.statSince }}</div></div>
+            <div><div style="font-family:'Newsreader','Noto Serif SC',serif;font-size:34px;line-height:1">100%</div><div style="font-size:12.5px;color:rgba(245,240,228,.65);margin-top:4px">{{ t.statHass }}</div></div>
+            <div><div style="font-family:'Newsreader','Noto Serif SC',serif;font-size:34px;line-height:1">{{ t.statArea }}</div><div style="font-size:12.5px;color:rgba(245,240,228,.65);margin-top:4px">{{ t.statFarms }}</div></div>
+          </div>
+        </div><image-slot id="home-hero" style="width: 527px; aspect-ratio: 3/4; border-radius: 20px; height: 665px" shape="rounded" radius="20" placeholder="Drop hero photo — fresh Hass avocados"></image-slot>
+        <div style="position: fixed; left: 61px; background: var(--cream); color: var(--ink); padding: 16px 20px; border-radius: 14px; box-shadow: 0 18px 40px rgba(0,0,0,.22); max-width: 220px; top: 870px">
+            <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)">{{ t.originLabel }}</div>
+            <div style="font-family:'Newsreader','Noto Serif SC',serif;font-size:20px;margin-top:2px">{{ t.originText }}</div>
+          </div><div style="position:relative">
+          
+          
+        </div>
+      </div></section><section style="max-width:1240px;margin:0 auto;padding:clamp(64px,7vw,104px) clamp(20px,5vw,64px)">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:48px">
+        <div>
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);margin-bottom:14px">{{ t.whyEyebrow }}</div>
+          <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(30px,4vw,50px);line-height:1.06;letter-spacing:-.01em;margin:0;max-width:16ch">{{ t.whyTitle }}</h2>
+        </div>
+        <p style="font-size:16px;line-height:1.6;color:var(--muted);max-width:38ch;margin:0">{{ t.whyP }}</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+        <sc-for list="{{ positioning }}" as="p" hint-placeholder-count="4">
+          <div style="background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px 24px;min-height:230px;display:flex;flex-direction:column">
+            
+            <h3 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:500;font-size:23px;line-height:1.1;margin:20px 0 10px">{{ p.title }}</h3>
+            <p style="font-size:14px;line-height:1.55;color:var(--muted);margin:0">{{ p.body }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <!-- PRODUCTS PREVIEW -->
+    <section style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(64px,7vw,104px) clamp(20px,5vw,64px)">
+        <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:44px">
+          <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(30px,4vw,50px);letter-spacing:-.01em;margin:0">{{ t.productsTitle }}</h2>
+          <button onClick="{{ goProducts }}" style="background:none;border:none;cursor:pointer;font-family:inherit;font-size:14.5px;font-weight:700;color:var(--olive);text-decoration:underline;text-underline-offset:5px">{{ t.viewSpecs }}</button>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:22px">
+          <sc-for list="{{ products }}" as="pr" hint-placeholder-count="4">
+            <button onClick="{{ goProducts }}" style="text-align:left;background:var(--cream);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;font-family:inherit;padding:0;display:flex;flex-direction:column" style-hover="border-color:var(--olive)">
+              
+              <image-slot id="{{ pr.homeSlot }}" style="width: 261px; aspect-ratio: 4/5; background: var(--paper); height: 260px" shape="rect" fit="contain" placeholder="{{ pr.name }}"></image-slot><div style="padding:20px 20px 22px">
+                <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--olive);margin-bottom:8px">{{ pr.tag }}</div>
+                <h3 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:500;font-size:21px;line-height:1.15;margin:0">{{ pr.name }}</h3>
+              </div>
+            </button>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section style="background:var(--olive2);color:var(--cream)">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(52px,6vw,84px) clamp(20px,5vw,64px);display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,5vw,72px);align-items:center">
+        <div>
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);margin-bottom:16px">{{ t.certEyebrow }}</div>
+          <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(28px,3.6vw,44px);line-height:1.08;margin:0 0 16px">{{ t.certTitle }}</h2>
+          <p style="font-size:16px;line-height:1.6;color:rgba(245,240,228,.78);margin:0;max-width:44ch">{{ t.certP }}</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px">
+          <sc-for list="{{ certs }}" as="c" hint-placeholder-count="4">
+            <div style="border:1px solid rgba(245,240,228,.22);border-radius:14px;padding:22px 20px">
+              <div style="font-family:'Newsreader','Noto Serif SC',serif;font-size:22px;color:var(--lime2)">{{ c.name }}</div>
+              <div style="font-size:13px;line-height:1.5;color:rgba(245,240,228,.7);margin-top:6px">{{ c.desc }}</div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARKETS -->
+    <section style="max-width:1240px;margin:0 auto;padding:clamp(64px,7vw,104px) clamp(20px,5vw,64px)">
+      <div>
+        <div style="max-width:640px;margin-bottom:40px">
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);margin-bottom:14px">{{ t.marketsEyebrow }}</div>
+          <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(30px,4vw,50px);letter-spacing:-.01em;margin:0 0 18px">{{ t.marketsTitle }}</h2>
+          <p style="font-size:16px;line-height:1.6;color:var(--muted);margin:0;max-width:52ch">{{ t.marketsP }}</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,4vw,52px)">
+          <sc-for list="{{ markets }}" as="m" hint-placeholder-count="6">
+            <div style="display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:16px 0">
+              <span style="font-size:15px;font-weight:600">{{ m.region }}</span>
+              <span style="font-size:13px;color:var(--muted)">{{ m.places }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,88px) clamp(20px,5vw,64px);text-align:center">
+      <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(34px,5vw,64px);letter-spacing:-.015em;line-height:1.04;margin:0 auto 24px;max-width:18ch">{{ t.ctaTitle }}</h2>
+      <p style="font-size:17px;color:var(--muted);margin:0 auto 34px;max-width:46ch;line-height:1.6">{{ t.ctaP }}</p>
+      <button onClick="{{ goContact }}" style="background:var(--olive);color:var(--cream);border:none;cursor:pointer;font-family:inherit;font-size:16px;font-weight:700;padding:17px 36px;border-radius:999px" style-hover="background:var(--olive2)">{{ t.quoteArrow }}</button>
+    </section>
+  </div>
+  </sc-if>
+
+  <!-- ============ PRODUCTS ============ -->
+  <sc-if value="{{ isProducts }}" hint-placeholder-val="{{ true }}">
+  <div>
+    <section style="background:var(--olive);color:var(--cream);padding:clamp(56px,6vw,96px) clamp(20px,5vw,64px) clamp(48px,5vw,72px)">
+      <div style="max-width:1240px;margin:0 auto">
+        <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);margin-bottom:18px">{{ t.rangeEyebrow }}</div>
+        <h1 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(40px,6vw,78px);letter-spacing:-.015em;line-height:1;margin:0 0 20px;max-width:16ch">{{ t.rangeTitle }}</h1>
+        <p style="font-size:17px;line-height:1.6;color:rgba(245,240,228,.8);max-width:52ch;margin:0">{{ t.rangeP }}</p>
+      </div>
+    </section>
+
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,88px) clamp(20px,5vw,64px);display:flex;flex-direction:column;gap:clamp(48px,6vw,88px)">
+      <sc-for list="{{ products }}" as="pr" hint-placeholder-count="4">
+        <div id="{{ pr.id }}" style="display:grid;grid-template-columns:{{ pr.cols }};gap:clamp(28px,4vw,60px);align-items:center">
+          
+          <image-slot id="{{ pr.pageSlot }}" style="width: 440px; aspect-ratio: {{ pr.imgAR }}; border-radius: 18px; height: 413px" shape="rounded" radius="18" placeholder="{{ pr.name }}"></image-slot><div>
+            <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:14px">
+              <span style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:13px;color:var(--olive)">{{ pr.num }}</span>
+              <span style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)">{{ pr.tag }}</span>
+            </div>
+            <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);letter-spacing:-.01em;line-height:1.04;margin:0 0 16px">{{ pr.name }}</h2>
+            <p style="font-size:16px;line-height:1.65;color:var(--muted);margin:0 0 26px;max-width:52ch">{{ pr.desc }}</p>
+            <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:22px">
+              <sc-for list="{{ pr.specs }}" as="s" hint-placeholder-count="4">
+                <div style="background:var(--cream);padding:16px 18px">
+                  <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:5px">{{ s.k }}</div>
+                  <div style="font-size:14.5px;font-weight:600;line-height:1.35">{{ s.v }}</div>
+                </div>
+              </sc-for>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px">
+              <sc-for list="{{ pr.sizes }}" as="sz" hint-placeholder-count="4">
+                <span style="font-size:12.5px;font-weight:600;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:7px 13px">{{ sz }}</span>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+
+    <section style="background:var(--olive2);color:var(--cream)">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(52px,6vw,80px) clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+        <div>
+          <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(28px,3.4vw,42px);margin:0 0 8px">{{ t.customTitle }}</h2>
+          <p style="font-size:16px;color:rgba(245,240,228,.75);margin:0;max-width:44ch">{{ t.customP }}</p>
+        </div>
+        <button onClick="{{ goContact }}" style="background:var(--lime);color:var(--olive2);border:none;cursor:pointer;font-family:inherit;font-size:15px;font-weight:700;padding:15px 28px;border-radius:999px" style-hover="background:var(--lime2)">{{ t.quoteArrow }}</button>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  <!-- ============ ABOUT ============ -->
+  <sc-if value="{{ isAbout }}" hint-placeholder-val="{{ true }}">
+  <div>
+    <section style="max-width:1240px;margin:0 auto;padding:clamp(56px,6vw,100px) clamp(20px,5vw,64px) clamp(40px,4vw,64px)">
+      <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);margin-bottom:18px">{{ t.aboutEyebrow }}</div>
+      <h1 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(38px,5.4vw,74px);letter-spacing:-.015em;line-height:1.02;margin:0 0 26px;max-width:20ch">{{ t.aboutTitle }}</h1>
+      <p style="font-size:clamp(17px,1.7vw,21px);line-height:1.6;color:var(--muted);max-width:60ch;margin:0">{{ t.aboutP }}</p>
+    </section>
+
+    <section style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px) clamp(56px,6vw,88px)">
+      <div style="display:grid;grid-template-columns:1fr;gap:22px">
+        <image-slot id="about-1" style="width:100%;aspect-ratio:16/9;border-radius:18px" shape="rounded" radius="18" placeholder="Orchard / harvest"></image-slot>
+      </div>
+    </section>
+
+    <!-- COMMITMENTS -->
+    <section style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,6vw,92px) clamp(20px,5vw,64px)">
+        <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(28px,3.6vw,46px);margin:0 0 44px">{{ t.commitTitle }}</h2>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden">
+          <sc-for list="{{ commitments }}" as="c" hint-placeholder-count="4">
+            <div style="background:var(--cream);padding:clamp(26px,3vw,40px)">
+              
+              <h3 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:500;font-size:25px;margin:0 0 10px">{{ c.title }}</h3>
+              <p style="font-size:15px;line-height:1.6;color:var(--muted);margin:0;max-width:48ch">{{ c.body }}</p>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section style="max-width:1240px;margin:0 auto;padding:clamp(56px,6vw,92px) clamp(20px,5vw,64px)">
+      <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);margin-bottom:14px">{{ t.storyEyebrow }}</div>
+      <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(28px,3.6vw,46px);margin:0 0 48px">{{ t.storyTitle }}</h2>
+      <div style="display:flex;flex-direction:column">
+        <sc-for list="{{ timeline }}" as="t" hint-placeholder-count="5">
+          <div style="display:grid;grid-template-columns:150px 1fr;gap:clamp(20px,4vw,48px);padding:26px 0;border-top:1px solid var(--line);align-items:baseline">
+            
+            <div style="font-family:'Newsreader','Noto Serif SC',serif;font-size:clamp(30px,3vw,40px);color:var(--olive)">{{ t.year }}</div><div>
+              <h3 style="font-size:19px;font-weight:700;margin:0 0 6px">{{ t.title }}</h3>
+              <p style="font-size:15px;line-height:1.6;color:var(--muted);margin:0;max-width:56ch">{{ t.body }}</p>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <!-- SUSTAINABILITY -->
+    <section style="background:var(--olive);color:var(--cream)">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,6vw,92px) clamp(20px,5vw,64px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,64px);align-items:center">
+        <image-slot id="about-sustain" style="width:100%;aspect-ratio:4/3;border-radius:18px" shape="rounded" radius="18" placeholder="Sustainable operations"></image-slot>
+        <div>
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);margin-bottom:16px">{{ t.sustEyebrow }}</div>
+          <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(28px,3.6vw,46px);line-height:1.08;margin:0 0 18px">{{ t.sustTitle }}</h2>
+          <p style="font-size:16px;line-height:1.65;color:rgba(245,240,228,.8);margin:0;max-width:48ch">{{ t.sustP }}</p>
+        </div>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  <!-- ============ AVOLOCO ============ -->
+  <sc-if value="{{ isBrand }}" hint-placeholder-val="{{ true }}">
+  <div style="--avg:#163d1f;--avy:#f4c432;--avfont:'Fredoka','Noto Sans SC',system-ui,sans-serif">
+    <section style="background:var(--lime);color:var(--avg);padding:clamp(48px,6vw,88px) clamp(20px,5vw,64px);overflow:hidden">
+      <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center">
+        <div>
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.7;margin-bottom:22px">{{ t.avEyebrow }}</div>
+          <h1 style="font-family:var(--avfont);font-weight:700;font-size:clamp(64px,11vw,150px);letter-spacing:-.01em;line-height:.88;margin:0;color:var(--avg)">AvoLoco</h1>
+          <div style="font-family:var(--avfont);font-weight:700;font-size:clamp(30px,4.4vw,58px);line-height:1;color:var(--avy);-webkit-text-stroke:2px var(--avg);paint-order:stroke fill;margin:6px 0 26px clamp(40px,8vw,120px)">Guacamole</div>
+          <p style="font-size:clamp(18px,2vw,23px);line-height:1.5;max-width:28ch;margin:0;font-style:italic;font-family:'Newsreader','Noto Serif SC',serif">{{ t.avTagline }}</p>
+        </div>
+        <div style="position:relative;display:flex;align-items:center;justify-content:center;min-height:clamp(320px,34vw,460px)">
+          <div style="position:absolute;width:min(86%,430px);aspect-ratio:1/1;border:2px dashed rgba(22,61,31,.28);border-radius:50%;animation:pmspin 26s linear infinite"></div>
+          <div style="position:absolute;width:min(64%,320px);aspect-ratio:1/1;background:radial-gradient(circle,rgba(255,255,255,.5),transparent 68%);border-radius:50%"></div>
+          <div class="pm-mascot" style="position:relative;width:min(80%,380px)">
+            <img src="assets/avoloco-caja-frente.jpg" alt="Avoloco Guacamole, caja de 4 bandejas" style="width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px rgba(22,61,31,.28)">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-pm-section="" data-pm-pose="assets/avoloco-mascota.png" data-pm-side="left" data-pm-flip="0" data-pm-msg="{{ t.avMsg1 }}" style="max-width:1240px;margin:0 auto;padding:clamp(56px,6vw,96px) clamp(20px,5vw,64px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,64px);align-items:center">
+      <img src="assets/avoloco-caja.jpg" alt="Avoloco Guacamole" style="width:100%;max-width:560px;aspect-ratio:4/3;object-fit:cover;border-radius:20px;display:block;justify-self:center">
+      <div>
+        <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);margin-bottom:16px">{{ t.avProdEyebrow }}</div>
+        <h2 style="font-family:var(--avfont);font-weight:600;font-size:clamp(32px,4vw,54px);letter-spacing:-.005em;line-height:1.04;margin:0 0 18px;color:var(--avg)">{{ t.avProdTitle }}</h2>
+        <p style="font-size:16px;line-height:1.65;color:var(--muted);margin:0 0 26px;max-width:50ch">{{ t.avProdP }}</p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <sc-for list="{{ avPoints }}" as="b" hint-placeholder-count="3">
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <span style="width:9px;height:9px;border-radius:50%;background:var(--avy);border:2px solid var(--avg);margin-top:6px;flex:none"></span>
+              <span style="font-size:15.5px;line-height:1.5">{{ b }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <section data-pm-section="" data-pm-pose="assets/avoloco-mascota.png" data-pm-side="right" data-pm-flip="0" data-pm-msg="{{ t.avMsg2 }}" style="background:var(--avg);color:var(--cream)">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,6vw,96px) clamp(20px,5vw,64px);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,64px);align-items:center">
+        <div>
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--avy);margin-bottom:16px">{{ t.avMeetEyebrow }}</div>
+          <h2 style="font-family:var(--avfont);font-weight:600;font-size:clamp(32px,4.2vw,56px);line-height:1.05;margin:0 0 18px">{{ t.avMeetTitle }}</h2>
+          <p style="font-size:16.5px;line-height:1.65;color:rgba(245,240,228,.8);margin:0;max-width:46ch">{{ t.avMeetP }}</p>
+        </div>
+        <img src="assets/avoloco-hassdrubal.jpg" alt="Hassdrúbal" style="width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;border-radius:20px;display:block;justify-self:center">
+      </div>
+    </section>
+
+    <section style="background:var(--paper);border-bottom:1px solid var(--line)">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(52px,6vw,84px) clamp(20px,5vw,64px)">
+        <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);margin-bottom:14px">{{ t.avLineEyebrow }}</div>
+        <h2 style="font-family:var(--avfont);font-weight:600;font-size:clamp(28px,3.4vw,44px);margin:0 0 36px;color:var(--avg)">{{ t.avLineTitle }}</h2>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+          <sc-for list="{{ avLine }}" as="p" hint-placeholder-count="4">
+            <div style="background:var(--cream);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column">
+              <image-slot id="{{ p.slot }}" style="width:100%;aspect-ratio:1/1;background:#fff" shape="rect" fit="contain" placeholder="{{ p.name }}"></image-slot>
+              <div style="padding:20px 22px 24px;display:flex;flex-direction:column">
+              <span style="font-family:'Space Mono',monospace;font-size:12px;color:var(--avg);background:var(--avy);border-radius:999px;padding:4px 10px;align-self:flex-start">{{ p.num }}</span>
+              <h3 style="font-family:var(--avfont);font-weight:600;font-size:22px;line-height:1.15;margin:18px 0 8px;color:var(--avg)">{{ p.name }}</h3>
+              <p style="font-size:14px;line-height:1.55;color:var(--muted);margin:0">{{ p.desc }}</p>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <section data-pm-section="" data-pm-pose="assets/avoloco-mascota.png" data-pm-side="left" data-pm-flip="0" data-pm-msg="{{ t.avMsg3 }}" style="background:var(--lime);color:var(--avg)">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,5vw,64px);text-align:center">
+        <h2 style="font-family:var(--avfont);font-weight:700;font-size:clamp(32px,4.4vw,60px);margin:0 auto 18px;max-width:20ch;line-height:1.04">{{ t.avCtaTitle }}</h2>
+        <p style="font-size:17px;margin:0 auto 32px;max-width:46ch;line-height:1.6;opacity:.8">{{ t.avCtaP }}</p>
+        <button onClick="{{ goContact }}" style="background:var(--avg);color:var(--cream);border:none;cursor:pointer;font-family:inherit;font-size:16px;font-weight:700;padding:16px 34px;border-radius:999px" style-hover="background:var(--olive2)">{{ t.avCtaBtn }}</button>
+      </div>
+    </section>
+    <div id="pm-companion" style="position:fixed;bottom:0;z-index:40;width:clamp(110px,13vw,170px);pointer-events:none;opacity:0;transform:translateY(40px);transition:opacity .45s ease,transform .55s cubic-bezier(.34,1.4,.64,1),left .6s cubic-bezier(.5,0,.2,1),right .6s cubic-bezier(.5,0,.2,1);left:auto;right:2vw" aria-hidden="true">
+      <div id="pm-companion-bubble" style="position:absolute;bottom:calc(100% - 6px);left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--avg);color:var(--cream);font-family:'Fredoka','Noto Sans SC',system-ui,sans-serif;font-weight:600;font-size:13px;padding:8px 14px;border-radius:12px;box-shadow:0 8px 20px rgba(24,31,13,.22);opacity:0;transition:opacity .4s ease"></div>
+      <img id="pm-companion-img" src="assets/avoloco-mascota.png" alt="" style="width:100%;height:auto;display:block;filter:drop-shadow(0 18px 22px rgba(24,31,13,.3));animation:pmfloat 4s ease-in-out infinite">
+    </div>
+  </div>
+  </sc-if>
+
+  <!-- ============ CONTACT ============ -->
+  <sc-if value="{{ isContact }}" hint-placeholder-val="{{ true }}">
+  <div>
+    <section style="max-width:1240px;margin:0 auto;padding:clamp(56px,6vw,96px) clamp(20px,5vw,64px)">
+      <div style="display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,5vw,80px);align-items:start">
+        <div>
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);margin-bottom:18px">{{ t.contactEyebrow }}</div>
+          <h1 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(38px,5vw,66px);letter-spacing:-.015em;line-height:1.02;margin:0 0 22px">{{ t.contactTitle }}</h1>
+          <p style="font-size:16.5px;line-height:1.6;color:var(--muted);margin:0 0 40px;max-width:40ch">{{ t.contactP }}</p>
+          <div style="display:flex;flex-direction:column;gap:22px">
+            <div>
+              <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px">{{ t.emailLabel }}</div>
+              <a href="mailto:akiarash@avo-pak.com" style="display:block;font-size:16px;font-weight:600;color:var(--ink);text-decoration:none">akiarash@avo-pak.com</a>
+              <a href="mailto:mgallego@avo-pak.com" style="display:block;font-size:16px;font-weight:600;color:var(--ink);text-decoration:none;margin-top:2px">mgallego@avo-pak.com</a>
+            </div>
+            <div>
+              <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px">{{ t.originLabel }}</div>
+              <div style="font-size:16px;font-weight:600">{{ t.colombia }}</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(26px,3vw,44px)">
+          <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+            <div style="text-align:center;padding:40px 10px">
+              <div style="width:56px;height:56px;border-radius:50%;background:var(--olive);color:var(--lime);display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 22px">✓</div>
+              <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:30px;margin:0 0 12px">{{ t.thanksTitle }}</h2>
+              <p style="font-size:16px;color:var(--muted);margin:0 0 26px;line-height:1.6">{{ t.thanksP }}</p>
+              <button onClick="{{ resetForm }}" style="background:none;border:1px solid var(--line);cursor:pointer;font-family:inherit;font-size:14px;font-weight:600;padding:12px 22px;border-radius:999px;color:var(--ink)">{{ t.sendAnother }}</button>
+            </div>
+          </sc-if>
+          <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+          <div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
+              <label style="display:block">
+                <span style="display:block;font-size:12.5px;font-weight:600;margin-bottom:7px">{{ t.fName }}</span>
+                <input name="name" value="{{ form.name }}" onInput="{{ onFormInput }}" placeholder="{{ t.fNamePh }}" style="width:100%;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-family:inherit;font-size:15px;color:var(--ink)">
+              </label>
+              <label style="display:block">
+                <span style="display:block;font-size:12.5px;font-weight:600;margin-bottom:7px">{{ t.fCompany }}</span>
+                <input name="company" value="{{ form.company }}" onInput="{{ onFormInput }}" placeholder="{{ t.fCompanyPh }}" style="width:100%;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-family:inherit;font-size:15px;color:var(--ink)">
+              </label>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
+              <label style="display:block">
+                <span style="display:block;font-size:12.5px;font-weight:600;margin-bottom:7px">{{ t.fEmail }}</span>
+                <input name="email" type="email" value="{{ form.email }}" onInput="{{ onFormInput }}" placeholder="{{ t.fEmailPh }}" style="width:100%;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-family:inherit;font-size:15px;color:var(--ink)">
+              </label>
+              <label style="display:block">
+                <span style="display:block;font-size:12.5px;font-weight:600;margin-bottom:7px">{{ t.fCountry }}</span>
+                <input name="country" value="{{ form.country }}" onInput="{{ onFormInput }}" placeholder="{{ t.fCountryPh }}" style="width:100%;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-family:inherit;font-size:15px;color:var(--ink)">
+              </label>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
+              <label style="display:block">
+                <span style="display:block;font-size:12.5px;font-weight:600;margin-bottom:7px">{{ t.fBuyer }}</span>
+                <select name="buyer" value="{{ form.buyer }}" onInput="{{ onFormInput }}" style="width:100%;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-family:inherit;font-size:15px;color:var(--ink)">
+                  <option value="Foodservice">{{ t.oFoodservice }}</option>
+                  <option value="Retail / Private label">{{ t.oRetail }}</option>
+                  <option value="Food manufacturer">{{ t.oManufacturer }}</option>
+                  <option value="Distributor">{{ t.oDistributor }}</option>
+                </select>
+              </label>
+              <label style="display:block">
+                <span style="display:block;font-size:12.5px;font-weight:600;margin-bottom:7px">{{ t.fProduct }}</span>
+                <select name="product" value="{{ form.product }}" onInput="{{ onFormInput }}" style="width:100%;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-family:inherit;font-size:15px;color:var(--ink)">
+                  <option value="IQF Cubes">{{ t.oCubes }}</option>
+                  <option value="Guacamole">{{ t.oGuac }}</option>
+                  <option value="Frozen Pulp">{{ t.oPulp }}</option>
+                  <option value="Halves">{{ t.oHalves }}</option>
+                  <option value="Avoloco">{{ t.oBrand }}</option>
+                </select>
+              </label>
+            </div>
+            <label style="display:block;margin-bottom:16px">
+              <span style="display:block;font-size:12.5px;font-weight:600;margin-bottom:7px">{{ t.fVolume }}</span>
+              <input name="volume" value="{{ form.volume }}" onInput="{{ onFormInput }}" placeholder="{{ t.fVolumePh }}" style="width:100%;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-family:inherit;font-size:15px;color:var(--ink)">
+            </label>
+            <label style="display:block;margin-bottom:22px">
+              <span style="display:block;font-size:12.5px;font-weight:600;margin-bottom:7px">{{ t.fMessage }}</span>
+              <textarea name="message" value="{{ form.message }}" onInput="{{ onFormInput }}" rows="3" placeholder="{{ t.fMessagePh }}" style="width:100%;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-family:inherit;font-size:15px;color:var(--ink);resize:vertical"></textarea>
+            </label>
+            <button onClick="{{ submitForm }}" style="width:100%;background:var(--olive);color:var(--cream);border:none;cursor:pointer;font-family:inherit;font-size:15.5px;font-weight:700;padding:16px;border-radius:12px" style-hover="background:var(--olive2)">{{ t.sendBtn }}</button>
+          </div>
+          </sc-if>
+        </div>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer style="background:var(--olive2);color:var(--cream);padding:clamp(52px,6vw,80px) clamp(20px,5vw,64px) 40px">
+    <div style="max-width:1240px;margin:0 auto">
+      <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(245,240,228,.16)">
+        <div>
+          <div style="font-family:'Newsreader','Noto Serif SC',serif;font-size:30px;margin-bottom:12px">AVOPAK</div>
+          <p style="font-size:15px;line-height:1.6;color:rgba(245,240,228,.7);margin:0;max-width:34ch">{{ t.footerP }}</p>
+        </div>
+        <div>
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:16px">{{ t.footerExplore }}</div>
+          <div style="display:flex;flex-direction:column;gap:11px;align-items:flex-start">
+            <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;font-family:inherit;font-size:15px;color:rgba(245,240,228,.85);padding:0">{{ t.navHome }}</button>
+            <button onClick="{{ goProducts }}" style="background:none;border:none;cursor:pointer;font-family:inherit;font-size:15px;color:rgba(245,240,228,.85);padding:0">{{ t.navProducts }}</button>
+            <button onClick="{{ goAbout }}" style="background:none;border:none;cursor:pointer;font-family:inherit;font-size:15px;color:rgba(245,240,228,.85);padding:0">{{ t.navAbout }}</button>
+            <button onClick="{{ goBrand }}" style="background:none;border:none;cursor:pointer;font-family:inherit;font-size:15px;color:rgba(245,240,228,.85);padding:0">AVOLOCO</button>
+          </div>
+        </div>
+        <div>
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:16px">{{ t.footerContact }}</div>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <a href="mailto:akiarash@avo-pak.com" style="font-size:15px;color:rgba(245,240,228,.85);text-decoration:none">akiarash@avo-pak.com</a>
+            <a href="mailto:mgallego@avo-pak.com" style="font-size:15px;color:rgba(245,240,228,.85);text-decoration:none">mgallego@avo-pak.com</a>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:12.5px;color:rgba(245,240,228,.5)">
+        <span>{{ t.rights }}</span>
+        <span style="font-family:'Space Mono','Noto Sans SC',monospace;letter-spacing:.1em">{{ t.certified }}</span>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const LANGS = [
+  { code:'es', short:'ES', name:'Español' },
+  { code:'en', short:'EN', name:'English' },
+  { code:'zh', short:'中文', name:'中文（简体）' }
+];
+
+const I18N = {
+  en: {
+    ui: {
+      langLabel:'Language', navHome:'Home', navProducts:'Products', navAbout:'About', navBrands:'Our brands', quote:'Request a quote', quoteArrow:'Request a quote →', colombia:'Colombia',
+      heroEyebrow:'Premium Colombian Avocado Solutions', h1a:'Hass avocado,', h1b:'processed to a', h1pre:'', h1em:'higher', h1post:' standard.',
+      heroP:'Frozen cubes, guacamole, pulp and halves made from 100% Hass — supplying foodservice, private label and retail markets worldwide.',
+      exploreBtn:'Explore products →', statSince:'Growing since', statHass:'Hass avocado', statArea:'740 acres', statFarms:'Across 3 own farms',
+      originLabel:'Origin', originText:'Grown in Colombia',
+      whyEyebrow:'Why AVOPAK', whyTitle:'Quality and food safety, at export scale.', whyP:'A Colombian avocado specialist delivering consistent quality and food safety to global foodservice and private-label partners.',
+      productsTitle:'Our products', viewSpecs:'View all specifications →',
+      certEyebrow:'Quality & food safety', certTitle:'Quality that starts on the farm.', certP:'Every lot is released by our own lab and an external lab, and INVIMA, Colombia\'s food and drug authority, performs the final control at port. We are currently in the BRC certification process, one of the most demanding food-safety standards in the world.',
+      marketsEyebrow:'Global reach', marketsTitle:'From Colombia to the world.', marketsP:'Reliable supply-chain management and year-round availability keep your shelves and kitchens stocked across four continents.',
+      ctaTitle:"Let's build your avocado supply.", ctaP:"Tell us your volumes, formats and destination — we'll come back with a tailored proposal.",
+      rangeEyebrow:'Product range', rangeTitle:'Four ways to work with Hass.', rangeP:'Every format starts with premium Hass at optimal ripeness and is individually quick-frozen or freshly packed to preserve color, flavor, texture and nutrients.',
+      customTitle:'Need a custom format or spec?', customP:'We tailor cuts, packaging and private-label runs to your line.',
+      aboutEyebrow:'About AVOPAK', aboutTitle:'Passionate about the finest Hass avocados.', aboutP:'We transform premium Colombian Hass into innovative, high-quality products for the global market — pairing vertically integrated farming across three of our own farms with rigorous sourcing, food-safety excellence and dependable supply.',
+      commitTitle:'Our commitment', storyEyebrow:'Our story', storyTitle:'A track record you can rely on.',
+      sustEyebrow:'Sustainability', sustTitle:'Farming excellence, minimal footprint.', sustP:'Eco-friendly operations reduce environmental impact while supporting the growers and communities behind every avocado — agricultural excellence that lasts.',
+      contactEyebrow:'Contact', contactTitle:'Request a quote.', contactP:'Share a few details and our export team will respond with a tailored proposal.', emailLabel:'Email',
+      thanksTitle:'Thank you.', thanksP:"Your request has reached our export team. We'll be in touch shortly.", sendAnother:'Send another →',
+      fName:'Full name', fNamePh:'Jane Doe', fCompany:'Company', fCompanyPh:'Company name', fEmail:'Work email', fEmailPh:'you@company.com', fCountry:'Country', fCountryPh:'Destination market',
+      fBuyer:'Buyer type', oFoodservice:'Foodservice', oRetail:'Retail / Private label', oManufacturer:'Food manufacturer', oDistributor:'Distributor',
+      fProduct:'Product of interest', oCubes:'IQF Avocado Cubes', oGuac:'Guacamole', oPulp:'Frozen Avocado Pulp', oHalves:'Avocado Halves', oBrand:'Avoloco brand',
+      fVolume:'Estimated volume', fVolumePh:'e.g. 2 containers / month', fMessage:'Message', fMessagePh:'Tell us about your requirements…', sendBtn:'Send request →',
+      footerP:'Premium Colombian avocado solutions for global foodservice, retail and private-label markets.', footerExplore:'Explore', footerContact:'Contact', rights:'© 2026 AVOPAK. All rights reserved.', certified:'100% COLOMBIAN HASS AVOCADO',
+      avEyebrow:"A brand by AVOPAK", avTagline:"Colombian guacamole. Pick one, freeze the rest.", avProdEyebrow:"The guacamole", avProdTitle:"Fresh guacamole, ready for your table.", avProdP:"Four trays of 150 g in every box. Open one for the weekend barbecue, the lunchbox or a snack with patacones, and keep the rest in the freezer.", avMeetEyebrow:"Meet Hassdrúbal", avMeetTitle:"I am Hassdrúbal. The guacamole is Avoloco.", avMeetP:"The happiest avocado pit in Colombia, with his hat, ruana and boots. Wherever he goes, guacamole follows.", avLineEyebrow:"The Avoloco line", avLineTitle:"More avocado, the Avoloco way.", avCtaTitle:"Bring Avoloco to your shelves.", avCtaP:"Supermarkets, distributors and importers: let's talk.", avCtaBtn:"Let's talk →", avMsg1:"Always ready for your table!", avMsg2:"With patacones!", avMsg3:"Let's team up!"
+    },
+    avPoints: ['Hass avocado, lime, onion, red bell pepper, cilantro and salt.','Smooth, creamy and full of flavor.','Dip it with tortilla chips or patacones.'],
+    avLine: [ {name:'Guacamole',desc:'Box of 4 trays of 150 g, ready to eat or freeze.'},{name:'Avocado pulp',desc:'100% Hass, a base for your own recipes.'},{name:'Avocado halves',desc:'Ready to plate, no peeling or cutting.'},{name:'Avocado cubes',desc:'Cut and frozen, ready for salads and bowls.'} ],
+    positioning: [
+      { title:'Quality excellence', body:'Rigorous sourcing and selection ensure only premium-grade Hass meets our standards.' },
+      { title:'Food-safety compliance', body:'Food-safety protocols at every stage and lab release on every lot.' },
+      { title:'Consistency guarantee', body:'Three owned farms and 300 planted hectares enable reliable, year-round supply.' },
+      { title:'Competitive advantage', body:'Colombian origin and a proven track record build trust and premium positioning.' }
+    ],
+    certs: [
+      { name:'From the farm', desc:'Quality starts before the fruit reaches the plant.' },
+      { name:'Daily zone release', desc:'Every day our quality team releases, zone by zone, each area the avocado passes through.' },
+      { name:'Lab release', desc:'Finished product released by our own lab and an external lab.' },
+      { name:'BRC in progress', desc:'Working toward one of the most demanding food-safety certifications in the world.' }
+    ],
+    markets: [
+      { region:'North America', places:'USA · Canada' },
+      { region:'Europe', places:'Spain · France · UK' },
+      { region:'Middle East', places:'UAE · Saudi Arabia' },
+      { region:'Asia', places:'Japan · South Korea' },
+      { region:'Latin America', places:'Regional partners' },
+      { region:'Oceania', places:'Australia' }
+    ],
+    products: [
+      { name:'IQF Avocado Cubes', tag:'Cut & Frozen',
+        desc:'Uniform 15×15 mm and 19×19 mm cubes, individually quick-frozen to lock in the natural color, flavor and texture of fresh Hass. IQF prevents clumping for precise portion control — ideal for foodservice and industrial lines.',
+        specs:[{k:'Cut sizes',v:'15×15 mm · 19×19 mm'},{k:'Process',v:'Individually Quick Frozen'},{k:'Packaging',v:'Vacuum or N₂ atmosphere'},{k:'Application',v:'Foodservice & industrial'}],
+        sizes:['Vacuum packed','Nitrogen atmosphere','Bulk formats'] },
+      { name:'Guacamole', tag:'Fresh & Natural',
+        desc:'Fresh, natural guacamole made with 100% carefully selected Hass avocado. Vibrant color, authentic taste and a smooth, creamy texture — from single-serve retail cups to bulk foodservice tubs.',
+        specs:[{k:'Base',v:'100% Hass avocado'},{k:'Formats',v:'Tubs · pouches · trays'},{k:'Range',v:'100 g – 3 kg'},{k:'Application',v:'Retail & foodservice'}],
+        sizes:['100 g','200 g','400 g','500 g','1 kg','2 kg','3 kg'] },
+      { name:'Frozen Avocado Pulp', tag:'IQF · No additives',
+        desc:'100% Hass avocado pulp picked at optimal ripeness and IQF-frozen with no additives or preservatives. Creamy, versatile and shelf-stable when frozen — a clean base for guacamole, sauces, smoothies and food manufacturing.',
+        specs:[{k:'Base',v:'100% Hass · no additives'},{k:'Process',v:'Individually Quick Frozen'},{k:'Formats',v:'Customizable packaging'},{k:'Application',v:'Manufacturing & foodservice'}],
+        sizes:['Portion packs','Bulk formats','Custom'] },
+      { name:'Avocado Halves', tag:'IQF Frozen',
+        desc:'Clean, IQF-frozen Hass avocado halves in counts from 1 to 7 units. Ready-to-plate convenience with preserved color and texture — for restaurants, catering and retail.',
+        specs:[{k:'Counts',v:'1 · 4 · 5 · 6 · 7 units'},{k:'Process',v:'Individually Quick Frozen'},{k:'Range',v:'100 g – 3 kg'},{k:'Application',v:'Restaurants & retail'}],
+        sizes:['1 unit','4 units','5 units','6 units','7 units','Bulk'] }
+    ],
+    commitments: [
+      { title:'Quality assurance', body:'We select only premium Hass avocados, ensuring superior taste, texture and nutritional value for discerning customers worldwide.' },
+      { title:'Food-safety standards', body:'Rigorous food-safety protocols, lab-released lots and a BRC certification in progress.' },
+      { title:'Reliability & consistency', body:'Supply-chain excellence delivers consistent quality and on-time shipments, building long-term customer partnerships globally.' },
+      { title:'Sustainability practices', body:'Eco-friendly operations minimize environmental impact while maintaining agricultural excellence and supporting community development.' }
+    ],
+    timeline: [
+      { title:'Rooted as growers', body:'We begin producing premium Hass avocados on our own farms in Colombia.' },
+      { title:'AVOPAK is founded', body:'The company is created to bring our avocados to international markets as processed products.' },
+      { title:'Our processing plant opens', body:'In August, operations begin at our own processing facility for IQF and guacamole production.' },
+      { title:'Vertically integrated supply', body:'Three owned farms and 300 planted hectares deliver consistent, year-round quality.' }
+    ],
+  },
+
+  es: {
+    ui: {
+      langLabel:'Idioma', navHome:'Inicio', navProducts:'Productos', navAbout:'Nosotros', navBrands:'Nuestras marcas', quote:'Solicitar cotización', quoteArrow:'Solicitar cotización →', colombia:'Colombia',
+      heroEyebrow:'Soluciones premium de aguacate colombiano', h1a:'Aguacate Hass,', h1b:'procesado con', h1pre:'estándar ', h1em:'superior', h1post:'.',
+      heroP:'Cubos congelados, guacamole, pulpa y mitades hechos con 100 % aguacate Hass, para foodservice, marcas propias y retail en todo el mundo.',
+      exploreBtn:'Ver productos →', statSince:'Cultivando desde', statHass:'Aguacate Hass', statArea:'300 hectáreas', statFarms:'En 3 fincas propias',
+      originLabel:'Origen', originText:'Cultivado en Colombia',
+      whyEyebrow:'Por qué AVOPAK', whyTitle:'Calidad e inocuidad alimentaria a escala de exportación.', whyP:'Especialistas colombianos en aguacate que entregan calidad constante e inocuidad a socios de foodservice y marca propia en todo el mundo.',
+      productsTitle:'Nuestros productos', viewSpecs:'Ver todas las especificaciones →',
+      certEyebrow:'Calidad e inocuidad', certTitle:'Calidad que empieza en la finca.', certP:'Cada lote se libera en laboratorio propio y externo, y en puerto el INVIMA hace el último control. Hoy estamos en proceso de certificación BRC, una de las más exigentes del mundo en seguridad alimentaria.',
+      marketsEyebrow:'Alcance global', marketsTitle:'De Colombia para el mundo.', marketsP:'Una cadena de suministro confiable y disponibilidad todo el año mantienen abastecidos sus estantes y cocinas en cuatro continentes.',
+      ctaTitle:'Construyamos juntos su abastecimiento de aguacate.', ctaP:'Cuéntenos sus volúmenes, formatos y destino, y le enviaremos una propuesta a la medida.',
+      rangeEyebrow:'Portafolio', rangeTitle:'Cuatro formas de trabajar con Hass.', rangeP:'Cada formato parte de aguacate Hass premium en su punto óptimo de madurez, congelado individualmente o empacado fresco para conservar su color, sabor, textura y nutrientes.',
+      customTitle:'¿Necesita un formato o especificación a la medida?', customP:'Adaptamos cortes, empaques y producciones de marca propia a su línea.',
+      aboutEyebrow:'Sobre AVOPAK', aboutTitle:'Apasionados por el mejor aguacate Hass.', aboutP:'Transformamos aguacate Hass colombiano premium en productos innovadores y de alta calidad para el mercado global, combinando un cultivo integrado verticalmente en tres fincas propias con un abastecimiento riguroso, excelencia en inocuidad y un suministro confiable.',
+      commitTitle:'Nuestro compromiso', storyEyebrow:'Nuestra historia', storyTitle:'Una trayectoria en la que puede confiar.',
+      sustEyebrow:'Sostenibilidad', sustTitle:'Excelencia agrícola, mínima huella.', sustP:'Operaciones responsables con el ambiente que reducen nuestro impacto y apoyan a los productores y comunidades detrás de cada aguacate: excelencia agrícola que perdura.',
+      contactEyebrow:'Contacto', contactTitle:'Solicite una cotización.', contactP:'Compártanos algunos datos y nuestro equipo de exportación le responderá con una propuesta a la medida.', emailLabel:'Correo',
+      thanksTitle:'Gracias.', thanksP:'Su solicitud llegó a nuestro equipo de exportación. Pronto nos pondremos en contacto.', sendAnother:'Enviar otra →',
+      fName:'Nombre completo', fNamePh:'María Pérez', fCompany:'Empresa', fCompanyPh:'Nombre de la empresa', fEmail:'Correo corporativo', fEmailPh:'usted@empresa.com', fCountry:'País', fCountryPh:'Mercado de destino',
+      fBuyer:'Tipo de comprador', oFoodservice:'Foodservice', oRetail:'Retail / Marca propia', oManufacturer:'Fabricante de alimentos', oDistributor:'Distribuidor',
+      fProduct:'Producto de interés', oCubes:'Cubos de aguacate IQF', oGuac:'Guacamole', oPulp:'Pulpa de aguacate congelada', oHalves:'Mitades de aguacate', oBrand:'Marca Avoloco',
+      fVolume:'Volumen estimado', fVolumePh:'ej. 2 contenedores / mes', fMessage:'Mensaje', fMessagePh:'Cuéntenos sus requerimientos…', sendBtn:'Enviar solicitud →',
+      footerP:'Soluciones premium de aguacate colombiano para foodservice, retail y marcas propias en todo el mundo.', footerExplore:'Explorar', footerContact:'Contacto', rights:'© 2026 AVOPAK. Todos los derechos reservados.', certified:'100 % AGUACATE HASS COLOMBIANO',
+      avEyebrow:"Una marca de AVOPAK", avTagline:"Guacamole colombiano. Saca una, congela las demás.", avProdEyebrow:"El guacamole", avProdTitle:"Guacamole fresco, listo para tu mesa.", avProdP:"Cuatro bandejas de 150 g en cada caja. Abre una para el asado del fin de semana, la lonchera o el antojo con patacón, y guarda las demás en el congelador.", avMeetEyebrow:"Conoce a Hassdrúbal", avMeetTitle:"Yo soy Hassdrúbal. El guacamole es Avoloco.", avMeetP:"La pepa más alegre de Colombia, con sombrero, ruana y botas. Donde él llega, llega el guacamole.", avLineEyebrow:"La línea Avoloco", avLineTitle:"Más aguacate, al estilo Avoloco.", avCtaTitle:"Lleve Avoloco a sus estantes.", avCtaP:"Supermercados, distribuidores e importadores: hablemos.", avCtaBtn:"Hablemos →", avMsg1:"¡Siempre listo pa' tu mesa!", avMsg2:"¡Con patacón!", avMsg3:"¡Hagamos equipo!"
+    },
+    avPoints: ['Aguacate Hass, limón, cebolla, pimentón rojo, cilantro y sal.','Suave, cremoso y lleno de sabor.','Para untar con totopos o patacones.'],
+    avLine: [ {name:'Guacamole',desc:'Caja de 4 bandejas de 150 g, para comer ya o congelar.'},{name:'Pulpa de aguacate',desc:'100 % Hass, la base para tus propias recetas.'},{name:'Mitades de aguacate',desc:'Listas para servir, sin pelar ni partir.'},{name:'Cubos de aguacate',desc:'Cortados y congelados, listos para ensaladas y bowls.'} ],
+    positioning: [
+      { title:'Excelencia en calidad', body:'Un abastecimiento y una selección rigurosos garantizan que solo el Hass de calidad premium cumpla nuestros estándares.' },
+      { title:'Cumplimiento en inocuidad', body:'Protocolos de inocuidad en cada etapa y liberación de cada lote en laboratorio.' },
+      { title:'Garantía de consistencia', body:'Tres fincas propias y 300 hectáreas sembradas permiten un abastecimiento confiable todo el año.' },
+      { title:'Ventaja competitiva', body:'El origen colombiano y una trayectoria comprobada generan confianza y un posicionamiento premium.' }
+    ],
+    certs: [
+      { name:'Desde la finca', desc:'La calidad empieza antes de que la fruta llegue a la planta.' },
+      { name:'Liberación diaria por zonas', desc:'Todos los días el equipo de calidad libera, zona por zona, cada área por donde pasa el aguacate.' },
+      { name:'Liberación en laboratorio', desc:'Producto terminado liberado en laboratorio propio y externo.' },
+      { name:'BRC en proceso', desc:'Avanzamos hacia una de las certificaciones de inocuidad más exigentes del mundo.' }
+    ],
+    markets: [
+      { region:'Norteamérica', places:'Estados Unidos · Canadá' },
+      { region:'Europa', places:'España · Francia · Reino Unido' },
+      { region:'Medio Oriente', places:'EAU · Arabia Saudita' },
+      { region:'Asia', places:'Japón · Corea del Sur' },
+      { region:'Latinoamérica', places:'Socios regionales' },
+      { region:'Oceanía', places:'Australia' }
+    ],
+    products: [
+      { name:'Cubos de aguacate IQF', tag:'Cortado y congelado',
+        desc:'Cubos uniformes de 15×15 mm y 19×19 mm, congelados individualmente (IQF) para conservar el color, el sabor y la textura naturales del Hass fresco. El IQF evita que se peguen y permite porcionar con precisión: ideal para foodservice y líneas industriales.',
+        specs:[{k:'Tamaños de corte',v:'15×15 mm · 19×19 mm'},{k:'Proceso',v:'Congelado individualmente (IQF)'},{k:'Empaque',v:'Al vacío o en atmósfera de N₂'},{k:'Uso',v:'Foodservice e industria'}],
+        sizes:['Empacado al vacío','Atmósfera de nitrógeno','Formatos a granel'] },
+      { name:'Guacamole', tag:'Fresco y natural',
+        desc:'Guacamole fresco y natural, hecho con 100 % aguacate Hass cuidadosamente seleccionado. Color vibrante, sabor auténtico y una textura suave y cremosa: desde vasos individuales para retail hasta baldes a granel para foodservice.',
+        specs:[{k:'Base',v:'100 % aguacate Hass'},{k:'Formatos',v:'Tarrinas · doypacks · bandejas'},{k:'Rango',v:'100 g – 3 kg'},{k:'Uso',v:'Retail y foodservice'}],
+        sizes:['100 g','200 g','400 g','500 g','1 kg','2 kg','3 kg'] },
+      { name:'Pulpa de aguacate congelada', tag:'IQF · Sin aditivos',
+        desc:'Pulpa 100 % aguacate Hass, cosechado en su punto óptimo de madurez y congelado IQF sin aditivos ni conservantes. Cremosa, versátil y estable en congelación: una base limpia para guacamole, salsas, batidos y la industria de alimentos.',
+        specs:[{k:'Base',v:'100 % Hass · sin aditivos'},{k:'Proceso',v:'Congelado individualmente (IQF)'},{k:'Formatos',v:'Empaque personalizable'},{k:'Uso',v:'Industria y foodservice'}],
+        sizes:['Porciones individuales','Formatos a granel','A la medida'] },
+      { name:'Mitades de aguacate', tag:'Congelado IQF',
+        desc:'Mitades de aguacate Hass limpias y congeladas IQF, en presentaciones de 1 a 7 unidades. Listas para servir, con su color y textura conservados: para restaurantes, catering y retail.',
+        specs:[{k:'Unidades',v:'1 · 4 · 5 · 6 · 7 unidades'},{k:'Proceso',v:'Congelado individualmente (IQF)'},{k:'Rango',v:'100 g – 3 kg'},{k:'Uso',v:'Restaurantes y retail'}],
+        sizes:['1 unidad','4 unidades','5 unidades','6 unidades','7 unidades','A granel'] }
+    ],
+    commitments: [
+      { title:'Aseguramiento de calidad', body:'Seleccionamos solo aguacates Hass premium, garantizando un sabor, una textura y un valor nutricional superiores para los clientes más exigentes del mundo.' },
+      { title:'Estándares de inocuidad', body:'Protocolos rigurosos de inocuidad, lotes liberados en laboratorio y certificación BRC en proceso.' },
+      { title:'Confiabilidad y consistencia', body:'Una cadena de suministro sólida entrega calidad constante y despachos puntuales, construyendo relaciones de largo plazo con clientes en todo el mundo.' },
+      { title:'Prácticas sostenibles', body:'Operaciones amigables con el ambiente que reducen nuestro impacto, mantienen la excelencia agrícola y apoyan el desarrollo de las comunidades.' }
+    ],
+    timeline: [
+      { title:'Nuestras raíces como cultivadores', body:'Comenzamos a producir aguacate Hass premium en nuestras propias fincas en Colombia.' },
+      { title:'Nace AVOPAK', body:'Creamos la empresa para llevar nuestros aguacates a los mercados internacionales como productos procesados.' },
+      { title:'Abre nuestra planta de procesamiento', body:'En agosto inicia operaciones nuestra propia planta para la producción de IQF y guacamole.' },
+      { title:'Abastecimiento integrado verticalmente', body:'Tres fincas propias y 300 hectáreas sembradas aseguran una calidad constante todo el año.' }
+    ],
+  },
+
+  zh: {
+    ui: {
+      langLabel:'语言', navHome:'首页', navProducts:'产品', navAbout:'关于我们', navBrands:'旗下品牌', quote:'索取报价', quoteArrow:'索取报价 →', colombia:'哥伦比亚',
+      heroEyebrow:'哥伦比亚优质牛油果解决方案', h1a:'哈斯牛油果，', h1b:'精心加工，', h1pre:'', h1em:'更高', h1post:'标准。',
+      heroP:'冷冻牛油果丁、牛油果酱、果肉和半切牛油果，均采用100%哈斯牛油果制成，供应全球餐饮服务、自有品牌和零售市场。',
+      exploreBtn:'浏览产品 →', statSince:'种植始于', statHass:'哈斯牛油果', statArea:'300公顷', statFarms:'分布于3座自有农场',
+      originLabel:'原产地', originText:'哥伦比亚种植',
+      whyEyebrow:'为什么选择 AVOPAK', whyTitle:'出口规模的品质与食品安全。', whyP:'哥伦比亚牛油果专业企业，为全球餐饮服务和自有品牌合作伙伴提供稳定的品质与食品安全保障。',
+      productsTitle:'我们的产品', viewSpecs:'查看全部规格 →',
+      certEyebrow:'品质与食品安全', certTitle:'品质从农场开始。', certP:'每批产品均经自有实验室和外部实验室检验放行，并在港口接受哥伦比亚国家食品药品监督局（INVIMA）的最终检查。目前我们正在申请BRC认证——全球最严格的食品安全标准之一。',
+      marketsEyebrow:'全球市场', marketsTitle:'从哥伦比亚走向世界。', marketsP:'可靠的供应链管理与全年稳定供货，为四大洲的货架和厨房持续供应。',
+      ctaTitle:'携手打造您的牛油果供应链。', ctaP:'告诉我们您的需求量、规格和目的地，我们将为您提供定制方案。',
+      rangeEyebrow:'产品系列', rangeTitle:'哈斯牛油果的四种形式。', rangeP:'每种产品均选用最佳成熟度的优质哈斯牛油果，经单体速冻或新鲜包装，保留色泽、风味、口感与营养。',
+      customTitle:'需要定制规格或包装？', customP:'我们可根据您的产品线定制切割方式、包装及自有品牌生产。',
+      aboutEyebrow:'关于 AVOPAK', aboutTitle:'专注于最优质的哈斯牛油果。', aboutP:'我们将优质哥伦比亚哈斯牛油果加工成创新、高品质的产品，供应全球市场——依托三座自有农场的垂直一体化种植，结合严格的原料把控、卓越的食品安全和可靠的供应。',
+      commitTitle:'我们的承诺', storyEyebrow:'我们的故事', storyTitle:'值得信赖的发展历程。',
+      sustEyebrow:'可持续发展', sustTitle:'卓越种植，最小足迹。', sustP:'环保的运营方式减少对环境的影响，同时支持每一颗牛油果背后的种植者和社区——成就持久的农业卓越。',
+      contactEyebrow:'联系我们', contactTitle:'索取报价。', contactP:'请留下一些信息，我们的出口团队将为您提供定制方案。', emailLabel:'电子邮箱',
+      thanksTitle:'谢谢！', thanksP:'您的需求已提交至我们的出口团队，我们将尽快与您联系。', sendAnother:'再次提交 →',
+      fName:'姓名', fNamePh:'王小明', fCompany:'公司', fCompanyPh:'公司名称', fEmail:'工作邮箱', fEmailPh:'you@company.com', fCountry:'国家', fCountryPh:'目标市场',
+      fBuyer:'买家类型', oFoodservice:'餐饮服务', oRetail:'零售 / 自有品牌', oManufacturer:'食品制造商', oDistributor:'经销商',
+      fProduct:'意向产品', oCubes:'IQF速冻牛油果丁', oGuac:'牛油果酱', oPulp:'冷冻牛油果果肉', oHalves:'牛油果半切', oBrand:'Avoloco 品牌',
+      fVolume:'预计采购量', fVolumePh:'例如：每月2个货柜', fMessage:'留言', fMessagePh:'请告诉我们您的需求……', sendBtn:'提交需求 →',
+      footerP:'为全球餐饮服务、零售和自有品牌市场提供哥伦比亚优质牛油果解决方案。', footerExplore:'浏览', footerContact:'联系我们', rights:'© 2026 AVOPAK 版权所有。', certified:'100%哥伦比亚哈斯牛油果',
+      avEyebrow:"AVOPAK 旗下品牌", avTagline:"哥伦比亚牛油果酱。取一盒，其余冷冻保存。", avProdEyebrow:"牛油果酱", avProdTitle:"新鲜牛油果酱，随时端上餐桌。", avProdP:"每箱四盒，每盒150克。周末烧烤、午餐便当，或搭配炸芭蕉片当零食时打开一盒，其余放入冷冻室保存。", avMeetEyebrow:"认识 Hassdrúbal", avMeetTitle:"我是 Hassdrúbal。牛油果酱就选 Avoloco。", avMeetP:"哥伦比亚最快乐的牛油果核，戴着草帽、披着斗篷、穿着靴子。他走到哪里，牛油果酱就跟到哪里。", avLineEyebrow:"Avoloco 产品系列", avLineTitle:"更多牛油果，Avoloco 风格。", avCtaTitle:"让 Avoloco 走上您的货架。", avCtaP:"超市、经销商和进口商，欢迎洽谈。", avCtaBtn:"联系我们 →", avMsg1:"随时为您的餐桌准备好！", avMsg2:"配炸芭蕉片！", avMsg3:"一起合作吧！"
+    },
+    avPoints: ['哈斯牛油果、青柠、洋葱、红甜椒、香菜和盐。','口感细腻绵滑，风味浓郁。','搭配玉米片或炸芭蕉片蘸着吃。'],
+    avLine: [ {name:'牛油果酱',desc:'每箱4盒，每盒150克，即食或冷冻皆宜。'},{name:'牛油果果肉',desc:'100%哈斯牛油果，自制料理的理想原料。'},{name:'牛油果半切',desc:'即可装盘，无需去皮切开。'},{name:'牛油果丁',desc:'切丁速冻，适合沙拉和轻食碗。'} ],
+    positioning: [
+      { title:'卓越品质', body:'严格的采购与筛选，确保只有优质哈斯牛油果达到我们的标准。' },
+      { title:'食品安全合规', body:'每个环节执行食品安全规程，每批产品经实验室放行。' },
+      { title:'稳定供应保障', body:'三座自有农场、300公顷种植面积，实现全年稳定供应。' },
+      { title:'竞争优势', body:'哥伦比亚原产地与可靠的业绩记录，建立信任与高端定位。' }
+    ],
+    certs: [
+      { name:'源自农场', desc:'在果实进厂之前，品质管控就已开始。' },
+      { name:'每日分区放行', desc:'质量团队每天逐区检查并放行牛油果经过的每个区域。' },
+      { name:'实验室放行', desc:'成品经自有实验室和外部实验室检验后放行。' },
+      { name:'BRC认证进行中', desc:'正在申请全球最严格的食品安全认证之一。' }
+    ],
+    markets: [
+      { region:'北美', places:'美国 · 加拿大' },
+      { region:'欧洲', places:'西班牙 · 法国 · 英国' },
+      { region:'中东', places:'阿联酋 · 沙特阿拉伯' },
+      { region:'亚洲', places:'日本 · 韩国' },
+      { region:'拉丁美洲', places:'区域合作伙伴' },
+      { region:'大洋洲', places:'澳大利亚' }
+    ],
+    products: [
+      { name:'IQF速冻牛油果丁', tag:'切丁速冻',
+        desc:'规格统一的15×15毫米和19×19毫米牛油果丁，采用单体速冻（IQF）工艺，锁住新鲜哈斯牛油果的天然色泽、风味与口感。IQF工艺防止结块，便于精准分装，是餐饮服务和工业生产线的理想之选。',
+        specs:[{k:'切丁规格',v:'15×15毫米 · 19×19毫米'},{k:'工艺',v:'单体速冻（IQF）'},{k:'包装',v:'真空或充氮包装'},{k:'应用',v:'餐饮服务与工业'}],
+        sizes:['真空包装','充氮包装','大包装'] },
+      { name:'牛油果酱', tag:'新鲜天然',
+        desc:'新鲜天然的牛油果酱，采用100%精选哈斯牛油果制成。色泽鲜亮、风味地道、口感细腻顺滑——从零售单份杯装到餐饮服务大桶装，一应俱全。',
+        specs:[{k:'原料',v:'100%哈斯牛油果'},{k:'包装形式',v:'桶装 · 袋装 · 托盘装'},{k:'重量范围',v:'100 g – 3 kg'},{k:'应用',v:'零售与餐饮服务'}],
+        sizes:['100 g','200 g','400 g','500 g','1 kg','2 kg','3 kg'] },
+      { name:'冷冻牛油果果肉', tag:'IQF · 无添加',
+        desc:'100%哈斯牛油果果肉，在最佳成熟度采收，经IQF速冻，不含任何添加剂和防腐剂。口感绵密、用途广泛，冷冻条件下保存稳定——是制作牛油果酱、酱料、奶昔及食品加工的纯净原料。',
+        specs:[{k:'原料',v:'100%哈斯 · 无添加'},{k:'工艺',v:'单体速冻（IQF）'},{k:'包装形式',v:'包装可定制'},{k:'应用',v:'食品加工与餐饮服务'}],
+        sizes:['小份装','大包装','定制'] },
+      { name:'牛油果半切', tag:'IQF速冻',
+        desc:'洁净的IQF速冻哈斯牛油果半切，每包1至7片。开袋即可装盘，色泽与口感保持完好，适用于餐厅、团餐及零售。',
+        specs:[{k:'片数',v:'1 · 4 · 5 · 6 · 7 片'},{k:'工艺',v:'单体速冻（IQF）'},{k:'重量范围',v:'100 g – 3 kg'},{k:'应用',v:'餐厅与零售'}],
+        sizes:['1片','4片','5片','6片','7片','大包装'] }
+    ],
+    commitments: [
+      { title:'品质保证', body:'我们只选用优质哈斯牛油果，为全球挑剔的客户确保卓越的风味、口感与营养价值。' },
+      { title:'食品安全标准', body:'严格的食品安全规程、经实验室放行的产品批次，BRC认证正在进行中。' },
+      { title:'可靠与稳定', body:'卓越的供应链带来稳定的品质和准时的交货，与全球客户建立长期合作关系。' },
+      { title:'可持续实践', body:'环保的运营方式在保持农业卓越的同时，最大限度减少环境影响，并支持社区发展。' }
+    ],
+    timeline: [
+      { title:'从种植起步', body:'我们开始在哥伦比亚的自有农场种植优质哈斯牛油果。' },
+      { title:'AVOPAK 成立', body:'公司成立，致力于将我们的牛油果以加工产品的形式推向国际市场。' },
+      { title:'自有加工厂投产', body:'8月，我们自有的加工厂正式投产，生产IQF速冻产品和牛油果酱。' },
+      { title:'垂直一体化供应', body:'三座自有农场、300公顷种植面积，全年提供稳定品质。' }
+    ],
+  }
+};
+
+function avLoadLang(){
+  try { const v = localStorage.getItem('avopak-lang'); if (v && I18N[v]) return v; } catch(e){}
+  return 'en';
+}
+function avSaveLang(code){ try { localStorage.setItem('avopak-lang', code); } catch(e){} }
+
+class Component extends DCLogic {
+  state = {
+    page: 'home',
+    lang: avLoadLang(),
+    langOpen: false,
+    submitted: false,
+    form: { name:'', company:'', email:'', country:'', buyer:'Foodservice', product:'IQF Cubes', volume:'', message:'' }
+  };
+
+  go(page){ this.setState({ page }); try{ window.scrollTo({top:0,left:0,behavior:'auto'}); }catch(e){} this._pmLast=null; requestAnimationFrame(()=>this._updateCompanion()); }
+
+  setLang(code){ if(!I18N[code]) return; avSaveLang(code); this.setState({ lang: code, langOpen: false }); this._pmLast = null; }
+  _applyDocLang(){
+    const map = { es:'es', en:'en', zh:'zh-Hans' };
+    const d = document.documentElement;
+    d.setAttribute('lang', map[this.state.lang] || 'en');
+    d.setAttribute('translate', 'no');
+    d.classList.add('notranslate');
+  }
+
+  componentDidMount(){
+    this._applyDocLang();
+    this._langOutside = (e) => {
+      if (!this.state.langOpen) return;
+      const menu = document.getElementById('lang-menu');
+      if (menu && menu.contains(e.target)) return;
+      this.setState({ langOpen: false });
+    };
+    this._langKey = (e) => { if (e.key === 'Escape' && this.state.langOpen) this.setState({ langOpen: false }); };
+    document.addEventListener('mousedown', this._langOutside);
+    document.addEventListener('touchstart', this._langOutside, { passive:true });
+    document.addEventListener('keydown', this._langKey);
+    this._pmTick = () => {
+      if (this._pmRaf) return;
+      this._pmRaf = requestAnimationFrame(() => { this._pmRaf = null; this._updateCompanion(); });
+    };
+    window.addEventListener('scroll', this._pmTick, { passive:true });
+    window.addEventListener('resize', this._pmTick, { passive:true });
+    requestAnimationFrame(() => this._updateCompanion());
+  }
+  componentDidUpdate(){ this._applyDocLang(); requestAnimationFrame(() => this._updateCompanion()); }
+  componentWillUnmount(){
+    window.removeEventListener('scroll', this._pmTick);
+    window.removeEventListener('resize', this._pmTick);
+    document.removeEventListener('mousedown', this._langOutside);
+    document.removeEventListener('touchstart', this._langOutside);
+    document.removeEventListener('keydown', this._langKey);
+  }
+
+  _updateCompanion(){
+    const el = document.getElementById('pm-companion');
+    if (!el) return;
+    const img = document.getElementById('pm-companion-img');
+    const bubble = document.getElementById('pm-companion-bubble');
+    const hide = () => { el.style.opacity='0'; el.style.transform='translateY(40px)'; if(bubble) bubble.style.opacity='0'; };
+    if (this.state.page !== 'brand'){ hide(); return; }
+    const vh = window.innerHeight;
+    const probe = vh * 0.6;
+    const secs = Array.from(document.querySelectorAll('[data-pm-section]'));
+    let active = null;
+    for (const s of secs){
+      const r = s.getBoundingClientRect();
+      if (r.top <= probe && r.bottom >= vh * 0.32){ active = s; break; }
+    }
+    if (!active){ hide(); return; }
+    const pose = active.getAttribute('data-pm-pose');
+    const side = active.getAttribute('data-pm-side') || 'right';
+    const flip = active.getAttribute('data-pm-flip') === '1';
+    const msg  = active.getAttribute('data-pm-msg') || '';
+    const key = pose + '|' + side + '|' + msg + '|' + this.state.lang;
+    if (key !== this._pmLast){
+      this._pmLast = key;
+      if (img && img.dataset.pose !== pose){
+        img.dataset.pose = pose;
+        const resolved = (window.__pmPoses && window.__pmPoses[pose]) || pose;
+        img.setAttribute('src', resolved);
+        img.style.animation = 'none';
+        // retrigger pop + float
+        void img.offsetWidth;
+        img.style.animation = 'pmpop .7s cubic-bezier(.34,1.56,.64,1) both, pmfloat 4s ease-in-out 1s infinite';
+      }
+      if (side === 'left'){ el.style.left = '2vw'; el.style.right = 'auto'; }
+      else { el.style.right = '2vw'; el.style.left = 'auto'; }
+      if (img) img.style.transform = flip ? 'scaleX(-1)' : 'scaleX(1)';
+      if (bubble) bubble.textContent = msg;
+    }
+    el.style.opacity = '1';
+    el.style.transform = 'translateY(0)';
+    if (bubble) bubble.style.opacity = msg ? '1' : '0';
+  }
+
+  _pmSetup(){
+    if (this._pmReady) return;
+    this._pmReady = true;
+    this._pmTick = () => {
+      if (this._pmRaf) return;
+      this._pmRaf = requestAnimationFrame(() => { this._pmRaf = null; this._updateCompanion(); });
+    };
+    window.addEventListener('scroll', this._pmTick, { passive:true });
+    window.addEventListener('resize', this._pmTick, { passive:true });
+  }
+
+  renderVals(){
+    const p = this.state.page;
+    this._pmSetup();
+    setTimeout(() => this._updateCompanion(), 0);
+    const nav = (n) => p === n ? 'var(--olive)' : 'var(--muted)';
+    const lang = this.state.lang;
+    const L = I18N[lang] || I18N.en;
+    const zip = (base, tr) => base.map((b, i) => Object.assign({}, b, tr[i] || {}));
+    const cur = LANGS.find(x => x.code === lang) || LANGS[1];
+    return {
+      page: p,
+      t: L.ui,
+      langShort: cur.short,
+      langOpen: this.state.langOpen,
+      chevronRot: this.state.langOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+      toggleLang: () => this.setState(s => ({ langOpen: !s.langOpen })),
+      langs: LANGS.map(x => ({ short: x.short, name: x.name, active: x.code === lang, bg: x.code === lang ? 'var(--paper)' : 'transparent', checkOp: x.code === lang ? '1' : '0', pick: () => this.setLang(x.code) })),
+      isHome: p==='home', isProducts: p==='products', isAbout: p==='about', isBrand: p==='brand', isContact: p==='contact',
+      navHome: nav('home'), navProducts: nav('products'), navAbout: nav('about'), navBrand: nav('brand'),
+      goHome: ()=>this.go('home'),
+      goProducts: ()=>this.go('products'),
+      goAbout: ()=>this.go('about'),
+      goBrand: ()=>this.go('brand'),
+      goContact: ()=>this.go('contact'),
+
+      submitted: this.state.submitted,
+      notSubmitted: !this.state.submitted,
+      form: this.state.form,
+      onFormInput: (e)=>{ const {name,value}=e.target; this.setState(s=>({form:{...s.form,[name]:value}})); },
+      submitForm: (e)=>{
+        if(e&&e.preventDefault)e.preventDefault();
+        const f = this.state.form;
+        fetch('https://formspree.io/f/mpqvbjkp', {
+          method:'POST',
+          headers:{ 'Content-Type':'application/json', 'Accept':'application/json' },
+          body: JSON.stringify(Object.assign({}, f, { language: lang }))
+        }).catch(()=>{});
+        this.setState({submitted:true});
+        try{ window.scrollTo({top:0,behavior:'smooth'}); }catch(err){}
+      },
+      resetForm: ()=> this.setState({ submitted:false, form:{ name:'', company:'', email:'', country:'', buyer:'Foodservice', product:'IQF Cubes', volume:'', message:'' } }),
+
+      positioning: zip([{num:'01'},{num:'02'},{num:'03'},{num:'04'}], L.positioning),
+
+      certs: L.certs,
+
+      markets: L.markets,
+
+      products: zip([
+        { id:'cubes', num:'01', homeSlot:'hp-cubes', pageSlot:'pr-cubes', cols:'1.1fr .9fr', imgAR:'1/1' },
+        { id:'guacamole', num:'02', homeSlot:'hp-guac', pageSlot:'pr-guac', cols:'1.1fr .9fr', imgAR:'3/2' },
+        { id:'pulp', num:'03', homeSlot:'hp-pulp', pageSlot:'pr-pulp', cols:'1.1fr .9fr', imgAR:'1/1' },
+        { id:'halves', num:'04', homeSlot:'hp-halves', pageSlot:'pr-halves', cols:'1.1fr .9fr', imgAR:'1/1' }
+      ], L.products),
+
+      commitments: zip([{num:'01'},{num:'02'},{num:'03'},{num:'04'}], L.commitments),
+
+      timeline: zip([{year:'2019'},{year:'2023'},{year:'2026'},{year:'2026'}], L.timeline),
+
+      avPoints: L.avPoints,
+      avLine: zip([{num:'01',slot:'hp-guac'},{num:'02',slot:'hp-pulp'},{num:'03',slot:'hp-halves'},{num:'04',slot:'hp-cubes'}], L.avLine)
+    };
+  }
+}
+</script>
+</body>
+</html>
