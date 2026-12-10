@@ -32,7 +32,9 @@
       <p style="opacity:.75;line-height:1.65;max-width:42ch;font-size:17px" data-t="contactP"></p>
       <div class="cinfo" style="margin-top:40px"><div class="mono" style="opacity:.6" data-t="emailLabel"></div><a href="mailto:akiarash@avo-pak.com">akiarash@avo-pak.com</a><a href="mailto:mgallego@avo-pak.com">mgallego@avo-pak.com</a></div>
     </div>
-    <form class="form reveal" id="qf">
+    <div class="reveal" id="forms">
+    <div class="ftabs" role="tablist" id="ftabs"></div>
+    <form class="form" id="qf" data-area="quote">
       <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
       <label><span data-t="fName"></span><input name="name" required data-ph="fNamePh"></label>
       <label><span data-t="fCompany"></span><input name="company" data-ph="fCompanyPh"></label>
@@ -44,32 +46,81 @@
       <label class="full"><span data-t="fMessage"></span><textarea name="msg" rows="5" data-ph="fMessagePh"></textarea></label>
       <div class="full"><button class="btn btn-lime" type="submit" style="font-size:16px;padding:17px 32px" data-t="sendBtn"></button></div>
     </form>
+    </div>
   </div>
 </section>
 
 <script src="i18n.js"></script>
 <script>
-window.PAGE=function(u){};
+var KEYS={quote:'62f29328-d174-4ced-9ccd-0816db0f2648',jobs:'',fruit:'',supply:''};
+var MAIL={quote:'mgallego@avo-pak.com',jobs:'mcardona@avo-pak.com',fruit:'jllano@avo-pak.com',supply:'mmarin@avo-pak.com'};
+var FT={
+ en:{tabs:{quote:'Request a quote',jobs:'Work with us',fruit:'Fruit growers',supply:'Suppliers'},
+  name:'Full name',email:'Email',phone:'Phone',city:'City',msg:'Message',send:'Send →',company:'Company',
+  jArea:'Area of interest',jCv:'Link to your CV or LinkedIn',jCvPh:'Google Drive, LinkedIn…',jMsgPh:'Tell us about your experience',
+  fFarm:'Farm name',fPlace:'Municipality / district',fHa:'Hectares of Hass',fCert:'Certifications (ICA, GlobalG.A.P.…)',fMsgPh:'Production, harvest times, questions…',
+  sWhat:'Product or service you offer',sMsgPh:'Tell us what you offer',
+  okT:'Thank you.',okP:'Your message has reached the right team. We will be in touch.',another:'Send another →'},
+ es:{tabs:{quote:'Solicitar cotización',jobs:'Trabaja con nosotros',fruit:'Productores de fruta',supply:'Proveedores'},
+  name:'Nombre completo',email:'Correo',phone:'Teléfono',city:'Ciudad',msg:'Mensaje',send:'Enviar →',company:'Empresa',
+  jArea:'Área de interés',jCv:'Enlace a tu hoja de vida o LinkedIn',jCvPh:'Google Drive, LinkedIn…',jMsgPh:'Cuéntanos sobre tu experiencia',
+  fFarm:'Nombre de la finca',fPlace:'Municipio / vereda',fHa:'Hectáreas de Hass',fCert:'Certificaciones (ICA, GlobalG.A.P.…)',fMsgPh:'Producción, épocas de cosecha, preguntas…',
+  sWhat:'Producto o servicio que ofreces',sMsgPh:'Cuéntanos qué ofreces',
+  okT:'Gracias.',okP:'Tu mensaje llegó al área correspondiente. Pronto te contactaremos.',another:'Enviar otro →'},
+ zh:{tabs:{quote:'询价',jobs:'加入我们',fruit:'果农合作',supply:'供应商'},
+  name:'姓名',email:'电子邮箱',phone:'电话',city:'城市',msg:'留言',send:'提交 →',company:'公司',
+  jArea:'意向岗位',jCv:'简历或领英链接',jCvPh:'Google Drive、LinkedIn…',jMsgPh:'请介绍您的经验',
+  fFarm:'农场名称',fPlace:'市 / 村',fHa:'哈斯种植面积（公顷）',fCert:'认证（ICA、GlobalG.A.P.…）',fMsgPh:'产量、采收季节、问题…',
+  sWhat:'您提供的产品或服务',sMsgPh:'请介绍您提供的产品或服务',
+  okT:'谢谢！',okP:'您的信息已送达相关部门，我们将尽快与您联系。',another:'再次提交 →'}};
+var FIELDS={
+ jobs:[['name','name',1],['email','email',1,'email'],['phone','phone',0,'tel'],['city','city'],['jArea','area'],['jCv','cv',0,'url','jCvPh'],['msg','msg',0,'area','jMsgPh']],
+ fruit:[['name','name',1],['fFarm','farm',1],['email','email',1,'email'],['phone','phone',0,'tel'],['fPlace','place'],['fHa','ha'],['fCert','cert',0,'full'],['msg','msg',0,'area','fMsgPh']],
+ supply:[['name','name',1],['company','company',1],['email','email',1,'email'],['phone','phone',0,'tel'],['sWhat','what',0,'full'],['msg','msg',0,'area','sMsgPh']]};
+var CUR='quote';
+function lang(){var l=document.documentElement.lang;return FT[l]?l:'en'}
+function build(){
+  var t=FT[lang()],tabs=document.getElementById('ftabs');
+  tabs.innerHTML=Object.keys(t.tabs).map(function(k){return '<button type="button" role="tab" data-a="'+k+'" class="'+(k===CUR?'on':'')+'">'+t.tabs[k]+'</button>'}).join('');
+  document.querySelectorAll('form[data-gen]').forEach(function(f){f.remove()});
+  Object.keys(FIELDS).forEach(function(a){
+    var f=document.createElement('form');f.className='form';f.dataset.area=a;f.dataset.gen='1';
+    f.innerHTML='<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">'+FIELDS[a].map(function(d){
+      var lbl=t[d[0]],req=d[2]?' required':'',ty=d[3]||'text',ph=d[4]?' placeholder="'+t[d[4]]+'"':'';
+      if(ty==='area')return '<label class="full"><span>'+lbl+'</span><textarea name="'+d[1]+'" rows="5"'+ph+req+'></textarea></label>';
+      var full=ty==='full'||ty==='url';if(ty==='full')ty='text';
+      return '<label'+(full?' class="full"':'')+'><span>'+lbl+'</span><input name="'+d[1]+'" type="'+ty+'"'+ph+req+'></label>';
+    }).join('')+'<div class="full"><button class="btn btn-lime" type="submit" style="font-size:16px;padding:17px 32px">'+t.send+'</button></div>';
+    document.getElementById('forms').appendChild(f);
+  });
+  show(CUR);
+}
+function show(a){CUR=a;document.querySelectorAll('#forms form').forEach(function(f){f.style.display=f.dataset.area===a?'':'none'});
+  document.querySelectorAll('#ftabs button').forEach(function(b){b.classList.toggle('on',b.dataset.a===a)});}
+document.addEventListener('click',function(e){var b=e.target.closest('#ftabs button');if(b){show(b.dataset.a);history.replaceState(null,'','#'+b.dataset.a)}});
+window.PAGE=function(u){var h=location.hash.slice(1);if(FIELDS[h]||h==='quote')CUR=h;build()};
+var L={name:'Nombre',company:'Empresa',email:'Correo',country:'País',buyer:'Tipo de comprador',product:'Producto',volume:'Volumen',msg:'Mensaje',phone:'Teléfono',city:'Ciudad',area:'Área de interés',cv:'Hoja de vida',farm:'Finca',place:'Municipio / vereda',ha:'Hectáreas',cert:'Certificaciones',what:'Producto o servicio'};
+var SUBJ={quote:'Solicitud de cotización',jobs:'Trabaja con nosotros',fruit:'Productor de fruta',supply:'Proveedor'};
 document.addEventListener('submit',function(e){
-  if(e.target.id!=='qf')return;e.preventDefault();
-  var form=e.target,f=new FormData(form);
-  if(f.get('botcheck'))return;
-  var L={name:'Nombre',company:'Empresa',email:'Correo',country:'País',buyer:'Tipo de comprador',product:'Producto',volume:'Volumen',msg:'Mensaje'};
-  var data={access_key:'62f29328-d174-4ced-9ccd-0816db0f2648',subject:'Solicitud de cotización · '+(f.get('company')||f.get('name')||''),from_name:'Sitio web AVOPAK',email:f.get('email'),name:f.get('name')};
-  Object.keys(L).forEach(function(k){if(k!=='email'&&k!=='name')data[L[k]]=f.get(k)||'—'});
+  var form=e.target,a=form.dataset.area;if(!a)return;e.preventDefault();
+  var f=new FormData(form);if(f.get('botcheck'))return;
+  var subj=SUBJ[a]+' · '+(f.get('company')||f.get('farm')||f.get('name')||'');
+  var data={access_key:KEYS[a],subject:subj,from_name:'Sitio web AVOPAK',email:f.get('email'),name:f.get('name')};
+  f.forEach(function(v,k){if(k!=='botcheck'&&k!=='email'&&k!=='name')data[L[k]||k]=v||'—'});
   data['Idioma del sitio']=document.documentElement.lang;
+  var lines=[];f.forEach(function(v,k){if(k!=='botcheck')lines.push((L[k]||k)+': '+v)});
+  var fallback=function(){location.href='mailto:'+MAIL[a]+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(lines.join('\n'))};
+  if(!KEYS[a])return fallback();
   var btn=form.querySelector('button[type=submit]'),txt=btn.textContent;btn.disabled=true;btn.textContent='…';
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
   .then(function(r){return r.json()}).then(function(j){
     if(!j.success)throw new Error(j.message);
-    var D=window.__D||{};var box=document.createElement('div');box.className='form reveal in thanks';
-    box.innerHTML='<div class="full"><h3 class="serif" style="font-size:40px;margin:0 0 12px" data-t="thanksTitle"></h3><p data-t="thanksP" style="opacity:.8;max-width:520px"></p><a href="contacto.html" class="btn btn-ghost" data-t="sendAnother" style="margin-top:18px"></a></div>';
-    form.replaceWith(box);if(window.__render)window.__render();
-  }).catch(function(){
-    btn.disabled=false;btn.textContent=txt;
-    var lines=[];f.forEach(function(v,k){if(k!=='botcheck')lines.push((L[k]||k)+': '+v)});
-    location.href='mailto:mgallego@avo-pak.com?subject='+encodeURIComponent(data.subject)+'&body='+encodeURIComponent(lines.join('\n'));
-  });
+    var t=FT[lang()],box=document.createElement('div');box.className='form thanks';box.dataset.area=a;
+    box.innerHTML='<div class="full"><h3 class="serif" style="font-size:40px;margin:0 0 12px"></h3><p style="opacity:.8;max-width:520px"></p><a href="contacto.html#'+a+'" class="btn btn-ghost" style="margin-top:18px"></a></div>';
+    box.querySelector('h3').textContent=t.okT;box.querySelector('p').textContent=t.okP;box.querySelector('a').textContent=t.another;
+    box.querySelector('a').addEventListener('click',function(ev){ev.preventDefault();location.reload()});
+    form.replaceWith(box);
+  }).catch(function(){btn.disabled=false;btn.textContent=txt;fallback()});
 });
 </script>
 <script src="site.js"></script>

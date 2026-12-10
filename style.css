@@ -300,3 +300,10 @@ footer{border-top:1px solid rgba(245,240,228,.14);padding:30px clamp(20px,4vw,56
  .mascot{width:90px}
 }
 @media (max-width: 480px){ .tl,.line4,.specs{grid-template-columns:1fr} .specs div{border-right:none !important} }
+
+/* contact tabs */
+.ftabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.ftabs button{font:600 14px Inter,sans-serif;color:var(--cream);background:transparent;border:1px solid rgba(245,240,228,.25);border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.ftabs button:hover{border-color:var(--lime)}
+.ftabs button.on{background:var(--lime);color:var(--olive2);border-color:var(--lime)}
+@media (max-width:480px){.ftabs button{font-size:13px;padding:9px 13px}}
