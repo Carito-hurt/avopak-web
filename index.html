@@ -39,7 +39,7 @@
   image-slot{display:block}
 </style>
 </helmet>
-<div style="--ink:#181f0d;--olive:#37461f;--olive2:#28331a;--lime:#c9db6c;--lime2:#dcea8f;--cream:#f5f0e4;--paper:#ebe4d3;--line:rgba(24,31,13,.13);--muted:rgba(24,31,13,.62);background:var(--cream);color:var(--ink);font-family:'Hanken Grotesk','Noto Sans SC',system-ui,sans-serif;min-height:100vh;overflow-x:hidden">
+<div style="--ink:#181f0d;--olive:#37461f;--olive2:#28331a;--lime:#bccb7e;--lime2:#d3dca6;--cream:#f5f0e4;--paper:#ebe4d3;--line:rgba(24,31,13,.13);--muted:rgba(24,31,13,.62);background:var(--cream);color:var(--ink);font-family:'Hanken Grotesk','Noto Sans SC',system-ui,sans-serif;min-height:100vh;overflow-x:hidden">
 
   <!-- NAV -->
   <nav style="position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px clamp(20px,5vw,64px);background:rgba(245,240,228,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)">
@@ -312,8 +312,8 @@
 
   <!-- ============ AVOLOCO ============ -->
   <sc-if value="{{ isBrand }}" hint-placeholder-val="{{ true }}">
-  <div style="--avg:#163d1f;--avy:#f4c432;--avfont:'Fredoka','Noto Sans SC',system-ui,sans-serif">
-    <section style="background:var(--lime);color:var(--avg);padding:clamp(48px,6vw,88px) clamp(20px,5vw,64px);overflow:hidden">
+  <div style="--avg:#163d1f;--avy:#f4c432;--avbg:#dbe2b8;--avfont:'Fredoka','Noto Sans SC',system-ui,sans-serif">
+    <section style="background:var(--avbg);color:var(--avg);padding:clamp(48px,6vw,88px) clamp(20px,5vw,64px);overflow:hidden">
       <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center">
         <div>
           <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.7;margin-bottom:22px">{{ t.avEyebrow }}</div>
@@ -331,12 +331,13 @@
       </div>
     </section>
 
-    <section data-pm-section="" data-pm-pose="assets/avoloco-mascota.png" data-pm-side="left" data-pm-flip="0" data-pm-msg="{{ t.avMsg1 }}" style="max-width:1240px;margin:0 auto;padding:clamp(56px,6vw,96px) clamp(20px,5vw,64px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,64px);align-items:center">
-      <img src="assets/avoloco-caja.jpg" alt="Avoloco Guacamole" style="width:100%;max-width:560px;aspect-ratio:4/3;object-fit:cover;border-radius:20px;display:block;justify-self:center">
-      <div>
-        <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);margin-bottom:16px">{{ t.avProdEyebrow }}</div>
-        <h2 style="font-family:var(--avfont);font-weight:600;font-size:clamp(32px,4vw,54px);letter-spacing:-.005em;line-height:1.04;margin:0 0 18px;color:var(--avg)">{{ t.avProdTitle }}</h2>
-        <p style="font-size:16px;line-height:1.65;color:var(--muted);margin:0 0 26px;max-width:50ch">{{ t.avProdP }}</p>
+    <section data-pm-section="" data-pm-pose="assets/avoloco-mascota.png" data-pm-side="left" data-pm-flip="0" data-pm-msg="{{ t.avMsg1 }}" style="max-width:1240px;margin:0 auto;padding:clamp(56px,6vw,96px) clamp(20px,5vw,64px)">
+      <div style="display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:clamp(32px,4vw,48px)">
+        <div>
+          <div style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);margin-bottom:16px">{{ t.avProdEyebrow }}</div>
+          <h2 style="font-family:var(--avfont);font-weight:600;font-size:clamp(32px,4vw,54px);letter-spacing:-.005em;line-height:1.04;margin:0 0 18px;color:var(--avg)">{{ t.avProdTitle }}</h2>
+          <p style="font-size:16px;line-height:1.65;color:var(--muted);margin:0;max-width:50ch">{{ t.avProdP }}</p>
+        </div>
         <div style="display:flex;flex-direction:column;gap:12px">
           <sc-for list="{{ avPoints }}" as="b" hint-placeholder-count="3">
             <div style="display:flex;gap:12px;align-items:flex-start">
@@ -345,6 +346,24 @@
             </div>
           </sc-for>
         </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,32px)">
+          <div style="background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <img src="assets/avoloco-caja.jpg" alt="Avoloco Guacamole" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;display:block">
+            <div style="padding:24px 26px 28px">
+              <span style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:12px;color:var(--avg);background:var(--avy);border-radius:999px;padding:5px 12px;display:inline-block">{{ t.avFmtATag }}</span>
+              <h3 style="font-family:var(--avfont);font-weight:600;font-size:clamp(24px,2.4vw,30px);line-height:1.1;margin:16px 0 10px;color:var(--avg)">{{ t.avFmtATitle }}</h3>
+              <p style="font-size:15.5px;line-height:1.6;color:var(--muted);margin:0">{{ t.avFmtAP }}</p>
+            </div>
+          </div>
+          <div style="background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <img src="assets/avoloco-partypack.jpg" alt="Avoloco Guacamole" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 62%;display:block">
+            <div style="padding:24px 26px 28px">
+              <span style="font-family:'Space Mono','Noto Sans SC',monospace;font-size:12px;color:var(--avg);background:var(--avy);border-radius:999px;padding:5px 12px;display:inline-block">{{ t.avFmtBTag }}</span>
+              <h3 style="font-family:var(--avfont);font-weight:600;font-size:clamp(24px,2.4vw,30px);line-height:1.1;margin:16px 0 10px;color:var(--avg)">{{ t.avFmtBTitle }}</h3>
+              <p style="font-size:15.5px;line-height:1.6;color:var(--muted);margin:0">{{ t.avFmtBP }}</p>
+            </div>
+          </div>
       </div>
     </section>
 
@@ -378,7 +397,7 @@
       </div>
     </section>
 
-    <section data-pm-section="" data-pm-pose="assets/avoloco-mascota.png" data-pm-side="left" data-pm-flip="0" data-pm-msg="{{ t.avMsg3 }}" style="background:var(--lime);color:var(--avg)">
+    <section data-pm-section="" data-pm-pose="assets/avoloco-mascota.png" data-pm-side="left" data-pm-flip="0" data-pm-msg="{{ t.avMsg3 }}" style="background:var(--avbg);color:var(--avg)">
       <div style="max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,5vw,64px);text-align:center">
         <h2 style="font-family:var(--avfont);font-weight:700;font-size:clamp(32px,4.4vw,60px);margin:0 auto 18px;max-width:20ch;line-height:1.04">{{ t.avCtaTitle }}</h2>
         <p style="font-size:17px;margin:0 auto 32px;max-width:46ch;line-height:1.6;opacity:.8">{{ t.avCtaP }}</p>
@@ -550,10 +569,10 @@ const I18N = {
       fProduct:'Product of interest', oCubes:'IQF Avocado Cubes', oGuac:'Guacamole', oPulp:'Frozen Avocado Pulp', oHalves:'Avocado Halves', oBrand:'Avoloco brand',
       fVolume:'Estimated volume', fVolumePh:'e.g. 2 containers / month', fMessage:'Message', fMessagePh:'Tell us about your requirements…', sendBtn:'Send request →',
       footerP:'Premium Colombian avocado solutions for global foodservice, retail and private-label markets.', footerExplore:'Explore', footerContact:'Contact', rights:'© 2026 AVOPAK. All rights reserved.', certified:'100% COLOMBIAN HASS AVOCADO',
-      avEyebrow:"A brand by AVOPAK", avTagline:"Colombian guacamole. Pick one, freeze the rest.", avProdEyebrow:"The guacamole", avProdTitle:"Fresh guacamole, ready for your table.", avProdP:"Four trays of 150 g in every box. Open one for the weekend barbecue, the lunchbox or a snack with patacones, and keep the rest in the freezer.", avMeetEyebrow:"Meet Hassdrúbal", avMeetTitle:"I am Hassdrúbal. The guacamole is Avoloco.", avMeetP:"The happiest avocado pit in Colombia, with his hat, ruana and boots. Wherever he goes, guacamole follows.", avLineEyebrow:"The Avoloco line", avLineTitle:"More avocado, the Avoloco way.", avCtaTitle:"Bring Avoloco to your shelves.", avCtaP:"Supermarkets, distributors and importers: let's talk.", avCtaBtn:"Let's talk →", avMsg1:"Always ready for your table!", avMsg2:"With patacones!", avMsg3:"Let's team up!"
+      avEyebrow:"A brand by AVOPAK", avTagline:"Colombian guacamole. Pick one, freeze the rest.", avProdEyebrow:"The guacamole", avProdTitle:"Fresh guacamole, ready for your table.", avProdP:"Made with Colombian Hass avocado, in two formats: one for every day and one to share.", avFmtATag:"Box of 4 trays · 4 × 150 g", avFmtATitle:"For every day", avFmtAP:"For the lunchbox, the office or a quick bite: pick one tray and freeze the rest.", avFmtBTag:"Party Pack · 1 kg", avFmtBTitle:"For the party", avFmtBP:"Get-together, barbecue or party? We recommend our 1 kg tub, made for sharing.", avMeetEyebrow:"Meet Hassdrúbal", avMeetTitle:"I am Hassdrúbal. The guacamole is Avoloco.", avMeetP:"The happiest avocado pit in Colombia, with his hat, ruana and boots. Wherever he goes, guacamole follows.", avLineEyebrow:"The Avoloco line", avLineTitle:"More avocado, the Avoloco way.", avCtaTitle:"Bring Avoloco to your shelves.", avCtaP:"Supermarkets, distributors and importers: let's talk.", avCtaBtn:"Let's talk →", avMsg1:"Always ready for your table!", avMsg2:"With patacones!", avMsg3:"Let's team up!"
     },
     avPoints: ['Hass avocado, lime, onion, red bell pepper, cilantro and salt.','Smooth, creamy and full of flavor.','Dip it with tortilla chips or patacones.'],
-    avLine: [ {name:'Guacamole',desc:'Box of 4 trays of 150 g, ready to eat or freeze.'},{name:'Avocado pulp',desc:'100% Hass, a base for your own recipes.'},{name:'Avocado halves',desc:'Ready to plate, no peeling or cutting.'},{name:'Avocado cubes',desc:'Cut and frozen, ready for salads and bowls.'} ],
+    avLine: [ {name:'Guacamole',desc:'Box of 4 trays of 150 g, or a 1 kg Party Pack.'},{name:'Avocado pulp',desc:'100% Hass, a base for your own recipes.'},{name:'Avocado halves',desc:'Ready to plate, no peeling or cutting.'},{name:'Avocado cubes',desc:'Cut and frozen, ready for salads and bowls.'} ],
     positioning: [
       { title:'Quality excellence', body:'Rigorous sourcing and selection ensure only premium-grade Hass meets our standards.' },
       { title:'Food-safety compliance', body:'Food-safety protocols at every stage and lab release on every lot.' },
@@ -578,9 +597,9 @@ const I18N = {
         specs:[{k:'Cut sizes',v:'15×15 mm · 19×19 mm'},{k:'Process',v:'Individually Quick Frozen'},{k:'Packaging',v:'Vacuum or N₂ atmosphere'},{k:'Application',v:'Foodservice & industrial'}],
         sizes:['Vacuum packed','Nitrogen atmosphere','Bulk formats'] },
       { name:'Guacamole', tag:'Fresh & Natural',
-        desc:'Fresh, natural guacamole made with 100% carefully selected Hass avocado. Vibrant color, authentic taste and a smooth, creamy texture — four 150 g trays per box: open one and freeze the rest.',
-        specs:[{k:'Base',v:'100% Hass avocado'},{k:'Format',v:'Box of 4 trays'},{k:'Content',v:'4 × 150 g (600 g)'},{k:'Application',v:'Retail & foodservice'}],
-        sizes:['150 g tray','Box of 4 · 600 g'] },
+        desc:'Fresh, natural guacamole made with 100% carefully selected Hass avocado. Vibrant color, authentic taste and a smooth, creamy texture — in a box of four 150 g trays (open one, freeze the rest) or a 1 kg Party Pack to share.',
+        specs:[{k:'Base',v:'100% Hass avocado'},{k:'Formats',v:'Box of 4 trays · 1 kg tub'},{k:'Content',v:'4 × 150 g (600 g) · 1 kg'},{k:'Application',v:'Retail & foodservice'}],
+        sizes:['150 g tray','Box of 4 · 600 g','Party Pack · 1 kg'] },
       { name:'Frozen Avocado Pulp', tag:'IQF · No additives',
         desc:'100% Hass avocado pulp picked at optimal ripeness and IQF-frozen with no additives or preservatives. Creamy, versatile and shelf-stable when frozen — a clean base for guacamole, sauces, smoothies and food manufacturing.',
         specs:[{k:'Base',v:'100% Hass · no additives'},{k:'Process',v:'Individually Quick Frozen'},{k:'Formats',v:'Customizable packaging'},{k:'Application',v:'Manufacturing & foodservice'}],
@@ -628,10 +647,10 @@ const I18N = {
       fProduct:'Producto de interés', oCubes:'Cubos de aguacate IQF', oGuac:'Guacamole', oPulp:'Pulpa de aguacate congelada', oHalves:'Mitades de aguacate', oBrand:'Marca Avoloco',
       fVolume:'Volumen estimado', fVolumePh:'ej. 2 contenedores / mes', fMessage:'Mensaje', fMessagePh:'Cuéntenos sus requerimientos…', sendBtn:'Enviar solicitud →',
       footerP:'Soluciones premium de aguacate colombiano para foodservice, retail y marcas propias en todo el mundo.', footerExplore:'Explorar', footerContact:'Contacto', rights:'© 2026 AVOPAK. Todos los derechos reservados.', certified:'100 % AGUACATE HASS COLOMBIANO',
-      avEyebrow:"Una marca de AVOPAK", avTagline:"Guacamole colombiano. Saca una, congela las demás.", avProdEyebrow:"El guacamole", avProdTitle:"Guacamole fresco, listo para tu mesa.", avProdP:"Cuatro bandejas de 150 g en cada caja. Abre una para el asado del fin de semana, la lonchera o el antojo con patacón, y guarda las demás en el congelador.", avMeetEyebrow:"Conoce a Hassdrúbal", avMeetTitle:"Yo soy Hassdrúbal. El guacamole es Avoloco.", avMeetP:"La pepa más alegre de Colombia, con sombrero, ruana y botas. Donde él llega, llega el guacamole.", avLineEyebrow:"La línea Avoloco", avLineTitle:"Más aguacate, al estilo Avoloco.", avCtaTitle:"Lleve Avoloco a sus estantes.", avCtaP:"Supermercados, distribuidores e importadores: hablemos.", avCtaBtn:"Hablemos →", avMsg1:"¡Siempre listo pa' tu mesa!", avMsg2:"¡Con patacón!", avMsg3:"¡Hagamos equipo!"
+      avEyebrow:"Una marca de AVOPAK", avTagline:"Guacamole colombiano. Saca una, congela las demás.", avProdEyebrow:"El guacamole", avProdTitle:"Guacamole fresco, listo para tu mesa.", avProdP:"Hecho con aguacate Hass colombiano, en dos formatos: uno para el día a día y otro para compartir.", avFmtATag:"Caja de 4 bandejas · 4 × 150 g", avFmtATitle:"Para el día a día", avFmtAP:"Para la lonchera, el trabajo o preparar algo rápido: saca una bandeja y congela las demás.", avFmtBTag:"Party Pack · 1 kg", avFmtBTitle:"Para el parche", avFmtBP:"¿Reunión, asado o fiesta? Te recomendamos la tarrina de 1 kg, hecha para compartir.", avMeetEyebrow:"Conoce a Hassdrúbal", avMeetTitle:"Yo soy Hassdrúbal. El guacamole es Avoloco.", avMeetP:"La pepa más alegre de Colombia, con sombrero, ruana y botas. Donde él llega, llega el guacamole.", avLineEyebrow:"La línea Avoloco", avLineTitle:"Más aguacate, al estilo Avoloco.", avCtaTitle:"Lleve Avoloco a sus estantes.", avCtaP:"Supermercados, distribuidores e importadores: hablemos.", avCtaBtn:"Hablemos →", avMsg1:"¡Siempre listo pa' tu mesa!", avMsg2:"¡Con patacón!", avMsg3:"¡Hagamos equipo!"
     },
     avPoints: ['Aguacate Hass, limón, cebolla, pimentón rojo, cilantro y sal.','Suave, cremoso y lleno de sabor.','Para untar con totopos o patacones.'],
-    avLine: [ {name:'Guacamole',desc:'Caja de 4 bandejas de 150 g, para comer ya o congelar.'},{name:'Pulpa de aguacate',desc:'100 % Hass, la base para tus propias recetas.'},{name:'Mitades de aguacate',desc:'Listas para servir, sin pelar ni partir.'},{name:'Cubos de aguacate',desc:'Cortados y congelados, listos para ensaladas y bowls.'} ],
+    avLine: [ {name:'Guacamole',desc:'Caja de 4 bandejas de 150 g o Party Pack de 1 kg.'},{name:'Pulpa de aguacate',desc:'100 % Hass, la base para tus propias recetas.'},{name:'Mitades de aguacate',desc:'Listas para servir, sin pelar ni partir.'},{name:'Cubos de aguacate',desc:'Cortados y congelados, listos para ensaladas y bowls.'} ],
     positioning: [
       { title:'Excelencia en calidad', body:'Un abastecimiento y una selección rigurosos garantizan que solo el Hass de calidad premium cumpla nuestros estándares.' },
       { title:'Cumplimiento en inocuidad', body:'Protocolos de inocuidad en cada etapa y liberación de cada lote en laboratorio.' },
@@ -656,9 +675,9 @@ const I18N = {
         specs:[{k:'Tamaños de corte',v:'15×15 mm · 19×19 mm'},{k:'Proceso',v:'Congelado individualmente (IQF)'},{k:'Empaque',v:'Al vacío o en atmósfera de N₂'},{k:'Uso',v:'Foodservice e industria'}],
         sizes:['Empacado al vacío','Atmósfera de nitrógeno','Formatos a granel'] },
       { name:'Guacamole', tag:'Fresco y natural',
-        desc:'Guacamole fresco y natural, hecho con 100 % aguacate Hass cuidadosamente seleccionado. Color vibrante, sabor auténtico y una textura suave y cremosa: cuatro bandejas de 150 g por caja, para abrir una y congelar las demás.',
-        specs:[{k:'Base',v:'100 % aguacate Hass'},{k:'Formato',v:'Caja de 4 bandejas'},{k:'Contenido',v:'4 × 150 g (600 g)'},{k:'Uso',v:'Retail y foodservice'}],
-        sizes:['Bandeja de 150 g','Caja de 4 · 600 g'] },
+        desc:'Guacamole fresco y natural, hecho con 100 % aguacate Hass cuidadosamente seleccionado. Color vibrante, sabor auténtico y una textura suave y cremosa: en caja de cuatro bandejas de 150 g (abre una y congela las demás) o en Party Pack de 1 kg para compartir.',
+        specs:[{k:'Base',v:'100 % aguacate Hass'},{k:'Formatos',v:'Caja de 4 bandejas · Tarrina de 1 kg'},{k:'Contenido',v:'4 × 150 g (600 g) · 1 kg'},{k:'Uso',v:'Retail y foodservice'}],
+        sizes:['Bandeja de 150 g','Caja de 4 · 600 g','Party Pack · 1 kg'] },
       { name:'Pulpa de aguacate congelada', tag:'IQF · Sin aditivos',
         desc:'Pulpa 100 % aguacate Hass, cosechado en su punto óptimo de madurez y congelado IQF sin aditivos ni conservantes. Cremosa, versátil y estable en congelación: una base limpia para guacamole, salsas, batidos y la industria de alimentos.',
         specs:[{k:'Base',v:'100 % Hass · sin aditivos'},{k:'Proceso',v:'Congelado individualmente (IQF)'},{k:'Formatos',v:'Empaque personalizable'},{k:'Uso',v:'Industria y foodservice'}],
@@ -706,10 +725,10 @@ const I18N = {
       fProduct:'意向产品', oCubes:'IQF速冻牛油果丁', oGuac:'牛油果酱', oPulp:'冷冻牛油果果肉', oHalves:'牛油果半切', oBrand:'Avoloco 品牌',
       fVolume:'预计采购量', fVolumePh:'例如：每月2个货柜', fMessage:'留言', fMessagePh:'请告诉我们您的需求……', sendBtn:'提交需求 →',
       footerP:'为全球餐饮服务、零售和自有品牌市场提供哥伦比亚优质牛油果解决方案。', footerExplore:'浏览', footerContact:'联系我们', rights:'© 2026 AVOPAK 版权所有。', certified:'100%哥伦比亚哈斯牛油果',
-      avEyebrow:"AVOPAK 旗下品牌", avTagline:"哥伦比亚牛油果酱。取一盒，其余冷冻保存。", avProdEyebrow:"牛油果酱", avProdTitle:"新鲜牛油果酱，随时端上餐桌。", avProdP:"每箱四盒，每盒150克。周末烧烤、午餐便当，或搭配炸芭蕉片当零食时打开一盒，其余放入冷冻室保存。", avMeetEyebrow:"认识 Hassdrúbal", avMeetTitle:"我是 Hassdrúbal。牛油果酱就选 Avoloco。", avMeetP:"哥伦比亚最快乐的牛油果核，戴着草帽、披着斗篷、穿着靴子。他走到哪里，牛油果酱就跟到哪里。", avLineEyebrow:"Avoloco 产品系列", avLineTitle:"更多牛油果，Avoloco 风格。", avCtaTitle:"让 Avoloco 走上您的货架。", avCtaP:"超市、经销商和进口商，欢迎洽谈。", avCtaBtn:"联系我们 →", avMsg1:"随时为您的餐桌准备好！", avMsg2:"配炸芭蕉片！", avMsg3:"一起合作吧！"
+      avEyebrow:"AVOPAK 旗下品牌", avTagline:"哥伦比亚牛油果酱。取一盒，其余冷冻保存。", avProdEyebrow:"牛油果酱", avProdTitle:"新鲜牛油果酱，随时端上餐桌。", avProdP:"采用哥伦比亚哈斯牛油果制作，两种规格：一种日常享用，一种分享聚会。", avFmtATag:"每箱4盒 · 4 × 150 g", avFmtATitle:"日常之选", avFmtAP:"午餐便当、办公室或快速小食：取一盒，其余冷冻保存。", avFmtBTag:"派对装 · 1 kg", avFmtBTitle:"聚会之选", avFmtBP:"朋友聚会、烧烤或派对？推荐1公斤装，专为分享而设计。", avMeetEyebrow:"认识 Hassdrúbal", avMeetTitle:"我是 Hassdrúbal。牛油果酱就选 Avoloco。", avMeetP:"哥伦比亚最快乐的牛油果核，戴着草帽、披着斗篷、穿着靴子。他走到哪里，牛油果酱就跟到哪里。", avLineEyebrow:"Avoloco 产品系列", avLineTitle:"更多牛油果，Avoloco 风格。", avCtaTitle:"让 Avoloco 走上您的货架。", avCtaP:"超市、经销商和进口商，欢迎洽谈。", avCtaBtn:"联系我们 →", avMsg1:"随时为您的餐桌准备好！", avMsg2:"配炸芭蕉片！", avMsg3:"一起合作吧！"
     },
     avPoints: ['哈斯牛油果、青柠、洋葱、红甜椒、香菜和盐。','口感细腻绵滑，风味浓郁。','搭配玉米片或炸芭蕉片蘸着吃。'],
-    avLine: [ {name:'牛油果酱',desc:'每箱4盒，每盒150克，即食或冷冻皆宜。'},{name:'牛油果果肉',desc:'100%哈斯牛油果，自制料理的理想原料。'},{name:'牛油果半切',desc:'即可装盘，无需去皮切开。'},{name:'牛油果丁',desc:'切丁速冻，适合沙拉和轻食碗。'} ],
+    avLine: [ {name:'牛油果酱',desc:'每箱4盒（每盒150克），或1公斤派对装。'},{name:'牛油果果肉',desc:'100%哈斯牛油果，自制料理的理想原料。'},{name:'牛油果半切',desc:'即可装盘，无需去皮切开。'},{name:'牛油果丁',desc:'切丁速冻，适合沙拉和轻食碗。'} ],
     positioning: [
       { title:'卓越品质', body:'严格的采购与筛选，确保只有优质哈斯牛油果达到我们的标准。' },
       { title:'食品安全合规', body:'每个环节执行食品安全规程，每批产品经实验室放行。' },
@@ -734,9 +753,9 @@ const I18N = {
         specs:[{k:'切丁规格',v:'15×15毫米 · 19×19毫米'},{k:'工艺',v:'单体速冻（IQF）'},{k:'包装',v:'真空或充氮包装'},{k:'应用',v:'餐饮服务与工业'}],
         sizes:['真空包装','充氮包装','大包装'] },
       { name:'牛油果酱', tag:'新鲜天然',
-        desc:'新鲜天然的牛油果酱，采用100%精选哈斯牛油果制成。色泽鲜亮、风味地道、口感细腻顺滑——每箱四盒，每盒150克，打开一盒，其余冷冻保存。',
-        specs:[{k:'原料',v:'100%哈斯牛油果'},{k:'包装形式',v:'每箱4盒'},{k:'净含量',v:'4 × 150 g（600 g）'},{k:'应用',v:'零售与餐饮服务'}],
-        sizes:['每盒150 g','每箱4盒 · 600 g'] },
+        desc:'新鲜天然的牛油果酱，采用100%精选哈斯牛油果制成。色泽鲜亮、风味地道、口感细腻顺滑——每箱四盒、每盒150克（取一盒，其余冷冻），或1公斤派对装，适合分享。',
+        specs:[{k:'原料',v:'100%哈斯牛油果'},{k:'包装形式',v:'每箱4盒 · 1公斤装'},{k:'净含量',v:'4 × 150 g（600 g）· 1 kg'},{k:'应用',v:'零售与餐饮服务'}],
+        sizes:['每盒150 g','每箱4盒 · 600 g','派对装 · 1 kg'] },
       { name:'冷冻牛油果果肉', tag:'IQF · 无添加',
         desc:'100%哈斯牛油果果肉，在最佳成熟度采收，经IQF速冻，不含任何添加剂和防腐剂。口感绵密、用途广泛，冷冻条件下保存稳定——是制作牛油果酱、酱料、奶昔及食品加工的纯净原料。',
         specs:[{k:'原料',v:'100%哈斯 · 无添加'},{k:'工艺',v:'单体速冻（IQF）'},{k:'包装形式',v:'包装可定制'},{k:'应用',v:'食品加工与餐饮服务'}],
