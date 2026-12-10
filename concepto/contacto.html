@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AVOPAK · Premium Colombian Avocado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Inter:wght@400;500;600;700;800&family=Space+Mono&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contacto">
+<section class="sec" style="padding-top:150px">
+  <div class="split" style="align-items:start">
+    <div class="reveal">
+      <div class="mono" style="color:var(--lime)" data-t="contactEyebrow"></div>
+      <h1 style="font-family:Newsreader,serif;font-weight:400;font-size:clamp(46px,6.5vw,100px);line-height:.95;letter-spacing:-.025em;margin:16px 0 20px" data-t="contactTitle"></h1>
+      <p style="opacity:.75;line-height:1.65;max-width:42ch;font-size:17px" data-t="contactP"></p>
+      <div class="cinfo" style="margin-top:40px"><div class="mono" style="opacity:.6" data-t="emailLabel"></div><a href="mailto:akiarash@avo-pak.com">akiarash@avo-pak.com</a><a href="mailto:mgallego@avo-pak.com">mgallego@avo-pak.com</a></div>
+    </div>
+    <form class="form reveal" id="qf">
+      <label><span data-t="fName"></span><input name="name" required data-ph="fNamePh"></label>
+      <label><span data-t="fCompany"></span><input name="company" data-ph="fCompanyPh"></label>
+      <label><span data-t="fEmail"></span><input name="email" type="email" required data-ph="fEmailPh"></label>
+      <label><span data-t="fCountry"></span><input name="country" data-ph="fCountryPh"></label>
+      <label><span data-t="fBuyer"></span><select name="buyer"><option data-t="oFoodservice"></option><option data-t="oRetail"></option><option data-t="oManufacturer"></option><option data-t="oDistributor"></option></select></label>
+      <label><span data-t="fProduct"></span><select name="product"><option data-t="oCubes"></option><option data-t="oGuac"></option><option data-t="oPulp"></option><option data-t="oHalves"></option><option data-t="oBrand"></option></select></label>
+      <label class="full"><span data-t="fVolume"></span><input name="volume" data-ph="fVolumePh"></label>
+      <label class="full"><span data-t="fMessage"></span><textarea name="msg" rows="5" data-ph="fMessagePh"></textarea></label>
+      <div class="full"><button class="btn btn-lime" type="submit" style="font-size:16px;padding:17px 32px" data-t="sendBtn"></button></div>
+    </form>
+  </div>
+</section>
+
+<script src="i18n.js"></script>
+<script>
+window.PAGE=function(u){};
+document.addEventListener('submit',function(e){
+  if(e.target.id!=='qf')return;e.preventDefault();
+  var f=new FormData(e.target),lines=[];f.forEach(function(v,k){lines.push(k+': '+v)});
+  location.href='mailto:mgallego@avo-pak.com?subject='+encodeURIComponent('Solicitud de cotización · '+(f.get('company')||f.get('name')||''))+'&body='+encodeURIComponent(lines.join('\n'));
+});
+</script>
+<script src="site.js"></script>
+</body>
+</html>

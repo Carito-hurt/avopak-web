@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AVOPAK · Premium Colombian Avocado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Inter:wght@400;500;600;700;800&family=Space+Mono&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="productos">
+<header class="phero">
+  <img class="bg" src="img/s3-1600.webp" srcset="img/s3-900.webp 900w, img/s3-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="high">
+  <div class="mono" style="color:var(--lime)" data-t="rangeEyebrow"></div>
+  <h1 data-t="rangeTitle"></h1>
+  <p data-t="rangeP"></p>
+</header>
+<section class="sec" style="padding-top:0"><div id="plist"></div></section>
+<section class="cta">
+  <h2 class="serif reveal" data-t="customTitle"></h2>
+  <p class="reveal" data-t="customP"></p>
+  <a class="btn btn-lime reveal" href="contacto.html" style="font-size:17px;padding:19px 36px" data-t="quoteArrow"></a>
+</section>
+
+<script src="i18n.js"></script>
+<script>
+var IMG=['img/cubos.webp','img/guacamole.webp','img/pulpa.webp','img/mitades.webp'],IDS=['cubes','guacamole','pulp','halves'];
+window.PAGE=function(u,D){
+  document.getElementById('plist').innerHTML=D.products.map(function(p,i){
+    return '<article class="prod reveal" id="'+IDS[i]+'"><div class="pimg"><img src="'+IMG[i]+'" alt="'+esc(p.name)+'" loading="'+(i?'lazy':'eager')+'"></div><div><div class="pnum">0'+(i+1)+'</div><div class="mono" style="color:var(--lime);margin-top:14px">'+esc(p.tag)+'</div><h2>'+esc(p.name)+'</h2><p>'+esc(p.desc)+'</p><div class="specs">'+p.specs.map(function(s){return '<div><small>'+esc(s.k)+'</small><b>'+esc(s.v)+'</b></div>'}).join('')+'</div><div class="chips">'+p.sizes.map(function(s){return '<span>'+esc(s)+'</span>'}).join('')+'</div>'+(i==1?'<p style="margin:22px 0 0"><a href="avoloco.html" style="color:var(--lime);font-weight:700;text-decoration:none">'+esc(u.avBtn)+'</a></p>':'')+'</div></article>';
+  }).join('');
+  if(location.hash){var el=document.querySelector(location.hash);if(el)setTimeout(function(){el.scrollIntoView()},50);}
+};
+</script>
+<script src="site.js"></script>
+</body>
+</html>
