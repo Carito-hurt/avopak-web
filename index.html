@@ -176,8 +176,8 @@
           <h2 style="font-family:'Newsreader','Noto Serif SC',serif;font-weight:400;font-size:clamp(30px,4vw,50px);letter-spacing:-.01em;margin:0 0 18px">{{ t.marketsTitle }}</h2>
           <p style="font-size:16px;line-height:1.6;color:var(--muted);margin:0;max-width:52ch">{{ t.marketsP }}</p>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,4vw,52px)">
-          <sc-for list="{{ markets }}" as="m" hint-placeholder-count="6">
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(24px,4vw,52px)">
+          <sc-for list="{{ markets }}" as="m" hint-placeholder-count="4">
             <div style="display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:16px 0">
               <span style="font-size:15px;font-weight:600">{{ m.region }}</span>
               <span style="font-size:13px;color:var(--muted)">{{ m.places }}</span>
@@ -536,7 +536,7 @@ const I18N = {
       whyEyebrow:'Why AVOPAK', whyTitle:'Quality and food safety, at export scale.', whyP:'A Colombian avocado specialist delivering consistent quality and food safety to global foodservice and private-label partners.',
       productsTitle:'Our products', viewSpecs:'View all specifications →',
       certEyebrow:'Food safety & compliance', certTitle:'Built to international standards.', certP:'Operations in the BRC certification process, full traceability and cold-chain integrity — so every shipment meets the regulatory requirements of your market.',
-      marketsEyebrow:'Global reach', marketsTitle:'From Colombia to the world.', marketsP:'Reliable supply-chain management and year-round availability keep your shelves and kitchens stocked across four continents.',
+      marketsEyebrow:'Export ready', marketsTitle:'From Colombia to any market in the world.', marketsP:'We have the capacity and the processes to supply any market. You choose how to receive your order:',
       ctaTitle:"Let's build your avocado supply.", ctaP:"Tell us your volumes, formats and destination — we'll come back with a tailored proposal.",
       rangeEyebrow:'Product range', rangeTitle:'Four ways to work with Hass.', rangeP:'Every format starts with premium Hass at optimal ripeness and is individually quick-frozen or freshly packed to preserve color, flavor, texture and nutrients.',
       customTitle:'Need a custom format or spec?', customP:'We tailor cuts, packaging and private-label runs to your line.',
@@ -567,12 +567,10 @@ const I18N = {
       { name:'Cold-chain integrity', desc:'IQF and controlled logistics preserve quality.' }
     ],
     markets: [
-      { region:'North America', places:'USA · Canada' },
-      { region:'Europe', places:'Spain · France · UK' },
-      { region:'Middle East', places:'UAE · Saudi Arabia' },
-      { region:'Asia', places:'Japan · South Korea' },
-      { region:'Latin America', places:'Regional partners' },
-      { region:'Oceania', places:'Australia' }
+      { region:'Pickup at our plant', places:'La Ceja, Colombia' },
+      { region:'Any Colombian port', places:'The one you choose' },
+      { region:'Destination port', places:'Wherever you need it' },
+      { region:'Door to door', places:'To your distribution center' }
     ],
     products: [
       { name:'IQF Avocado Cubes', tag:'Cut & Frozen',
@@ -580,9 +578,9 @@ const I18N = {
         specs:[{k:'Cut sizes',v:'15×15 mm · 19×19 mm'},{k:'Process',v:'Individually Quick Frozen'},{k:'Packaging',v:'Vacuum or N₂ atmosphere'},{k:'Application',v:'Foodservice & industrial'}],
         sizes:['Vacuum packed','Nitrogen atmosphere','Bulk formats'] },
       { name:'Guacamole', tag:'Fresh & Natural',
-        desc:'Fresh, natural guacamole made with 100% carefully selected Hass avocado. Vibrant color, authentic taste and a smooth, creamy texture — from single-serve retail cups to bulk foodservice tubs.',
-        specs:[{k:'Base',v:'100% Hass avocado'},{k:'Formats',v:'Tubs · pouches · trays'},{k:'Range',v:'100 g – 3 kg'},{k:'Application',v:'Retail & foodservice'}],
-        sizes:['100 g','200 g','400 g','500 g','1 kg','2 kg','3 kg'] },
+        desc:'Fresh, natural guacamole made with 100% carefully selected Hass avocado. Vibrant color, authentic taste and a smooth, creamy texture — four 150 g trays per box: open one and freeze the rest.',
+        specs:[{k:'Base',v:'100% Hass avocado'},{k:'Format',v:'Box of 4 trays'},{k:'Content',v:'4 × 150 g (600 g)'},{k:'Application',v:'Retail & foodservice'}],
+        sizes:['150 g tray','Box of 4 · 600 g'] },
       { name:'Frozen Avocado Pulp', tag:'IQF · No additives',
         desc:'100% Hass avocado pulp picked at optimal ripeness and IQF-frozen with no additives or preservatives. Creamy, versatile and shelf-stable when frozen — a clean base for guacamole, sauces, smoothies and food manufacturing.',
         specs:[{k:'Base',v:'100% Hass · no additives'},{k:'Process',v:'Individually Quick Frozen'},{k:'Formats',v:'Customizable packaging'},{k:'Application',v:'Manufacturing & foodservice'}],
@@ -616,7 +614,7 @@ const I18N = {
       whyEyebrow:'Por qué AVOPAK', whyTitle:'Calidad e inocuidad alimentaria a escala de exportación.', whyP:'Especialistas colombianos en aguacate que entregan calidad constante e inocuidad a socios de foodservice y marca propia en todo el mundo.',
       productsTitle:'Nuestros productos', viewSpecs:'Ver todas las especificaciones →',
       certEyebrow:'Inocuidad y cumplimiento', certTitle:'Construido sobre estándares internacionales.', certP:'Operaciones en proceso de certificación BRC, trazabilidad total y cadena de frío íntegra, para que cada despacho cumpla los requisitos regulatorios de su mercado.',
-      marketsEyebrow:'Alcance global', marketsTitle:'De Colombia para el mundo.', marketsP:'Una cadena de suministro confiable y disponibilidad todo el año mantienen abastecidos sus estantes y cocinas en cuatro continentes.',
+      marketsEyebrow:'Listos para exportar', marketsTitle:'De Colombia a cualquier mercado del mundo.', marketsP:'Tenemos la capacidad y los procesos para abastecer cualquier mercado. Usted elige cómo recibir su pedido:',
       ctaTitle:'Construyamos juntos su abastecimiento de aguacate.', ctaP:'Cuéntenos sus volúmenes, formatos y destino, y le enviaremos una propuesta a la medida.',
       rangeEyebrow:'Portafolio', rangeTitle:'Cuatro formas de trabajar con Hass.', rangeP:'Cada formato parte de aguacate Hass premium en su punto óptimo de madurez, congelado individualmente o empacado fresco para conservar su color, sabor, textura y nutrientes.',
       customTitle:'¿Necesita un formato o especificación a la medida?', customP:'Adaptamos cortes, empaques y producciones de marca propia a su línea.',
@@ -647,12 +645,10 @@ const I18N = {
       { name:'Cadena de frío', desc:'El IQF y una logística controlada conservan la calidad.' }
     ],
     markets: [
-      { region:'Norteamérica', places:'Estados Unidos · Canadá' },
-      { region:'Europa', places:'España · Francia · Reino Unido' },
-      { region:'Medio Oriente', places:'EAU · Arabia Saudita' },
-      { region:'Asia', places:'Japón · Corea del Sur' },
-      { region:'Latinoamérica', places:'Socios regionales' },
-      { region:'Oceanía', places:'Australia' }
+      { region:'Recogida en planta', places:'La Ceja, Colombia' },
+      { region:'Cualquier puerto colombiano', places:'El que usted elija' },
+      { region:'Puerto destino', places:'Donde lo necesite' },
+      { region:'Puerta a puerta', places:'Hasta su centro logístico' }
     ],
     products: [
       { name:'Cubos de aguacate IQF', tag:'Cortado y congelado',
@@ -660,9 +656,9 @@ const I18N = {
         specs:[{k:'Tamaños de corte',v:'15×15 mm · 19×19 mm'},{k:'Proceso',v:'Congelado individualmente (IQF)'},{k:'Empaque',v:'Al vacío o en atmósfera de N₂'},{k:'Uso',v:'Foodservice e industria'}],
         sizes:['Empacado al vacío','Atmósfera de nitrógeno','Formatos a granel'] },
       { name:'Guacamole', tag:'Fresco y natural',
-        desc:'Guacamole fresco y natural, hecho con 100 % aguacate Hass cuidadosamente seleccionado. Color vibrante, sabor auténtico y una textura suave y cremosa: desde vasos individuales para retail hasta baldes a granel para foodservice.',
-        specs:[{k:'Base',v:'100 % aguacate Hass'},{k:'Formatos',v:'Tarrinas · doypacks · bandejas'},{k:'Rango',v:'100 g – 3 kg'},{k:'Uso',v:'Retail y foodservice'}],
-        sizes:['100 g','200 g','400 g','500 g','1 kg','2 kg','3 kg'] },
+        desc:'Guacamole fresco y natural, hecho con 100 % aguacate Hass cuidadosamente seleccionado. Color vibrante, sabor auténtico y una textura suave y cremosa: cuatro bandejas de 150 g por caja, para abrir una y congelar las demás.',
+        specs:[{k:'Base',v:'100 % aguacate Hass'},{k:'Formato',v:'Caja de 4 bandejas'},{k:'Contenido',v:'4 × 150 g (600 g)'},{k:'Uso',v:'Retail y foodservice'}],
+        sizes:['Bandeja de 150 g','Caja de 4 · 600 g'] },
       { name:'Pulpa de aguacate congelada', tag:'IQF · Sin aditivos',
         desc:'Pulpa 100 % aguacate Hass, cosechado en su punto óptimo de madurez y congelado IQF sin aditivos ni conservantes. Cremosa, versátil y estable en congelación: una base limpia para guacamole, salsas, batidos y la industria de alimentos.',
         specs:[{k:'Base',v:'100 % Hass · sin aditivos'},{k:'Proceso',v:'Congelado individualmente (IQF)'},{k:'Formatos',v:'Empaque personalizable'},{k:'Uso',v:'Industria y foodservice'}],
@@ -696,7 +692,7 @@ const I18N = {
       whyEyebrow:'为什么选择 AVOPAK', whyTitle:'出口规模的品质与食品安全。', whyP:'哥伦比亚牛油果专业企业，为全球餐饮服务和自有品牌合作伙伴提供稳定的品质与食品安全保障。',
       productsTitle:'我们的产品', viewSpecs:'查看全部规格 →',
       certEyebrow:'食品安全与合规', certTitle:'遵循国际标准。', certP:'BRC认证进行中，全程可追溯，冷链完整，确保每批货物符合您所在市场的法规要求。',
-      marketsEyebrow:'全球市场', marketsTitle:'从哥伦比亚走向世界。', marketsP:'可靠的供应链管理与全年稳定供货，为四大洲的货架和厨房持续供应。',
+      marketsEyebrow:'出口就绪', marketsTitle:'从哥伦比亚到全球任何市场。', marketsP:'我们具备供应任何市场的产能与流程。收货方式由您选择：',
       ctaTitle:'携手打造您的牛油果供应链。', ctaP:'告诉我们您的需求量、规格和目的地，我们将为您提供定制方案。',
       rangeEyebrow:'产品系列', rangeTitle:'哈斯牛油果的四种形式。', rangeP:'每种产品均选用最佳成熟度的优质哈斯牛油果，经单体速冻或新鲜包装，保留色泽、风味、口感与营养。',
       customTitle:'需要定制规格或包装？', customP:'我们可根据您的产品线定制切割方式、包装及自有品牌生产。',
@@ -727,12 +723,10 @@ const I18N = {
       { name:'冷链完整', desc:'IQF速冻与受控物流，保持产品品质。' }
     ],
     markets: [
-      { region:'北美', places:'美国 · 加拿大' },
-      { region:'欧洲', places:'西班牙 · 法国 · 英国' },
-      { region:'中东', places:'阿联酋 · 沙特阿拉伯' },
-      { region:'亚洲', places:'日本 · 韩国' },
-      { region:'拉丁美洲', places:'区域合作伙伴' },
-      { region:'大洋洲', places:'澳大利亚' }
+      { region:'工厂自提', places:'哥伦比亚拉塞哈' },
+      { region:'哥伦比亚任一港口', places:'由您选择' },
+      { region:'目的港交货', places:'您指定的任何港口' },
+      { region:'门到门', places:'直达您的物流中心' }
     ],
     products: [
       { name:'IQF速冻牛油果丁', tag:'切丁速冻',
@@ -740,9 +734,9 @@ const I18N = {
         specs:[{k:'切丁规格',v:'15×15毫米 · 19×19毫米'},{k:'工艺',v:'单体速冻（IQF）'},{k:'包装',v:'真空或充氮包装'},{k:'应用',v:'餐饮服务与工业'}],
         sizes:['真空包装','充氮包装','大包装'] },
       { name:'牛油果酱', tag:'新鲜天然',
-        desc:'新鲜天然的牛油果酱，采用100%精选哈斯牛油果制成。色泽鲜亮、风味地道、口感细腻顺滑——从零售单份杯装到餐饮服务大桶装，一应俱全。',
-        specs:[{k:'原料',v:'100%哈斯牛油果'},{k:'包装形式',v:'桶装 · 袋装 · 托盘装'},{k:'重量范围',v:'100 g – 3 kg'},{k:'应用',v:'零售与餐饮服务'}],
-        sizes:['100 g','200 g','400 g','500 g','1 kg','2 kg','3 kg'] },
+        desc:'新鲜天然的牛油果酱，采用100%精选哈斯牛油果制成。色泽鲜亮、风味地道、口感细腻顺滑——每箱四盒，每盒150克，打开一盒，其余冷冻保存。',
+        specs:[{k:'原料',v:'100%哈斯牛油果'},{k:'包装形式',v:'每箱4盒'},{k:'净含量',v:'4 × 150 g（600 g）'},{k:'应用',v:'零售与餐饮服务'}],
+        sizes:['每盒150 g','每箱4盒 · 600 g'] },
       { name:'冷冻牛油果果肉', tag:'IQF · 无添加',
         desc:'100%哈斯牛油果果肉，在最佳成熟度采收，经IQF速冻，不含任何添加剂和防腐剂。口感绵密、用途广泛，冷冻条件下保存稳定——是制作牛油果酱、酱料、奶昔及食品加工的纯净原料。',
         specs:[{k:'原料',v:'100%哈斯 · 无添加'},{k:'工艺',v:'单体速冻（IQF）'},{k:'包装形式',v:'包装可定制'},{k:'应用',v:'食品加工与餐饮服务'}],
