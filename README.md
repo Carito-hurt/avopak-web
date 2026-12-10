@@ -1,9 +1,9 @@
 # Sitio web AVOPAK
 
-Sitio estático (sin build). Netlify publica la rama `main` en el dominio; cada rama o pull request genera un link de vista previa para aprobar.
+Sitio estático (sin build), publicado con GitHub Pages desde la rama `main`.
 
-- `index.html`: páginas, textos en español, inglés y chino (objeto `I18N`) y lógica.
-- `image-slots.json`: fotos de los espacios de imagen.
-- `assets/`: imágenes e íconos. `vendor/`: React 18.3.1 local.
+- Páginas: `index.html`, `productos.html`, `nosotros.html`, `avoloco.html`, `contacto.html`.
+- `style.css`, `site.js` (menú, idiomas, animaciones) e `i18n.js` (textos en inglés, español y chino).
+- Imágenes en `img/` y `assets/`.
 
-Flujo: cambio en una rama → link de vista previa → aprobación (María José y Cata) → merge a `main` → publicado.
+Flujo: los cambios se revisan en local y, con aprobación, se suben con un solo `git push` a `main`.
