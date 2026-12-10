@@ -21,6 +21,9 @@ a{color:inherit}
 nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:22px clamp(20px,4vw,56px);transition:background .4s,padding .4s}
 nav.solid{background:rgba(28,36,16,.82);backdrop-filter:blur(14px);padding-top:14px;padding-bottom:14px}
 .logo{font-family:Newsreader,serif;font-size:26px;letter-spacing:.06em;text-decoration:none}
+.logo img{display:block;height:54px;width:auto;transition:height .4s}nav.solid .logo img{height:42px}@media (max-width:900px){.logo img{height:44px}nav.solid .logo img{height:38px}}
+.curtain-logo{width:min(620px,78vw);height:auto;opacity:0;transform:translateY(24px) scale(.96);animation:logoIn .9s cubic-bezier(.2,.8,.2,1) .1s forwards}
+@keyframes logoIn{to{opacity:1;transform:none}}
 .logo small{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.24em;opacity:.6;margin-left:10px}
 .nav-links{display:flex;gap:30px;font-size:14px;font-weight:600}
 .nav-links a{text-decoration:none;opacity:.8}
@@ -209,7 +212,7 @@ footer{border-top:1px solid rgba(245,240,228,.14);padding:30px clamp(20px,4vw,56
 @media (max-width: 480px){ .booths{grid-template-columns:1fr} }
 @media (prefers-reduced-motion: reduce){
   *{animation:none !important;transition:none !important}
-  .curtain{display:none}.mega .l span{transform:none}.hero-row{opacity:1}.reveal{opacity:1;transform:none}
+  .curtain{display:none}.curtain-logo{opacity:1;transform:none}.mega .l span{transform:none}.hero-row{opacity:1}.reveal{opacity:1;transform:none}
   .slides img.on{transform:none}
 }
 
