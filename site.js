@@ -13,7 +13,7 @@
   document.body.insertBefore(nav,document.body.firstChild);
   nav.querySelectorAll('[data-p]').forEach(function(a){if(a.dataset.p===page)a.classList.add('cur')});
   var foot=document.createElement('footer');
-  foot.innerHTML='<span data-t="rights"></span><span><a href="mailto:akiarash@avo-pak.com" style="text-decoration:none;margin-right:18px">akiarash@avo-pak.com</a><a href="mailto:mgallego@avo-pak.com" style="text-decoration:none">mgallego@avo-pak.com</a></span><span class="mono" style="font-size:10px" data-t="certified"></span>';
+  foot.innerHTML='<span data-t="rights"></span><span><a href="mailto:info@avo-pak.com" style="text-decoration:none">info@avo-pak.com</a></span><span class="mono" style="font-size:10px" data-t="certified"></span>';
   document.body.appendChild(foot);
   if(page!=='contacto'){var f=document.createElement('a');f.className='btn btn-lime float-cta';f.id='fcta';f.href='contacto.html';f.setAttribute('data-t','quote');document.body.appendChild(f);}
 
