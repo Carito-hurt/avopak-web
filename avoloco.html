@@ -32,7 +32,6 @@
   </div>
   <div class="boxwrap"><div class="ring"></div><img src="assets/avoloco-caja-frente.jpg" alt="Avoloco Guacamole" fetchpriority="high"></div>
 </header>
-<div class="marquee" aria-hidden="true" style="background:var(--avg);color:var(--gold)"><div id="mq"></div></div>
 <section class="sec light">
   <div class="split" style="align-items:end;margin-bottom:50px">
     <div class="reveal"><div class="mono" style="color:var(--olive)" data-t="avProdEyebrow"></div><h2 class="big" style="font-family:Fredoka,Inter,sans-serif;font-weight:600;color:var(--avg)" data-t="avProdTitle"></h2><p style="color:rgba(16,21,10,.65);line-height:1.65;max-width:48ch;margin:0" data-t="avProdP"></p></div>
@@ -65,7 +64,6 @@
 <script>
 var LIMG=['img/guacamole.webp','img/partypack.webp','img/pulpa.webp','img/cubos-mitades.webp'];
 window.PAGE=function(u,D){
-  var m=[u.avMsg1,u.avMsg2,u.avMsg3,'Avoloco'];document.getElementById('mq').innerHTML=m.concat(m,m).map(function(s){return '<span>'+esc(s)+'</span>'}).join('');
   document.getElementById('pts').innerHTML=D.avPoints.map(function(s){return '<div>'+esc(s)+'</div>'}).join('');
   document.getElementById('line').innerHTML=D.avLine.map(function(p,i){return '<div class="reveal in"><img src="'+LIMG[i]+'" alt="" loading="lazy"><span class="n">0'+(i+1)+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.desc)+'</p></div>'}).join('');
 };
