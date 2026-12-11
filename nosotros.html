@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Inter:wght@400;500;600;700;800&family=Space+Mono&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1211d">
+<link rel="stylesheet" href="style.css?v=1211e">
 </head>
 <body data-page="nosotros">
 <header class="phero">
@@ -30,7 +30,6 @@
   <h1 class="h1s"><span class="a" data-t="aboutTitleA"></span><span class="b" data-t="aboutTitleB"></span></h1>
   <p data-t="aboutP"></p>
 </header>
-<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 <section class="sec light">
   <div class="mono reveal" style="color:var(--olive)" data-t="commitTitle"></div>
   <div class="cards4" id="commit" style="margin-top:30px"></div>
@@ -41,15 +40,14 @@
   <div class="tl reveal" id="tl"></div>
 </section>
 
-<script src="i18n.js?v=1211d"></script>
+<script src="i18n.js?v=1211e"></script>
 <script>
 var TIMG=['img/s2-900.webp','img/s5-900.webp','assets/hero/1-800.webp','img/s1-900.webp'],YRS=['2018','2023','2026','2026'];
 window.PAGE=function(u,D){
-  document.getElementById('mq').innerHTML=u.mq.concat(u.mq).map(function(s){return '<span>'+esc(s)+'</span>'}).join('');
   document.getElementById('commit').innerHTML=D.commitments.map(function(p,i){return '<div class="card reveal in"><div class="n">0'+(i+1)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.body)+'</p></div>'}).join('');
   document.getElementById('tl').innerHTML=D.timeline.map(function(p,i){return '<div><div class="y">'+YRS[i]+'</div><b>'+esc(p.title)+'</b><span>'+esc(p.body)+'</span></div>'}).join('');
 };
 </script>
-<script src="site.js?v=1211d"></script>
+<script src="site.js?v=1211e"></script>
 </body>
 </html>

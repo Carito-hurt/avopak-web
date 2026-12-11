@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Inter:wght@400;500;600;700;800&family=Space+Mono&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1211d">
+<link rel="stylesheet" href="style.css?v=1211e">
 <link rel="preload" as="image" href="img/s1-1600.webp" media="(min-width: 901px)">
 <link rel="preload" as="image" href="img/s1-900.webp" media="(max-width: 900px)">
 <link rel="preload" as="image" href="img/logo.webp">
@@ -59,7 +59,6 @@
   </div>
 </header>
 
-<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 
 <section class="why">
   <div class="head reveal">
@@ -110,7 +109,7 @@
 </section>
 
 
-<script src="i18n.js?v=1211d"></script>
+<script src="i18n.js?v=1211e"></script>
 <script>
 var IMG=['img/cubos-mitades.webp','img/guacamole.webp','img/pulpa.webp','img/partypack.webp'],IDS=['cubes','guacamole','pulp','partypack'];
 var TIMG=['img/s2-900.webp','img/s5-900.webp','assets/hero/1-800.webp','img/s1-900.webp'];
@@ -119,13 +118,12 @@ window.PAGE=function(u,D){
   var hb=u.h1b.trim();hb=hb.charAt(0).toUpperCase()+hb.slice(1);
   document.getElementById('heroLine').innerHTML=esc(hb)+' '+esc(u.h1pre)+'<em>'+esc(u.h1em)+'</em>'+esc(u.h1post);
   document.getElementById('tourTitle').innerHTML=esc(u.tourTitleA)+'<br>'+esc(u.tourTitleB)+'<em>'+esc(u.tourTitleEm)+'</em>';
-  document.getElementById('mq').innerHTML=u.mq.concat(u.mq).map(function(s){return '<span>'+esc(s)+'</span>'}).join('');
   document.getElementById('why').innerHTML=D.positioning.map(function(p,i){return '<div class="card reveal in"><div class="n">0'+(i+1)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.body)+'</p></div>'}).join('');
   document.getElementById('tour').innerHTML=u.tour.map(function(s,i){return '<article class="step reveal"><div class="ph"><img src="'+TIMG[i]+'" alt="" loading="lazy"'+(i==2?' style="object-position:center 70%"':'')+'></div><div><div class="big">0'+(i+1)+'</div><div class="lab mono">'+esc(s[0])+'</div><h3>'+esc(s[1])+'</h3><p>'+esc(s[2])+'</p>'+(s[3]?'<ul>'+s[3].map(function(x){return '<li><b>'+esc(x[0])+':</b> '+esc(x[1])+'</li>'}).join('')+'</ul><p>'+esc(s[4])+'</p>':'')+'</div></article>'}).join('');
   document.getElementById('prods').innerHTML=D.products.map(function(p,i){return '<a class="booth reveal in" href="productos.html#'+IDS[i]+'"><div class="no mono"><span>0'+(i+1)+'</span><span>'+esc(p.tag)+'</span></div><div class="stage"><img src="'+IMG[i]+'" alt="'+esc(p.name)+'" loading="lazy"></div><h3 class="serif">'+esc(p.name)+'</h3><span class="go">'+esc(u.specs)+'</span></a>'}).join('');
   document.getElementById('certs').innerHTML=D.certs.map(function(c){return '<div><b>'+esc(c.name)+'</b><span>'+esc(c.desc)+'</span></div>'}).join('');
 };
 </script>
-<script src="site.js?v=1211d"></script>
+<script src="site.js?v=1211e"></script>
 </body>
 </html>
