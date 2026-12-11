@@ -21,14 +21,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Inter:wght@400;500;600;700;800&family=Space+Mono&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1211c">
+<link rel="stylesheet" href="style.css?v=1211d">
 </head>
 <body data-page="avoloco">
 <header class="avhero">
   <div>
     <div class="mono" style="font-weight:700;font-size:clamp(13px,1.3vw,16px);opacity:.85" data-t="avEyebrow"></div>
     <h1>AvoLoco<span>Guacamole</span></h1>
-    <p data-t="avTagline"></p>
     <a class="btn" href="contacto.html" style="background:var(--avg);color:var(--cream)" data-t="avCtaBtn"></a>
   </div>
   <div class="boxwrap"><div class="ring"></div><img src="assets/avoloco-caja-frente.jpg" alt="Avoloco Guacamole" fetchpriority="high"></div>
@@ -62,7 +61,7 @@
 </section>
 <img class="mascot" src="assets/avoloco-mascota.png" alt="" aria-hidden="true">
 
-<script src="i18n.js?v=1211c"></script>
+<script src="i18n.js?v=1211d"></script>
 <script>
 var LIMG=['img/guacamole.webp','img/partypack.webp','img/pulpa.webp','img/cubos-mitades.webp'];
 window.PAGE=function(u,D){
@@ -71,6 +70,6 @@ window.PAGE=function(u,D){
   document.getElementById('line').innerHTML=D.avLine.map(function(p,i){return '<div class="reveal in"><img src="'+LIMG[i]+'" alt="" loading="lazy"><span class="n">0'+(i+1)+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.desc)+'</p></div>'}).join('');
 };
 </script>
-<script src="site.js?v=1211c"></script>
+<script src="site.js?v=1211d"></script>
 </body>
 </html>
