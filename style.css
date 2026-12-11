@@ -9,7 +9,7 @@ a{color:inherit}
 .serif{font-family:Newsreader,Georgia,serif;font-weight:400}
 
 /* ---------- curtain intro ---------- */
-.curtain{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--olive2);pointer-events:none;animation:lift .7s cubic-bezier(.77,0,.18,1) .75s forwards}
+.curtain{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--olive2);pointer-events:none;animation:lift .5s cubic-bezier(.77,0,.18,1) .6s forwards}
 .curtain span{font-family:Newsreader,serif;font-size:clamp(48px,10vw,140px);letter-spacing:.12em;color:var(--cream);overflow:hidden;display:inline-flex}
 .curtain span i{font-style:normal;display:inline-block;transform:translateY(110%);animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
 .curtain small{position:absolute;bottom:12vh;color:var(--lime);opacity:0;animation:fade .4s ease .3s forwards}
@@ -22,7 +22,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:cent
 nav.solid{background:rgba(28,36,16,.82);backdrop-filter:blur(14px);padding-top:14px;padding-bottom:14px}
 .logo{font-family:Newsreader,serif;font-size:26px;letter-spacing:.06em;text-decoration:none}
 .logo img{display:block;height:46px;width:auto;transition:height .4s}nav.solid .logo img{height:38px}@media (max-width:900px){.logo img{height:36px}nav.solid .logo img{height:32px}}
-.curtain-logo{width:min(620px,78vw);height:auto;opacity:0;transform:translateY(24px) scale(.96);animation:logoIn .5s cubic-bezier(.2,.8,.2,1) .05s forwards}
+.curtain-logo{width:min(620px,78vw);height:auto;opacity:0;transform:translateY(24px) scale(.96);animation:logoIn .4s cubic-bezier(.2,.8,.2,1) 0s forwards}
 @keyframes logoIn{to{opacity:1;transform:none}}
 .logo small{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.24em;opacity:.6;margin-left:10px}
 .nav-links{display:flex;gap:30px;font-size:14px;font-weight:600}

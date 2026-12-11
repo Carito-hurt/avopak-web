@@ -53,7 +53,7 @@
 
   /* counters */
   var counted=false;function count(){if(counted)return;counted=true;document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,fr=+(el.dataset.from||0),t0=null;function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1600);el.textContent=Math.round(fr+(to-fr)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);}requestAnimationFrame(st);});}
-  if(document.querySelector('[data-count]')) setTimeout(count,reduce?0:(document.querySelector('.curtain')?1000:300));
+  if(document.querySelector('[data-count]')) setTimeout(count,reduce?0:(document.querySelector('.curtain')?800:300));
 
   /* spotlight */
   var sp=document.getElementById('spot');
