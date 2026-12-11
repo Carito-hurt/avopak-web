@@ -39,7 +39,7 @@
 
 <script src="i18n.js"></script>
 <script>
-var IMG=['img/cubos.webp','img/guacamole.webp','img/pulpa.webp','img/mitades.webp'],IDS=['cubes','guacamole','pulp','halves'];
+var IMG=['img/cubos-mitades.webp','img/guacamole.webp','img/pulpa.webp','img/partypack.webp'],IDS=['cubes','guacamole','pulp','partypack'];
 window.PAGE=function(u,D){
   document.getElementById('plist').innerHTML=D.products.map(function(p,i){
     return '<article class="prod reveal" id="'+IDS[i]+'"><div class="pimg"><img src="'+IMG[i]+'" alt="'+esc(p.name)+'" loading="'+(i?'lazy':'eager')+'"></div><div><div class="pnum">0'+(i+1)+'</div><div class="mono" style="color:var(--lime);margin-top:14px">'+esc(p.tag)+'</div><h2>'+esc(p.name)+'</h2><p>'+esc(p.desc)+'</p><div class="specs">'+p.specs.map(function(s){return '<div><small>'+esc(s.k)+'</small><b>'+esc(s.v)+'</b></div>'}).join('')+'</div><div class="chips">'+p.sizes.map(function(s){return '<span>'+esc(s)+'</span>'}).join('')+'</div>'+(i==1?'<p style="margin:22px 0 0"><a href="avoloco.html" style="color:var(--lime);font-weight:700;text-decoration:none">'+esc(u.avBtn)+'</a></p>':'')+'</div></article>';

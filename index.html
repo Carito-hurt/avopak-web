@@ -54,9 +54,8 @@
   </div>
   <div class="stats">
     <div><strong data-count="2018" data-from="1990">1990</strong><span data-t="statSince"></span></div>
-    <div><strong><span data-count="300">0</span> ha</strong><span data-t="statFarms"></span></div>
+    <div><strong><span id="statN" data-count="340">0</span> <span data-t="statUnit"></span></strong><span data-t="statFarms"></span></div>
     <div><strong><span data-count="100">0</span>%</strong><span data-t="statHass"></span></div>
-    <div><strong data-count="4">0</strong><span data-t="statFormats"></span></div>
   </div>
 </header>
 
@@ -91,14 +90,12 @@
 
 <section class="mk">
   <div class="reveal"><div class="mono" style="color:var(--olive)" data-t="marketsEyebrow"></div><h2 class="serif" data-t="marketsTitle"></h2><p data-t="marketsP"></p></div>
-  <div class="mrows reveal" id="mk"></div>
 </section>
 
 <section class="avo" id="avoloco">
   <div class="reveal">
     <div class="mono" style="font-weight:700;font-size:14px;opacity:.85" data-t="avEyebrow"></div>
     <h2>AvoLoco<span>Guacamole</span></h2>
-    <p data-t="avTagline"></p>
     <a class="btn" href="avoloco.html" style="background:var(--avg);color:var(--cream)" data-t="avBtn"></a>
   </div>
   <div class="pair reveal">
@@ -109,25 +106,24 @@
 
 <section class="cta" id="contacto">
   <h2 class="serif reveal" data-t="ctaTitle"></h2>
-  <p class="reveal" data-t="ctaP"></p>
   <a class="btn btn-lime reveal" href="contacto.html" style="font-size:17px;padding:19px 36px" data-t="quoteArrow"></a>
 </section>
 
 
 <script src="i18n.js"></script>
 <script>
-var IMG=['img/cubos.webp','img/guacamole.webp','img/pulpa.webp','img/mitades.webp'],IDS=['cubes','guacamole','pulp','halves'];
+var IMG=['img/cubos-mitades.webp','img/guacamole.webp','img/pulpa.webp','img/partypack.webp'],IDS=['cubes','guacamole','pulp','partypack'];
 var TIMG=['img/s2-900.webp','img/s5-900.webp','assets/hero/1-800.webp','img/s1-900.webp'];
 window.PAGE=function(u,D){
+  var sn=document.getElementById('statN');sn.dataset.count=u.statN;if(sn.textContent!=='0')sn.textContent=u.statN;
   var hb=u.h1b.trim();hb=hb.charAt(0).toUpperCase()+hb.slice(1);
   document.getElementById('heroLine').innerHTML=esc(hb)+' '+esc(u.h1pre)+'<em>'+esc(u.h1em)+'</em>'+esc(u.h1post);
   document.getElementById('tourTitle').innerHTML=esc(u.tourTitleA)+'<br>'+esc(u.tourTitleB)+'<em>'+esc(u.tourTitleEm)+'</em>';
   document.getElementById('mq').innerHTML=u.mq.concat(u.mq).map(function(s){return '<span>'+esc(s)+'</span>'}).join('');
   document.getElementById('why').innerHTML=D.positioning.map(function(p,i){return '<div class="card reveal in"><div class="n">0'+(i+1)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.body)+'</p></div>'}).join('');
-  document.getElementById('tour').innerHTML=u.tour.map(function(s,i){return '<article class="step reveal"><div class="ph"><img src="'+TIMG[i]+'" alt="" loading="lazy"'+(i==2?' style="object-position:center 70%"':'')+'></div><div><div class="big">0'+(i+1)+'</div><div class="lab mono">'+esc(s[0])+'</div><h3>'+esc(s[1])+'</h3><p>'+esc(s[2])+'</p></div></article>'}).join('');
+  document.getElementById('tour').innerHTML=u.tour.map(function(s,i){return '<article class="step reveal"><div class="ph"><img src="'+TIMG[i]+'" alt="" loading="lazy"'+(i==2?' style="object-position:center 70%"':'')+'></div><div><div class="big">0'+(i+1)+'</div><div class="lab mono">'+esc(s[0])+'</div><h3>'+esc(s[1])+'</h3><p>'+esc(s[2])+'</p>'+(s[3]?'<ul>'+s[3].map(function(x){return '<li><b>'+esc(x[0])+':</b> '+esc(x[1])+'</li>'}).join('')+'</ul><p>'+esc(s[4])+'</p>':'')+'</div></article>'}).join('');
   document.getElementById('prods').innerHTML=D.products.map(function(p,i){return '<a class="booth reveal in" href="productos.html#'+IDS[i]+'"><div class="no mono"><span>0'+(i+1)+'</span><span>'+esc(p.tag)+'</span></div><div class="stage"><img src="'+IMG[i]+'" alt="'+esc(p.name)+'" loading="lazy"></div><h3 class="serif">'+esc(p.name)+'</h3><span class="go">'+esc(u.specs)+'</span></a>'}).join('');
   document.getElementById('certs').innerHTML=D.certs.map(function(c){return '<div><b>'+esc(c.name)+'</b><span>'+esc(c.desc)+'</span></div>'}).join('');
-  document.getElementById('mk').innerHTML=D.markets.map(function(m,i){return '<div><i>0'+(i+1)+'</i><b>'+esc(m.region)+'</b><span>'+esc(m.places)+'</span></div>'}).join('');
 };
 </script>
 <script src="site.js"></script>

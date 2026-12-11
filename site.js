@@ -7,7 +7,7 @@
 
   /* nav + footer */
   var nav=document.createElement('nav');nav.id='nav';
-  nav.innerHTML='<a class="logo" href="index.html" aria-label="AVOPAK"><img src="img/logo.webp" alt="AVOPAK" width="900" height="278"></a>'+
+  nav.innerHTML='<a class="logo" href="index.html" aria-label="AVOPAK"><img src="img/logo-word.webp" alt="AVOPAK" width="700" height="117"></a>'+
     '<div class="nav-links"><a href="index.html" data-t="navHome" data-p="home"></a><a href="productos.html" data-t="navProducts" data-p="productos"></a><a href="nosotros.html" data-t="navAbout" data-p="nosotros"></a><a href="avoloco.html" data-t="navBrands" data-p="avoloco"></a></div>'+
     '<div class="nav-r"><label class="lang"><select id="lang" aria-label="Language"><option value="es">ES · Español</option><option value="en">EN · English</option><option value="zh">中文</option></select></label><a class="btn btn-lime" href="contacto.html" style="padding:11px 20px;font-size:14px" data-t="quote"></a></div>';
   document.body.insertBefore(nav,document.body.firstChild);
@@ -53,7 +53,7 @@
 
   /* counters */
   var counted=false;function count(){if(counted)return;counted=true;document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,fr=+(el.dataset.from||0),t0=null;function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1600);el.textContent=Math.round(fr+(to-fr)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);}requestAnimationFrame(st);});}
-  if(document.querySelector('[data-count]')) setTimeout(count,reduce?0:(document.querySelector('.curtain')?1700:300));
+  if(document.querySelector('[data-count]')) setTimeout(count,reduce?0:(document.querySelector('.curtain')?1000:300));
 
   /* spotlight */
   var sp=document.getElementById('spot');
