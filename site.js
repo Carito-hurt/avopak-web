@@ -9,9 +9,18 @@
   var nav=document.createElement('nav');nav.id='nav';
   nav.innerHTML='<a class="logo" href="index.html" aria-label="AVOPAK"><img src="img/logo-word.webp" alt="AVOPAK" width="700" height="117"></a>'+
     '<div class="nav-links"><a href="index.html" data-t="navHome" data-p="home"></a><a href="productos.html" data-t="navProducts" data-p="productos"></a><a href="nosotros.html" data-t="navAbout" data-p="nosotros"></a><a href="avoloco.html" data-t="navBrands" data-p="avoloco"></a></div>'+
-    '<div class="nav-r"><label class="lang"><select id="lang" aria-label="Language"><option value="es">ES · Español</option><option value="en">EN · English</option><option value="zh">中文</option></select></label><a class="btn btn-lime" href="contacto.html" style="padding:11px 20px;font-size:14px" data-t="quote"></a></div>';
+    '<div class="nav-r"><button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button><label class="lang"><select id="lang" aria-label="Language"><option value="es">ES · Español</option><option value="en">EN · English</option><option value="zh">中文</option></select></label><a class="btn btn-lime" href="contacto.html" style="padding:11px 20px;font-size:14px" data-t="quote"></a></div>';
   document.body.insertBefore(nav,document.body.firstChild);
   nav.querySelectorAll('[data-p]').forEach(function(a){if(a.dataset.p===page)a.classList.add('cur')});
+  var mm=document.createElement('div');mm.className='mmenu';mm.id='mmenu';
+  mm.innerHTML='<a href="index.html" data-t="navHome" data-p="home"></a><a href="productos.html" data-t="navProducts" data-p="productos"></a><a href="nosotros.html" data-t="navAbout" data-p="nosotros"></a><a href="avoloco.html" data-t="navBrands" data-p="avoloco"></a><a class="btn btn-lime" href="contacto.html" data-t="quote"></a>';
+  nav.appendChild(mm);
+  mm.querySelectorAll('[data-p]').forEach(function(a){if(a.dataset.p===page)a.classList.add('cur')});
+  var bg=nav.querySelector('.burger');
+  function setMenu(o){nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o?'true':'false');}
+  bg.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
+  mm.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
   var foot=document.createElement('footer');
   foot.innerHTML='<span data-t="rights"></span><span><a href="mailto:info@avo-pak.com" style="text-decoration:none">info@avo-pak.com</a></span><span class="mono" style="font-size:10px" data-t="certified"></span>';
   document.body.appendChild(foot);
